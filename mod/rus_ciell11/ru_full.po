@@ -1,0 +1,7496 @@
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "\t\tsample"
+msgstr "\t\tобразец"
+
+msgid "\nCOMMUNICATION"
+msgstr "\nСВЯЗЬ"
+
+msgid "\nCreated by Autoslug Systems"
+msgstr "\nСоздано Autoslug Systems"
+
+msgid "\nITEM MANAGEMENT"
+msgstr "\nПРЕДМЕТЫ"
+
+msgid "\nLorem the and and the word word and the word word and the word word"
+msgstr "\nОписание предмета описание предмета описание предмета описание предмета"
+
+msgid "\nMISC"
+msgstr "\nПРОЧЕЕ"
+
+msgid " G. Nabokov"
+msgstr " Г. Набоков"
+
+msgid "\"DON'T LET THE COPS TAKE OUR HOSTAGE. DEFEND THIS GUY AT ALL COSTS.\""
+msgstr "«НЕ ДАЙТЕ МЕНТАМ ЗАБРАТЬ НАШЕГО ЗАЛОЖНИКА. ОХРАНЯЙТЕ ЕГО ЛЮБОЙ ЦЕНОЙ»."
+
+msgid "\"Don't let the cops take our hostage. Defend this guy at all costs.\""
+msgstr "«Не дайте ментам забрать нашего заложника. Охраняйте его любой ценой»."
+
+msgid "\"IF POSSIBLE, BROKER WITH THE BANDITS TO HAVE THE HOSTAGE RELEASED. DON'T LOSE THE MONEY.\""
+msgstr "«ПО ВОЗМОЖНОСТИ ДОГОВОРИТЕСЬ С БАНДИТАМИ ОБ ОСВОБОЖДЕНИИ ЗАЛОЖНИКА. НЕ ПОТЕРЯЙТЕ ДЕНЬГИ»."
+
+msgid "\"IF POSSIBLE, BROKER WITH THE COPS TO HAVE THE HOSTAGE RELEASED, BUT DON'T LEAVE EMPTY HANDED.\""
+msgstr "«ПО ВОЗМОЖНОСТИ ДОГОВОРИТЕСЬ С МЕНТАМИ О ВЫДАЧЕ ЗАЛОЖНИКА, НО С ПУСТЫМИ РУКАМИ НЕ УХОДИТЕ»."
+
+msgid "\"If possible, broker with the bandits to have the hostage released. Don't lose the money.\""
+msgstr "«По возможности договоритесь с бандитами об освобождении заложника. Не потеряйте деньги»."
+
+msgid "\"If possible, broker with the cops to have the hostage released, but don't leave empty handed.\""
+msgstr "«По возможности договоритесь с ментами о выдаче заложника, но с пустыми руками не уходите»."
+
+msgid "\"RESCUE THE HOSTAGE AT ANY COST. WE MAKE NO CONCESSIONS TO BANDITS.\""
+msgstr "«ОСВОБОДИТЕ ЗАЛОЖНИКА ЛЮБОЙ ЦЕНОЙ. НИКАКИХ УСТУПОК БАНДИТАМ»."
+
+msgid "\"Rescue the hostage at any cost. We make no concessions to bandits.\""
+msgstr "«Освободите заложника любой ценой. Никаких уступок бандитам»."
+
+msgid "\"Rostok\" brand baseball bat."
+msgstr "Бейсбольная бита марки \"Росток\"."
+
+msgid "\"THE BOSS WANTS TO TEST OUR METTLE. GET THE BAG NO MATTER WHAT.\""
+msgstr "«БОСС ХОЧЕТ ПРОВЕРИТЬ НАС НА ПРОЧНОСТЬ. ДОБУДЬТЕ СУМКУ ЛЮБОЙ ЦЕНОЙ»."
+
+msgid "\"THEIR CAPTAIN IS A FRIEND OF OUR BOSS. THEY'D BOTH PREFER IT IF THERE'S NO FUNNY BUSINESS.\""
+msgstr "«ИХ КАПИТАН ДРУЖИТ С НАШИМ БОССОМ. ОБА ПРЕДПОЧТУТ ОБОЙТИСЬ БЕЗ ФОКУСОВ»."
+
+msgid "\"THESE BANDITS ARE CRAZY. DOING BUSINESS WITH THEM WOULD REFLECT POORLY ON US.\""
+msgstr "«ЭТИ БАНДИТЫ СОВСЕМ ОТБИТЫЕ. ДОГОВАРИВАТЬСЯ С НИМИ — СЕБЕ ДОРОЖЕ»."
+
+msgid "\"The boss wants to test our mettle. Get the bag no matter what.\""
+msgstr "«Босс хочет проверить нас на прочность. Добудьте сумку любой ценой»."
+
+msgid "\"Their captain is a friend of our boss. They'd both prefer it if there's no funny business.\""
+msgstr "«Их капитан дружит с нашим боссом. Оба предпочтут обойтись без фокусов»."
+
+msgid "\"These bandits are crazy. Doing business with them would reflect poorly on us.\""
+msgstr "«Эти бандиты совсем отбитые. Договариваться с ними — себе дороже»."
+
+msgid "%s - CLICK TO UNBAN"
+msgstr "%s - НАЖМИТЕ ДЛЯ РАЗБАНА"
+
+msgid "%s Betrays Fellow Bandits"
+msgstr "%s предал подельников"
+
+msgid "%s exited."
+msgstr "%s покинул игру."
+
+msgid "%s has arrived."
+msgstr "%s прибыл."
+
+msgid "%s has entered."
+msgstr "%s вошёл."
+
+msgid "%s is gone."
+msgstr "%s ушёл."
+
+msgid "%s is now here."
+msgstr "%s теперь здесь."
+
+msgid "%s is trying to join..."
+msgstr "%s пытается присоединиться..."
+
+msgid "%s joined."
+msgstr "%s присоединился."
+
+msgid "%s left."
+msgstr "%s вышел."
+
+msgid "%s ran away."
+msgstr "%s сбежал."
+
+msgid "%s to enter aiming mode. \t\tThis will enable the crosshair and slightly improve accuracy. \t\t%s to return to normal, and %s again while moving forward to start running."
+msgstr "%s — режим прицеливания. \t\tОн включает перекрестие и немного повышает точность. \t\tНажмите %s для возврата к обычному шагу и ещё раз %s при движении вперёд, чтобы побежать."
+
+msgid "%s was banned."
+msgstr "%s был заблокирован."
+
+msgid "%s was changed."
+msgstr "%s изменил статус."
+
+msgid "%s was kicked."
+msgstr "%s был исключён."
+
+msgid "'You will die' - Ozarovsky to competitors"
+msgstr "«Вы сдохнете» — Озаровский конкурентам"
+
+msgid "(%s was banned...)"
+msgstr "(%s был заблокирован...)"
+
+msgid "(%s was kicked...)"
+msgstr "(%s был исключён...)"
+
+msgid "(ARRESTS WORTH X2)"
+msgstr "(АРЕСТЫ X2)"
+
+msgid "(Arrests worth x2)"
+msgstr "(Аресты x2)"
+
+msgid "(But SMOG is still in the lead...)"
+msgstr "(Но СМОГ всё ещё лидирует...)"
+
+msgid "(DUFFEL BAG WORTH X1.75)"
+msgstr "(СУМКА С ДЕНЬГАМИ X1.75)"
+
+msgid "(Duffel bag worth x1.75)"
+msgstr "(Сумка с деньгами x1.75)"
+
+msgid "(EVERYTHING ELSE WORTH X1.5)"
+msgstr "(ВСЁ ОСТАЛЬНОЕ X1.5)"
+
+msgid "(Everything else worth x1.5)"
+msgstr "(Всё остальное x1.5)"
+
+msgid "(Grab another player to use on them instead)"
+msgstr "(Схватите игрока, чтобы применить на нём)"
+
+msgid "(HOSTAGE WORTH X1.75)"
+msgstr "(ЗАЛОЖНИК X1.75)"
+
+msgid "(Hostage worth x1.75)"
+msgstr "(Заложник x1.75)"
+
+msgid "(Keep in your inventory for points)"
+msgstr "(Держите в инвентаре ради очков)"
+
+msgid "(NEGOTIATION WORTH X0.0)"
+msgstr "(ПЕРЕГОВОРЫ X0.0)"
+
+msgid "(Negotiation worth x0.0)"
+msgstr "(Переговоры x0.0)"
+
+msgid "(SUCCESSFUL NEGOTIATION WORTH X2)"
+msgstr "(УДАЧНЫЕ ПЕРЕГОВОРЫ X2)"
+
+msgid "(Successful negotiation worth x2)"
+msgstr "(Удачные переговоры x2)"
+
+msgid "(WALLETS WORTH X2)"
+msgstr "(КОШЕЛЬКИ X2)"
+
+msgid "(Wallets worth x2)"
+msgstr "(Кошельки x2)"
+
+msgid "+ QUIET FOOTSTEPS"
+msgstr "+ ТИХИЕ ШАГИ"
+
+msgid "- PURCHASED"
+msgstr "- КУПЛЕНО"
+
+msgid "- REP MULT (x%s)"
+msgstr "- МНОЖ. РЕП. (x%s)"
+
+msgid "- REP MULT (x1.0)"
+msgstr "- МНОЖ. РЕП. (x1.0)"
+
+msgid ".38 CARTRIDGES"
+msgstr "ПАТРОНЫ .38"
+
+msgid "1 FUCK PICKLES"
+msgstr "1 ЕБУЧ. ОГУРЦЫ"
+
+msgid "10 dollars worth of American currency. Very sought after."
+msgstr "10 американских долларов. Очень ценятся."
+
+msgid "10 kg"
+msgstr "10 кг"
+
+msgid "100.00P"
+msgstr "100.00Р"
+
+msgid "1000000P"
+msgstr "1000000Р"
+
+msgid "10000P/10000P"
+msgstr "10000Р/10000Р"
+
+msgid "1000P"
+msgstr "1000Р"
+
+msgid "1000P - Killed some guy (x2.0)"
+msgstr "1000Р - Убил какого-то типа (x2.0)"
+
+msgid "100kg"
+msgstr "100кг"
+
+msgid "10P"
+msgstr "10Р"
+
+msgid "10kg"
+msgstr "10кг"
+
+msgid "10m"
+msgstr "10м"
+
+msgid "10p"
+msgstr "10р"
+
+msgid "2 players remain."
+msgstr "Осталось 2 игрока."
+
+msgid "25000P"
+msgstr "25000Р"
+
+msgid "5-liter gasoline can."
+msgstr "Канистра с бензином, 5 л."
+
+msgid "500P"
+msgstr "500Р"
+
+msgid "50P"
+msgstr "50Р"
+
+msgid "6B6-2"
+msgstr "6Б6-2"
+
+msgid "6b6-2"
+msgstr "6Б6-2"
+
+msgid "7.62 CARTRIDGES"
+msgstr "ПАТРОНЫ 7.62"
+
+msgid "9A-91"
+msgstr "9А-91"
+
+msgid "9A-91 AMMO"
+msgstr "МАГАЗИН 9А-91"
+
+msgid "A 100 ruble coin."
+msgstr "Монета в 100 рублей."
+
+msgid "A 50 ruble coin."
+msgstr "Монета номиналом 50 рублей."
+
+msgid "A 6-SHOT REVOLVING GRENADE LAUNCHER."
+msgstr "6-ЗАРЯДНЫЙ РЕВОЛЬВЕРНЫЙ ГРАНАТОМЁТ."
+
+msgid "A 6-shot revolving grenade launcher."
+msgstr "6-зарядный револьверный гранатомёт."
+
+msgid "A BASIC KIT WITH A GENERALIST WEAPON AND SIDEARM."
+msgstr "БАЗОВЫЙ НАБОР С УНИВЕРСАЛЬНЫМ ОРУЖИЕМ И ПИСТОЛЕТОМ."
+
+msgid "A BOMBER JACKET LAYERED WITH A BUTTON-UP SHIRT."
+msgstr "БОМБЕР, НАДЕТЫЙ ПОВЕРХ РУБАШКИ НА ПУГОВИЦАХ."
+
+msgid "A BUTTON-UP SHIRT WITH THE SLEEVES ROLLED UP."
+msgstr "РУБАШКА НА ПУГОВИЦАХ С ЗАКАТАННЫМИ РУКАВАМИ."
+
+msgid "A BUTTON-UP SHIRT WORN WITH A LEATHER VEST."
+msgstr "РУБАШКА НА ПУГОВИЦАХ С КОЖАНЫМ ЖИЛЕТОМ."
+
+msgid "A CARTON THAT CONTAINS SIX BOTTLES OF BEER. USEFUL FOR LIGHTENING THE MOOD."
+msgstr "КАРТОННАЯ УПАКОВКА С ШЕСТЬЮ БУТЫЛКАМИ ПИВА. ОТЛИЧНО РАЗРЯЖАЕТ ОБСТАНОВКУ."
+
+msgid "A CIGARETTE, MORE ACCURATELY PAPIROSA."
+msgstr "СИГАРЕТА, А ТОЧНЕЕ — ПАПИРОСА."
+
+msgid "A CLASSIC DENIM JACKET. THE SLEEVES HAVE BEEN ROLLED UP."
+msgstr "КЛАССИЧЕСКАЯ ДЖИНСОВКА С ЗАКАТАННЫМИ РУКАВАМИ."
+
+msgid "A CLASSIC ITEM, YOU'VE ALWAYS WANTED ONE."
+msgstr "КЛАССИКА — ТЫ ВСЕГДА ТАКУЮ ХОТЕЛ."
+
+msgid "A COMMEMORATIVE SWEATSHIRT FOR SOME SPORTS EVENT."
+msgstr "ПАМЯТНАЯ ТОЛСТОВКА С КАКОГО-ТО СПОРТИВНОГО МЕРОПРИЯТИЯ."
+
+msgid "A FACTORY WORKSHOP UNDERGOING LIQUIDATION."
+msgstr "ЗАВОДСКОЙ ЦЕХ В ПРОЦЕССЕ ЛИКВИДАЦИИ."
+
+msgid "A FASHIONABLE DENIM JACKET LAYERED WITH A TRACK JACKET."
+msgstr "МОДНАЯ ДЖИНСОВКА, НАДЕТАЯ ПОВЕРХ ОЛИМПИЙКИ."
+
+msgid "A FIGHTER OF LONG SIGHTLINES WHO WIELDS EXTREME FIREPOWER, CAPABLE OF ASSASSINATION."
+msgstr "БОЕЦ ДАЛЬНИХ ДИСТАНЦИЙ С ОГРОМНОЙ ОГНЕВОЙ МОЩЬЮ, СПОСОБНЫЙ К ТОЧЕЧНОЙ ЛИКВИДАЦИИ."
+
+msgid "A FIGHTER THAT EXCELS AT CLOSE RANGE COMBAT. ALWAYS GETS STIMULANTS THAT ALLOWS THEM TO RESIST LOSING CONCIOUSNESS."
+msgstr "БОЕЦ, СИЛЬНЫЙ В БЛИЖНЕМ БОЮ. ВСЕГДА НОСИТ СТИМУЛЯТОРЫ, ПОМОГАЮЩИЕ НЕ ТЕРЯТЬ СОЗНАНИЕ."
+
+msgid "A FIGHTER THAT SPECIALIZES IN A VARIETY OF UTILITY ITEMS THAT ALLOWS THEM TO CONTROL THE FLOW OF COMBAT."
+msgstr "БОЕЦ СО СПЕЦСРЕДСТВАМИ, ПОЗВОЛЯЮЩИМИ КОНТРОЛИРОВАТЬ ХОД БОЯ."
+
+msgid "A FIGHTER THAT SPECIALIZES IN SITUATIONAL FIREPOWER, WHETHER THAT BE DEFENDING THEIR TEAM'S PUSH WITH GRENADE LAUNCHER, OR SPRAYING DOWN DOORWAYS WITH A NON-STOP TORRENT OF BULLETS."
+msgstr "БОЕЦ СИТУАТИВНОЙ ОГНЕВОЙ ПОДДЕРЖКИ: МОЖЕТ ПРИКРЫТЬ АТАКУ КОМАНДЫ ИЗ ГРАНАТОМЁТА ИЛИ ЗАЛИТЬ ДВЕРНОЙ ПРОЁМ НЕПРЕРЫВНЫМ ГРАДОМ ПУЛЬ."
+
+msgid "A FIGHTER THAT TRADES FIREPOWER FOR THE ABILITY TO SAVE TEAMMATES FROM CERTAIN DEATH."
+msgstr "БОЕЦ, ЖЕРТВУЮЩИЙ ОГНЕВОЙ МОЩЬЮ РАДИ ВОЗМОЖНОСТИ СПАСТИ НАПАРНИКОВ ОТ ВЕРНОЙ СМЕРТИ."
+
+msgid "A FIGHTER WITH A WIDE RANGE OF WEAPONRY. THE GENERALIST."
+msgstr "БОЕЦ С ШИРОКИМ ВЫБОРОМ ВООРУЖЕНИЯ. УНИВЕРСАЛ."
+
+msgid "A GAS MASK TO PROTECT AGAINST INHALANTS. IT WILL ALSO PROTECT AGAINST FLASHBANGS."
+msgstr "ПРОТИВОГАЗ ДЛЯ ЗАЩИТЫ ОТ ОТРАВЛЯЮЩИХ ГАЗОВ. ТАКЖЕ ЗАЩИЩАЕТ ОТ СВЕТОШУМОВЫХ ГРАНАТ."
+
+msgid "A HEAVY LEATHER COAT, WORN OVER A SUIT JACKET. YOU COULD FIT A HANDGUN IN THE INTERNAL POCKET."
+msgstr "ТЯЖЁЛЫЙ КОЖАНЫЙ ПЛАЩ ПОВЕРХ ПИДЖАКА. ВО ВНУТРЕННИЙ КАРМАН ЛЕГКО ПОМЕСТИТСЯ ПИСТОЛЕТ."
+
+msgid "A KIT THAT SPECIALIZES IN A VARIETY OF UTILITY ITEMS THAT ALLOWS THEM TO CONTROL THE FLOW OF COMBAT."
+msgstr "НАБОР СО СПЕЦСРЕДСТВАМИ, ПОЗВОЛЯЮЩИМИ КОНТРОЛИРОВАТЬ ХОД БОЯ."
+
+msgid "A KIT THAT TRADES FIREPOWER FOR THE ABILITY TO SAVE TEAMMATES FROM CERTAIN DEATH."
+msgstr "НАБОР, ЖЕРТВУЮЩИЙ ОГНЕВОЙ МОЩЬЮ РАДИ ВОЗМОЖНОСТИ СПАСТИ НАПАРНИКОВ ОТ ВЕРНОЙ СМЕРТИ."
+
+msgid "A KIT WITH A CHEAP WEAPON AND NO UTILITY."
+msgstr "НАБОР С ДЕШЁВЫМ ОРУЖИЕМ И БЕЗ СПЕЦСРЕДСТВ."
+
+msgid "A KIT WITH A DEVASTATING, HIGHLY ACCURATE WEAPON. "
+msgstr "НАБОР С СОКРУШИТЕЛЬНЫМ ВЫСОКОТОЧНЫМ ОРУЖИЕМ. "
+
+msgid "A KIT WITH A GENERALIST WEAPON. WIDELY APPLICABLE TO MOST COMBAT SITUATIONS."
+msgstr "НАБОР С УНИВЕРСАЛЬНЫМ ОРУЖИЕМ. ПОДХОДИТ ДЛЯ БОЛЬШИНСТВА БОЕВЫХ СИТУАЦИЙ."
+
+msgid "A KIT WITH A HIGH-POWERED WEAPON CAPABLE OF EXTREME DAMAGE UP CLOSE."
+msgstr "НАБОР С МОЩНЫМ ОРУЖИЕМ, СПОСОБНЫМ НАНЕСТИ СОКРУШИТЕЛЬНЫЙ УРОН ВБЛИЗИ."
+
+msgid "A KIT WITH A LONG-RANGE AND HIGHLY DAMAGING WEAPON, CAPABLE OF ASSASSINATION."
+msgstr "НАБОР С ДАЛЬНОБОЙНЫМ И УБОЙНЫМ ОРУЖИЕМ, ПОДХОДЯЩИМ ДЛЯ ЛИКВИДАЦИИ ЦЕЛЕЙ."
+
+msgid "A KIT WITH A POWERFUL WEAPON, CAPABLE OF SUSTAINED AND EXTREME DAMAGE."
+msgstr "НАБОР С МОЩНЫМ ОРУЖИЕМ, СПОСОБНЫМ НАНОСИТЬ НЕПРЕРЫВНЫЙ И СОКРУШИТЕЛЬНЫЙ УРОН."
+
+msgid "A KIT WITH A SPECIALIZED WEAPON, TRADING CAPACITY FOR FIREPOWER."
+msgstr "НАБОР СО СПЕЦИАЛИЗИРОВАННЫМ ОРУЖИЕМ: МЕНЬШЕ БОЕЗАПАС, НО ВЫШЕ ОГНЕВАЯ МОЩЬ."
+
+msgid "A KNOCKOFF TRACKSUIT JACKET WITH THE SLEEVES ROLLED UP. "
+msgstr "ПАЛЁНАЯ ОЛИМПИЙКА С ЗАКАТАННЫМИ РУКАВАМИ. "
+
+msgid "A LINED JACKET MADE FROM NYLON, WITH A DETACHABLE HOOD AND SEVERAL POCKETS. COMMON AMONG LAW ENFORCEMENT OFFICERS."
+msgstr "НЕЙЛОНОВАЯ КУРТКА НА ПОДКЛАДКЕ СО СЪЁМНЫМ КАПЮШОНОМ И НЕСКОЛЬКИМИ КАРМАНАМИ. РАСПРОСТРАНЕНА СРЕДИ СОТРУДНИКОВ МИЛИЦИИ."
+
+msgid "A LONG LEATHER COAT, WORN OVER A SUIT JACKET. IT MAKES YOU FEEL POWERFUL."
+msgstr "ДЛИННЫЙ КОЖАНЫЙ ПЛАЩ ПОВЕРХ ПИДЖАКА. В НЁМ ЧУВСТВУЕШЬ СЕБЯ ХОЗЯИНОМ ЖИЗНИ."
+
+msgid "A LONG LEATHER JACKET WITH A SHAWL COLLAR, LAYERED WITH A TRACK JACKET."
+msgstr "УДЛИНЁННАЯ КОЖАНАЯ КУРТКА С ШАЛЕВЫМ ВОРОТНИКОМ ПОВЕРХ ОЛИМПИЙКИ."
+
+msgid "A MEGAPHONE. USEFUL FOR COMMUNICATING WITH PEOPLE FAR AWAY. PRESS R TO SWITCH VOICE MODES."
+msgstr "МЕГАФОН. УДОБЕН ДЛЯ ОБЩЕНИЯ НА РАССТОЯНИИ. НАЖМИТЕ R, ЧТОБЫ ПЕРЕКЛЮЧИТЬ РЕЖИМ ГОЛОСА."
+
+msgid "A MOLOTOV COCKTAIL. INGULFS AN AREA IN FIRE FOR A TIME."
+msgstr "КОКТЕЙЛЬ МОЛОТОВА. НА ВРЕМЯ ОХВАТЫВАЕТ ОБЛАСТЬ ОГНЁМ."
+
+msgid "A Mostly Uneventful Day"
+msgstr "В целом ничем не примечательный день"
+
+msgid "A PAIR OF MILITARY FATIGUE PANTS FROM THE INTERNAL TROOPS."
+msgstr "ПОЛЕВЫЕ БРЮКИ ВНУТРЕННИХ ВОЙСК."
+
+msgid "A PAIR OF STANDARD UNIFORM PANTS, WORN WITH A KNIFE SCABBARD ATTACHED TO THE BELT."
+msgstr "СТАНДАРТНЫЕ ФОРМЕННЫЕ БРЮКИ С НОЖНАМИ НА ПОЯСЕ."
+
+msgid "A PAIR OF STANDARD UNIFORM PANTS, WORN WITH AN OFFICER'S BELT."
+msgstr "СТАНДАРТНЫЕ ФОРМЕННЫЕ БРЮКИ С ОФИЦЕРСКИМ РЕМНЁМ."
+
+msgid "A PAIR OF WIND-PROOF PANTS."
+msgstr "ВЕТРОЗАЩИТНЫЕ БРЮКИ."
+
+msgid "A PLACEABLE EXPLOSIVE TRIPWIRE MINE THAT CAN SPAN ACROSS A HALLWAY. MUST GO ON THE GROUND."
+msgstr "УСТАНАВЛИВАЕМАЯ ВЗРЫВНАЯ МИНА-РАСТЯЖКА, СПОСОБНАЯ ПЕРЕКРЫТЬ КОРИДОР. СТАВИТСЯ ТОЛЬКО НА ПОЛ."
+
+msgid "A POWERFUL BREACHING DEVICE, CAN SAW THROUGH ANY OBJECT- BUT HAS A LIMITED AMOUNT OF FUEL. BE CAREFUL NOT TO INJURE YOURSELF!"
+msgstr "МОЩНЫЙ ШТУРМОВОЙ ИНСТРУМЕНТ, СПОСОБНЫЙ РАСПИЛИТЬ ЛЮБОЙ ОБЪЕКТ, НО ЗАПАС ТОПЛИВА ОГРАНИЧЕН. ОСТОРОЖНЕЕ — НЕ ПОРАНЬТЕСЬ!"
+
+msgid "A Peaceful Day Was Had"
+msgstr "День прошёл спокойно"
+
+msgid "A ROCKET PROPELLED GRENADE LAUNCHER. ONLY ONE SHOT. PRESS R TO PRIME."
+msgstr "РЕАКТИВНЫЙ ПРОТИВОТАНКОВЫЙ ГРАНАТОМЁТ. ТОЛЬКО ОДИН ВЫСТРЕЛ. НАЖМИТЕ R ДЛЯ ВЗВЕДЕНИЯ."
+
+msgid "A SET OF LARGE GOLD RINGS. THEY PROBABLY AREN'T MADE OF GOLD."
+msgstr "НАБОР КРУПНЫХ ЗОЛОТЫХ ПЕРСТНЕЙ. СКОРЕЕ ВСЕГО, ВОВСЕ НЕ ИЗ ЗОЛОТА."
+
+msgid "A SMALL, REMOTELY DETONATED EXPLOSIVE CHARGE THAT CAN BE ATTACHED TO ANY SURFACE. COMES WITH A FAULTY DETONATOR."
+msgstr "НЕБОЛЬШОЙ ДИСТАНЦИОННЫЙ ВЗРЫВНОЙ ЗАРЯД, КОТОРЫЙ МОЖНО ЗАКРЕПИТЬ НА ЛЮБОЙ ПОВЕРХНОСТИ. ПОСТАВЛЯЕТСЯ С БАРАХЛЯЩИМ ДЕТОНАТОРОМ."
+
+msgid "A STRANGE PUFFER JACKET."
+msgstr "СТРАННЫЙ ПУХОВИК."
+
+msgid "A basic kit with a generalist weapon and sidearm."
+msgstr "Базовый набор с универсальным оружием и пистолетом."
+
+msgid "A belt container drum for the RPD."
+msgstr "Ленточный короб для пулемёта РПД."
+
+msgid "A bomber jacket layered with a button-up shirt."
+msgstr "Бомбер, надетый поверх рубашки на пуговицах."
+
+msgid "A booklet documenting his employment record."
+msgstr "Книжка с записями о его трудовом стаже."
+
+msgid "A box magazine for Stechkin's pistol."
+msgstr "Магазин для пистолета Стечкина."
+
+msgid "A box magazine for the 9a-91."
+msgstr "Коробчатый магазин для 9А-91."
+
+msgid "A box magazine for the AKMS."
+msgstr "Коробчатый магазин для АКМС."
+
+msgid "A box magazine for the AKS-74 and AKS-74U."
+msgstr "Коробчатый магазин для АКС-74 и АКС-74У."
+
+msgid "A box magazine for the AKS-74U and AKS-74."
+msgstr "Коробчатый магазин для АКС-74У и АКС-74."
+
+msgid "A box magazine for the AS VAL."
+msgstr "Магазин для АС ВАЛ."
+
+msgid "A box magazine for the Groza."
+msgstr "Магазин для Грозы."
+
+msgid "A box magazine for the KEDR."
+msgstr "Коробчатый магазин для «Кедра»."
+
+msgid "A box magazine for the Kiparis."
+msgstr "Магазин для Кипариса."
+
+msgid "A box magazine for the MP5."
+msgstr "Магазин для MP5."
+
+msgid "A box magazine for the Model 5904 handgun."
+msgstr "Коробчатый магазин для пистолета Model 5904."
+
+msgid "A box magazine for the PB and PM pistols."
+msgstr "Магазин для пистолетов ПБ и ПМ."
+
+msgid "A box magazine for the PM and PB pistols."
+msgstr "Магазин для пистолетов ПМ и ПБ."
+
+msgid "A box magazine for the PP-90."
+msgstr "Магазин для ПП-90."
+
+msgid "A box magazine for the PP-93."
+msgstr "Магазин для ПП-93."
+
+msgid "A box magazine for the PPS-43."
+msgstr "Коробчатый магазин для ППС-43."
+
+msgid "A box magazine for the SA-26.\n\n"
+msgstr "Коробчатый магазин для SA-26.\n\n"
+
+msgid "A box magazine for the SVD rifle."
+msgstr "Коробчатый магазин для винтовки СВД."
+
+msgid "A box magazine for the TT-33."
+msgstr "Коробчатый магазин для ТТ-33."
+
+msgid "A box of 12x70 buckshot shells."
+msgstr "Коробка патронов с картечью 12x70."
+
+msgid "A business card for a banking firm. "
+msgstr "Визитка банковской фирмы. "
+
+msgid "A button-up shirt with the sleeves rolled up."
+msgstr "Рубашка на пуговицах с закатанными рукавами."
+
+msgid "A button-up shirt worn with a leather vest."
+msgstr "Рубашка на пуговицах с кожаным жилетом."
+
+msgid "A carton that contains six bottles of beer. Useful for lightening the mood."
+msgstr "Картонная упаковка с шестью бутылками пива. Отлично разряжает обстановку."
+
+msgid "A carton with six bottles of beer."
+msgstr "Картонная упаковка с шестью бутылками пива."
+
+msgid "A cigarette, more accurately papirosa."
+msgstr "Сигарета, а точнее — папироса."
+
+msgid "A classic denim jacket. The sleeves have been rolled up."
+msgstr "Классическая джинсовка с закатанными рукавами."
+
+msgid "A classic item, you've always wanted one."
+msgstr "Классика — ты всегда такую хотел."
+
+msgid "A commemorative sweatshirt for some sports event."
+msgstr "Памятная толстовка с какого-то спортивного мероприятия."
+
+msgid "A debit card. Most people still use cash."
+msgstr "Банковская карта. Большинство всё ещё платит наличными."
+
+msgid "A domestic passport. Serves as identification papers."
+msgstr "Внутренний паспорт. Удостоверение личности."
+
+msgid "A driver's license. He probably has a car."
+msgstr "Водительские права. Видимо, у него есть машина."
+
+msgid "A factory workshop undergoing liquidation."
+msgstr "Заводской цех в процессе ликвидации."
+
+msgid "A fashionable denim jacket layered with a track jacket."
+msgstr "Модная джинсовка, надетая поверх олимпийки."
+
+msgid "A fighter of long sightlines who wields extreme firepower, capable of assassination."
+msgstr "Боец дальних дистанций с огромной огневой мощью, способный к точечной ликвидации."
+
+msgid "A fighter that excels at close range combat. Always gets stimulants that allows them to resist losing conciousness."
+msgstr "Боец, сильный в ближнем бою. Всегда носит стимуляторы, помогающие не терять сознание."
+
+msgid "A fighter that specializes in a variety of utility items that allows them to control the flow of combat."
+msgstr "Боец со спецсредствами, позволяющими контролировать ход боя."
+
+msgid "A fighter that specializes in situational firepower, whether that be defending their team's push with grenade launcher, or spraying down doorways with a non-stop torrent of bullets."
+msgstr "Боец ситуативной огневой поддержки: может прикрыть атаку команды из гранатомёта или залить дверной проём непрерывным градом пуль."
+
+msgid "A fighter that trades firepower for the ability to save teammates from certain death."
+msgstr "Боец, жертвующий огневой мощью ради возможности спасти напарников от верной смерти."
+
+msgid "A fighter with a wide range of weaponry. The generalist."
+msgstr "Боец с широким выбором вооружения. Универсал."
+
+msgid "A foreign credit card."
+msgstr "Иностранная кредитная карта."
+
+msgid "A gas mask to protect against inhalants. It will also protect against flashbangs."
+msgstr "Противогаз для защиты от отравляющих газов. Также защищает от светошумовых гранат."
+
+msgid "A good host has a strong internet connection and a strong computer."
+msgstr "Хорошему хосту нужны быстрый интернет и мощный компьютер."
+
+msgid "A heavy leather coat, worn over a suit jacket. You could fit a handgun in the internal pocket."
+msgstr "Тяжёлый кожаный плащ поверх пиджака. Во внутренний карман легко поместится пистолет."
+
+msgid "A hotel registration card. Let's see how much he paid."
+msgstr "Регистрационная карточка из гостиницы. Посмотрим, сколько он заплатил."
+
+msgid "A kit that specializes in a variety of utility items that allows them to control the flow of combat."
+msgstr "Набор со спецсредствами, позволяющими контролировать ход боя."
+
+msgid "A kit that trades firepower for the ability to save teammates from certain death."
+msgstr "Набор, жертвующий огневой мощью ради возможности спасти напарников от верной смерти."
+
+msgid "A kit with a cheap weapon and no utility."
+msgstr "Набор с дешёвым оружием и без спецсредств."
+
+msgid "A kit with a devastating, highly accurate weapon. "
+msgstr "Набор с сокрушительным высокоточным оружием. "
+
+msgid "A kit with a generalist weapon. Widely applicable to most combat situations."
+msgstr "Набор с универсальным оружием. Подходит для большинства боевых ситуаций."
+
+msgid "A kit with a high-powered weapon capable of extreme damage up close."
+msgstr "Набор с мощным оружием, способным нанести сокрушительный урон вблизи."
+
+msgid "A kit with a long-range and highly damaging weapon, capable of assassination."
+msgstr "Набор с дальнобойным и убойным оружием, подходящим для ликвидации целей."
+
+msgid "A kit with a powerful weapon, capable of sustained and extreme damage."
+msgstr "Набор с мощным оружием, способным наносить непрерывный и сокрушительный урон."
+
+msgid "A kit with a specialized weapon, trading capacity for firepower."
+msgstr "Набор со специализированным оружием: меньше боезапас, но выше огневая мощь."
+
+msgid "A knockoff tracksuit jacket with the sleeves rolled up. "
+msgstr "Палёная олимпийка с закатанными рукавами. "
+
+msgid "A lined jacket made from nylon, with a detachable hood and several pockets. Common among law enforcement officers."
+msgstr "Нейлоновая куртка на подкладке со съёмным капюшоном и несколькими карманами. Распространена среди сотрудников милиции."
+
+msgid "A long leather coat, worn over a suit jacket. It makes you feel powerful."
+msgstr "Длинный кожаный плащ поверх пиджака. В нём чувствуешь себя хозяином жизни."
+
+msgid "A long leather jacket with a shawl collar, layered with a track jacket."
+msgstr "Удлинённая кожаная куртка с шалевым воротником поверх олимпийки."
+
+msgid "A megaphone. Useful for communicating with people far away. Press R to switch voice modes."
+msgstr "Мегафон. Удобен для общения на расстоянии. Нажмите R, чтобы переключить режим голоса."
+
+msgid "A metro token."
+msgstr "Жетон метро."
+
+msgid "A molotov cocktail. Ingulfs an area in fire for a time."
+msgstr "Коктейль Молотова. На время охватывает область огнём."
+
+msgid "A note from a therapist."
+msgstr "Справка от терапевта."
+
+msgid "A note with phone numbers. Important business contacts."
+msgstr "Записка с номерами телефонов. Важные деловые контакты."
+
+msgid "A pack of .38 caliber cartridges."
+msgstr "Пачка патронов калибра .38."
+
+msgid "A pack of 7.62mm hunting cartridges."
+msgstr "Пачка охотничьих патронов 7,62 мм."
+
+msgid "A pair of military fatigue pants from the internal troops."
+msgstr "Полевые брюки внутренних войск."
+
+msgid "A pair of standard uniform pants, worn with a knife scabbard attached to the belt."
+msgstr "Стандартные форменные брюки с ножнами на поясе."
+
+msgid "A pair of standard uniform pants, worn with an officer's belt."
+msgstr "Стандартные форменные брюки с офицерским ремнём."
+
+msgid "A pair of wind-proof pants."
+msgstr "Ветрозащитные брюки."
+
+msgid "A placeable explosive tripwire mine that can span across a hallway. Must go on the ground."
+msgstr "Устанавливаемая взрывная мина-растяжка, способная перекрыть коридор. Ставится только на пол."
+
+msgid "A playable level."
+msgstr "Игровой уровень."
+
+msgid "A powerful breaching device, can saw through any object- but has a limited amount of fuel. Be careful not to injure yourself!"
+msgstr "Мощный штурмовой инструмент, способный распилить любой объект, но запас топлива ограничен. Осторожнее — не пораньтесь!"
+
+msgid "A public transit card. Almost everyone has one."
+msgstr "Проездной билет. Есть почти у каждого."
+
+msgid "A really cool item."
+msgstr "Очень крутой предмет."
+
+msgid "A receipt. He can at least afford to shop."
+msgstr "Кассовый чек. На покупки у него хотя бы хватает."
+
+msgid "A rocket propelled grenade launcher. Only one shot. Press R to prime."
+msgstr "Реактивный противотанковый гранатомёт. Только один выстрел. Нажмите R для взведения."
+
+msgid "A round is in progress. You will automatically join when the round is over. Please wait..."
+msgstr "Идёт раунд. Вы войдёте автоматически после его окончания. Подождите..."
+
+msgid "A set of large gold rings. They probably aren't made of gold."
+msgstr "Набор крупных золотых перстней. Скорее всего, вовсе не из золота."
+
+msgid "A small, remotely detonated explosive charge that can be attached to any surface. Comes with a faulty detonator."
+msgstr "Небольшой дистанционный взрывной заряд, который можно закрепить на любой поверхности. Поставляется с барахлящим детонатором."
+
+msgid "A soldier's identification booklet. Wealthy people don't serve."
+msgstr "Военный билет. Богатые в армии не служат."
+
+msgid "A strange puffer jacket."
+msgstr "Странный пуховик."
+
+msgid "A trade union book. Each stamp represents a years worth of union dues paid."
+msgstr "Профсоюзный билет. Каждая марка — год уплаченных взносов."
+
+msgid "A user in the lobby has blocked you from joining."
+msgstr "Пользователь в лобби заблокировал вам вход."
+
+msgid "A user you have blocked is in the lobby."
+msgstr "В лобби находится заблокированный вами пользователь."
+
+msgid "A visa issued to a foreigner. Why would you come here?"
+msgstr "Виза, выданная иностранцу. Зачем сюда вообще ехать?"
+
+msgid "ABAYANTSEV"
+msgstr "АБАЯНЦЕВ"
+
+msgid "ABRAMS"
+msgstr "АБРАМС"
+
+msgid "ABRAMTSEV"
+msgstr "АБРАМЦЕВ"
+
+msgid "ACCOUNTANT"
+msgstr "БУХГАЛТЕР"
+
+msgid "ADAMEK"
+msgstr "АДАМЕК"
+
+msgid "ADD BANDIT EARNINGS"
+msgstr "ДОХОД БАНДИТАМ"
+
+msgid "ADD POLICE EARNINGS"
+msgstr "ДОХОД МИЛИЦИИ"
+
+msgid "ADMIN MENU"
+msgstr "АДМИН-МЕНЮ"
+
+msgid "ADRIAN"
+msgstr "АДРИАН"
+
+msgid "ADUYEV"
+msgstr "АДУЕВ"
+
+msgid "AFANASY"
+msgstr "АФАНАСИЙ"
+
+msgid "AIZENBERG"
+msgstr "АЙЗЕНБЕРГ"
+
+msgid "AKATOV"
+msgstr "АКАТОВ"
+
+msgid "AKIMENKO"
+msgstr "АКИМЕНКО"
+
+msgid "AKMS"
+msgstr "АКМС"
+
+msgid "AKMS AMMO"
+msgstr "МАГАЗИН АКМС"
+
+msgid "AKS-74"
+msgstr "АКС-74"
+
+msgid "AKS-74 AMMO"
+msgstr "МАГАЗИН АКС-74"
+
+msgid "AKS-74U"
+msgstr "АКС-74У"
+
+msgid "AKS-74U AMMO"
+msgstr "МАГАЗИН АКС-74У"
+
+msgid "ALBERT"
+msgstr "АЛЬБЕРТ"
+
+msgid "ALBERT ROZENBAUM"
+msgstr "АЛЬБЕРТ РОЗЕНБАУМ"
+
+msgid "ALEKSANDR"
+msgstr "АЛЕКСАНДР"
+
+msgid "ALEKSANDROVICH"
+msgstr "АЛЕКСАНДРОВИЧ"
+
+msgid "ALEKSEY"
+msgstr "АЛЕКСЕЙ"
+
+msgid "ALIKHANOV"
+msgstr "АЛИХАНОВ"
+
+msgid "ALL PLAYERS GET PROPER GUNS, NOT JUST KNIVES."
+msgstr "ВСЕ ИГРОКИ ПОЛУЧАЮТ ОГНЕСТРЕЛ, А НЕ ТОЛЬКО НОЖИ."
+
+msgid "ALLEYS OF THE CENTRAL REGION."
+msgstr "ПЕРЕУЛКИ ЦЕНТРАЛЬНОГО РАЙОНА."
+
+msgid "AMONG YOU ARE UNDERCOVER COPS. PICK THEM OUT!"
+msgstr "СРЕДИ ВАС ЕСТЬ МЕНТЫ ПОД ПРИКРЫТИЕМ. ВЫЧИСЛИТЕ ИХ!"
+
+msgid "AMONG YOU ARE UNDERCOVER COPS. THEY WILL TRY TO KILL YOU."
+msgstr "СРЕДИ ВАС ЕСТЬ МЕНТЫ ПОД ПРИКРЫТИЕМ. ОНИ ПОПЫТАЮТСЯ ВАС УБИТЬ."
+
+msgid "AMOUNT PAID"
+msgstr "ОПЛАЧЕНО"
+
+msgid "AN EQUIPMENT VEST MADE BY AN UNKNOWN MANUFACTURER THAT WAS DESIGNED SPECIFICALLY FOR SMOG'S NEEDS."
+msgstr "РАЗГРУЗОЧНЫЙ ЖИЛЕТ НЕИЗВЕСТНОГО ПРОИЗВОДИТЕЛЯ, СДЕЛАННЫЙ СПЕЦИАЛЬНО ПОД НУЖДЫ СМОГ."
+
+msgid "AN IMPORTED LEATHER JACKET WITH A MENACING CUT. IT REEKS OF CIGARETTE SMOKE."
+msgstr "ИМПОРТНАЯ КОЖАНАЯ КУРТКА СУРОВОГО ПОКРОЯ. НАСКВОЗЬ ПРОПИТАНА ТАБАЧНЫМ ДЫМОМ."
+
+msgid "AN IMPORTED LEATHER JACKET, LAYERED WITH A TRACKSUIT JACKET."
+msgstr "ИМПОРТНАЯ КОЖАНАЯ КУРТКА, НАДЕТАЯ ПОВЕРХ ОЛИМПИЙКИ."
+
+msgid "AN IMPORTED LEATHER JACKET. THE LEATHER HAS GONE SOFT WITH USE."
+msgstr "ИМПОРТНАЯ КОЖАНАЯ КУРТКА. ОТ НОСКИ КОЖА СТАЛА МЯГКОЙ."
+
+msgid "AN INSTANT ANALOG CAMERA WITH AN AUTOMATIC FLASH AND 10 PHOTOS PER FILM PACK."
+msgstr "АНАЛОГОВЫЙ ФОТОАППАРАТ МГНОВЕННОЙ ПЕЧАТИ С АВТОВСПЫШКОЙ И КАССЕТОЙ НА 10 СНИМКОВ."
+
+msgid "ANATOLY"
+msgstr "АНАТОЛИЙ"
+
+msgid "ANATOLYEVICH"
+msgstr "АНАТОЛЬЕВИЧ"
+
+msgid "ANDREI"
+msgstr "АНДРЕЙ"
+
+msgid "ANDREY"
+msgstr "АНДРЕЙ"
+
+msgid "ANDREYEVICH"
+msgstr "АНДРЕЕВИЧ"
+
+msgid "ANTON"
+msgstr "АНТОН"
+
+msgid "ANTONY"
+msgstr "АНТОНИ"
+
+msgid "APPLY CHANGES\n"
+msgstr "ПРИМЕНИТЬ\n"
+
+msgid "ARENA"
+msgstr "АРЕНА"
+
+msgid "ARKADY"
+msgstr "АРКАДИЙ"
+
+msgid "ARNOLD"
+msgstr "АРНОЛЬД"
+
+msgid "ARREST SUSPECTS TO DROP THEIR INVENTORIES. USE LETHAL FORCE."
+msgstr "ЗАДЕРЖИВАЙТЕ ПОДОЗРЕВАЕМЫХ, ЧТОБЫ ВЫБИТЬ ИХ СНАРЯЖЕНИЕ. ДЕЙСТВУЙТЕ НА ПОРАЖЕНИЕ."
+
+msgid "ARRESTING PLAYER..."
+msgstr "ЗАДЕРЖАНИЕ ИГРОКА..."
+
+msgid "ARTUR"
+msgstr "АРТУР"
+
+msgid "ARTYOM"
+msgstr "АРТЁМ"
+
+msgid "AS VAL"
+msgstr "АС ВАЛ"
+
+msgid "AS VAL AMMO"
+msgstr "ПАТРОНЫ АС ВАЛ"
+
+msgid "ASLAN"
+msgstr "АСЛАН"
+
+msgid "ASLAN\n"
+msgstr "АСЛАН\n"
+
+msgid "ASSEMBLER"
+msgstr "СБОРЩИК"
+
+msgid "ASTRAKHAN"
+msgstr "АСТРАХАНЬ"
+
+msgid "ATTACK"
+msgstr "ШТУРМ"
+
+msgid "ATTACK/DEFENSE MODE"
+msgstr "РЕЖИМ АТАКИ/ОБОРОНЫ"
+
+msgid "AUDIO"
+msgstr "ЗВУК"
+
+msgid "AUDITOR"
+msgstr "АУДИТОР"
+
+msgid "AVERIN"
+msgstr "АВЕРИН"
+
+msgid "Abayantsev"
+msgstr "Абаянцев"
+
+msgid "Abrams"
+msgstr "Абрамс"
+
+msgid "Abramtsev"
+msgstr "Абрамцев"
+
+msgid "Access Convenience Slot"
+msgstr "Быстрый слот"
+
+msgid "Access Inventory Slot 1"
+msgstr "Слот инвентаря 1"
+
+msgid "Access Inventory Slot 2"
+msgstr "Слот инвентаря 2"
+
+msgid "Access Inventory Slot 3"
+msgstr "Слот инвентаря 3"
+
+msgid "Access Inventory Slot 4"
+msgstr "Слот инвентаря 4"
+
+msgid "Accessory"
+msgstr "Аксессуар"
+
+msgid "Accidental shooting at village leaves several injured"
+msgstr "Случайная стрельба в деревне: несколько раненых"
+
+msgid "Accountant"
+msgstr "Бухгалтер"
+
+msgid "Achievements have been disabled."
+msgstr "Достижения отключены."
+
+msgid "Adamek"
+msgstr "Адамек"
+
+msgid "Adrian"
+msgstr "Адриан"
+
+msgid "Aduyev"
+msgstr "Адуев"
+
+msgid "Advanced Inventory"
+msgstr "Расширенный инвентарь"
+
+msgid "Afanasy"
+msgstr "Афанасий"
+
+msgid "Aiming in and crouching will slightly improve accuracy."
+msgstr "Прицеливание и приседание немного повышают точность."
+
+msgid "Aizenberg"
+msgstr "Айзенберг"
+
+msgid "Akatov"
+msgstr "Акатов"
+
+msgid "Akimenko"
+msgstr "Акименко"
+
+msgid "Albert"
+msgstr "Альберт"
+
+msgid "Alcohol is good for you! (not really.)"
+msgstr "Алкоголь полезен для здоровья! (На самом деле нет.)"
+
+msgid "Aleksandr"
+msgstr "Александр"
+
+msgid "Aleksandrovich"
+msgstr "Александрович"
+
+msgid "Aleksey"
+msgstr "Алексей"
+
+msgid "Aleksey Nikolayevich"
+msgstr "Алексей Николаевич"
+
+msgid "Alikhanov"
+msgstr "Алиханов"
+
+msgid "All friendlies safe."
+msgstr "Все свои целы."
+
+msgid "All players get proper guns, not just knives."
+msgstr "Все игроки получают огнестрел, а не только ножи."
+
+msgid "All your bones can break."
+msgstr "Сломать можно любую кость."
+
+msgid "Alleys of the central region."
+msgstr "Переулки центрального района."
+
+msgid "Already in a lobby!"
+msgstr "Вы уже в лобби!"
+
+msgid "Already in this lobby!"
+msgstr "Вы уже в этом лобби!"
+
+msgid "Among you are undercover cops. Pick them out!"
+msgstr "Среди вас есть менты под прикрытием. Вычислите их!"
+
+msgid "Among you are undercover cops. They will try to kill you."
+msgstr "Среди вас есть менты под прикрытием. Они попытаются вас убить."
+
+msgid "An \"OMO\" 100 share voucher. Virtually worthless."
+msgstr "Ваучер \"ОМО\" на 100 акций. Практически ничего не стоит."
+
+msgid "An assortment of items."
+msgstr "Подборка снаряжения."
+
+msgid "An equipment vest made by an unknown manufacturer that was designed specifically for SMOG's needs."
+msgstr "Разгрузочный жилет неизвестного производителя, сделанный специально под нужды СМОГ."
+
+msgid "An imported leather jacket with a menacing cut. It reeks of cigarette smoke."
+msgstr "Импортная кожаная куртка сурового покроя. Насквозь пропитана табачным дымом."
+
+msgid "An imported leather jacket, layered with a tracksuit jacket."
+msgstr "Импортная кожаная куртка, надетая поверх олимпийки."
+
+msgid "An imported leather jacket. The leather has gone soft with use."
+msgstr "Импортная кожаная куртка. От носки кожа стала мягкой."
+
+msgid "An instant analog camera with an automatic flash and 10 photos per film pack."
+msgstr "Аналоговый фотоаппарат мгновенной печати с автовспышкой и кассетой на 10 снимков."
+
+msgid "An odd device that allows you\nto manipulate physical matter."
+msgstr "Странный прибор, позволяющий\nуправлять материей."
+
+msgid "Analog instant camera, with a bright flash."
+msgstr "Моментальный фотоаппарат с яркой вспышкой."
+
+msgid "Anatoly"
+msgstr "Анатолий"
+
+msgid "Anatolyevich"
+msgstr "Анатольевич"
+
+msgid "Andrei"
+msgstr "Андрей"
+
+msgid "Andrey"
+msgstr "Андрей"
+
+msgid "Andreyevich"
+msgstr "Андреевич"
+
+msgid "Anton"
+msgstr "Антон"
+
+msgid "Antony"
+msgstr "Антони"
+
+msgid "Apartment collapses after pipe bursts - countless left dead"
+msgstr "Обрушение жилого дома после прорыва трубы — десятки жертв"
+
+msgid "Arkady"
+msgstr "Аркадий"
+
+msgid "Army conscript imprisoned for sabotaging cafeteria"
+msgstr "Срочник получил срок за диверсию в столовой"
+
+msgid "Arnold"
+msgstr "Арнольд"
+
+msgid "Arrest suspects to drop their inventories. Use lethal force."
+msgstr "Задерживайте подозреваемых, чтобы выбить их снаряжение. Действуйте на поражение."
+
+msgid "Arrest the VIP (the one without the balaclava). Killing him outright will result in a loss, try to cripple him and go in for the arrest. You and your teammates will respawn in waves with better and better weaponry each time."
+msgstr "Задержите VIP (того, кто без балаклавы). Его убийство приведёт к поражению — раньте его и проведите арест. Вы и ваши напарники будете возрождаться волнами с всё более серьёзным оружием."
+
+msgid "Arrested %s."
+msgstr "Задержан: %s."
+
+msgid "Art"
+msgstr "Графика"
+
+msgid "Artur"
+msgstr "Артур"
+
+msgid "Artyom"
+msgstr "Артём"
+
+msgid "Aslan"
+msgstr "Аслан"
+
+msgid "Assembler"
+msgstr "Сборщик"
+
+msgid "Assembly meeting halted due to feral cat"
+msgstr "Заседание думы сорвано из-за бродячего кота"
+
+msgid "Assembly rules carjacking illegal - carjackers protest"
+msgstr "Дума запретила угоны авто — угонщики вышли на протест"
+
+msgid "Asset Management and Trading"
+msgstr "Управление активами и торговля"
+
+msgid "Astrakhan"
+msgstr "Астрахань"
+
+msgid "Attack/Defense Mode"
+msgstr "Режим атаки/обороны"
+
+msgid "Auditor"
+msgstr "Аудитор"
+
+msgid "Auto Exposure"
+msgstr "Автоэкспозиция"
+
+msgid "Automatic sniper rifle designed for special police units."
+msgstr "Автоматическая снайперская винтовка для спецназа МВД."
+
+msgid "Averin"
+msgstr "Аверин"
+
+msgid "BABURIN"
+msgstr "БАБУРИН"
+
+msgid "BAGGY PANTS MADE OF SWISHY, SHINY NYLON. WORN WITH WHITE SNEAKERS FOR MAXIMUM MOBILITY."
+msgstr "ШИРОКИЕ ШТАНЫ ИЗ ШУРШАЩЕГО БЛЕСТЯЩЕГО НЕЙЛОНА. С БЕЛЫМИ КРОССОВКАМИ — ДЛЯ МАКСИМАЛЬНОЙ ПОДВИЖНОСТИ."
+
+msgid "BAGGY PANTS WITH SNEAKERS. PROBABLY A SIZE TOO BIG."
+msgstr "МЕШКОВАТЫЕ ШТАНЫ С КРОССОВКАМИ. ПОЖАЛУЙ, НА РАЗМЕР ВЕЛИКОВАТЫ."
+
+msgid "BAGMAN"
+msgstr "ИНКАССАТОР"
+
+msgid "BALABIN"
+msgstr "БАЛАБИН"
+
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR ENTRY TEAMS AND SPECIAL FORCES. IT'S WEIGHT CAN CAUSE INJURIES IF WORN FOR TOO LONG."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ ШТУРМОВЫХ ГРУПП И СПЕЦНАЗА. ИЗ-ЗА БОЛЬШОГО ВЕСА ДОЛГОЕ НОШЕНИЕ МОЖЕТ ПРИВЕСТИ К ТРАВМАМ."
+
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR ENTRY TEAMS AND SPECIAL FORCES. THE VISOR HAS BEEN REMOVED FOR COMFORT."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ ШТУРМОВЫХ ГРУПП И СПЕЦНАЗА. ЗАБРАЛО СНЯТО РАДИ УДОБСТВА."
+
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT IS EQUIPPED WITH A SLOTTED STEEL VISOR."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ОСНАЩЁН СТАЛЬНЫМ ЗАБРАЛОМ СО СМОТРОВОЙ ЩЕЛЬЮ."
+
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT'S RATED TO STOP PISTOL CARTRIDGES. THE VISOR WAS REMOVED FOR COMFORT."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЫДЕРЖИВАЕТ ПИСТОЛЕТНЫЕ ПУЛИ. ЗАБРАЛО СНЯТО РАДИ УДОБСТВА."
+
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. SINCE IT WEIGHS OVER 4 KILOGRAMS, IT'S NOT RECOMMENDED TO WEAR IT FOR EXTENDED PERIODS."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЕСИТ БОЛЕЕ 4 КИЛОГРАММОВ, ПОЭТОМУ ДОЛГО НОСИТЬ ЕГО НЕ РЕКОМЕНДУЕТСЯ."
+
+msgid "BALLISTIC STEEL HELMET REPLACING THE STSH-81 AS A CHEAPER REVISION. IT'S RATED TO STOP PISTOL ROUNDS AND FRAGMENTATION."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ, ПРИШЕДШИЙ НА СМЕНУ СТШ-81 КАК БОЛЕЕ ДЕШЁВАЯ ВЕРСИЯ. ЗАЩИЩАЕТ ОТ ПИСТОЛЕТНЫХ ПУЛЬ И ОСКОЛКОВ."
+
+msgid "BALLISTIC TITANIUM HELMET MADE OF 3 SEPERATE PLATES LACED TOGETHER. IT'S RATED TO STOP PISTOL ROUNDS."
+msgstr "ТИТАНОВЫЙ БРОНЕШЛЕМ ИЗ ТРЁХ СКРЕПЛЁННЫХ МЕЖДУ СОБОЙ ПЛАСТИН. ЗАЩИЩАЕТ ОТ ПИСТОЛЕТНЫХ ПУЛЬ."
+
+msgid "BALLISTIC TITANIUM HELMET SOLD FOR COMMERCIAL USE."
+msgstr "ТИТАНОВЫЙ БРОНЕШЛЕМ, ПОСТАВЛЯЕМЫЙ НА КОММЕРЧЕСКИЙ РЫНОК."
+
+msgid "BALLISTIC TITANIUM HELMET SOLD FOR COMMERCIAL USE. COMPOSITE MATERIALS MAKE IT STRONGER THAN OTHER HELMETS."
+msgstr "ТИТАНОВЫЙ БРОНЕШЛЕМ ДЛЯ КОММЕРЧЕСКОГО РЫНКА. КОМПОЗИТНЫЕ МАТЕРИАЛЫ ДЕЛАЮТ ЕГО ПРОЧНЕЕ ДРУГИХ ШЛЕМОВ."
+
+msgid "BAN"
+msgstr "БАН"
+
+msgid "BANDAGE"
+msgstr "БИНТ"
+
+msgid "BARATOV"
+msgstr "БАРАТОВ"
+
+msgid "BARTEK"
+msgstr "БАРТЕК"
+
+msgid "BARTOLOMEU"
+msgstr "БАРТОЛОМЕУ"
+
+msgid "BARTOSIAK"
+msgstr "БАРТОСЯК"
+
+msgid "BARYSHEV"
+msgstr "БАРЫШЕВ"
+
+msgid "BAT"
+msgstr "БИТА"
+
+msgid "BATON"
+msgstr "ДУБИНКА"
+
+msgid "BAYONET"
+msgstr "ШТЫК-НОЖ"
+
+msgid "BE QUIET"
+msgstr "ТИХО"
+
+msgid "BEAT COP"
+msgstr "УЧАСТКОВЫЙ"
+
+msgid "BECOME CINECAM"
+msgstr "СВОБ. КАМЕРА"
+
+msgid "BEER"
+msgstr "ПИВО"
+
+msgid "BELIC"
+msgstr "БЕЛИЧ"
+
+msgid "BEREZIN"
+msgstr "БЕРЕЗИН"
+
+msgid "BLACH"
+msgstr "БЛАХ"
+
+msgid "BOBROV"
+msgstr "БОБРОВ"
+
+msgid "BOBROVSKY"
+msgstr "БОБРОВСКИЙ"
+
+msgid "BODY CAM"
+msgstr "НАГР. КАМЕРА"
+
+msgid "BORIS"
+msgstr "БОРИС"
+
+msgid "BOUGHT KIT"
+msgstr "КУПЛЕН НАБОР"
+
+msgid "BREVDA"
+msgstr "БРЕВДА"
+
+msgid "BRICKLAYER"
+msgstr "КАМЕНЩИК"
+
+msgid "BROKEN BOTTLE"
+msgstr "БИТАЯ БУТЫЛКА"
+
+msgid "BROKER"
+msgstr "БРОКЕР"
+
+msgid "BUCKSHOT"
+msgstr "КАРТЕЧЬ"
+
+msgid "BULYCHEV"
+msgstr "БУЛЫЧЁВ"
+
+msgid "BURSAK"
+msgstr "БУРСАК"
+
+msgid "BUTCHER"
+msgstr "МЯСНИК"
+
+msgid "BUTUSOV"
+msgstr "БУТУСОВ"
+
+msgid "BYSTANDER"
+msgstr "СВИДЕТЕЛЬ"
+
+msgid "Baburin"
+msgstr "Бабурин"
+
+msgid "Baggy pants made of swishy, shiny nylon. Worn with white sneakers for maximum mobility."
+msgstr "Широкие штаны из шуршащего блестящего нейлона. С белыми кроссовками — для максимальной подвижности."
+
+msgid "Baggy pants with sneakers. Probably a size too big."
+msgstr "Мешковатые штаны с кроссовками. Пожалуй, на размер великоваты."
+
+msgid "Balabin"
+msgstr "Балабин"
+
+msgid "Ballistic steel helmet designed for entry teams and special forces. It's weight can cause injuries if worn for too long."
+msgstr "Стальной бронешлем для штурмовых групп и спецназа. Из-за большого веса долгое ношение может привести к травмам."
+
+msgid "Ballistic steel helmet designed for entry teams and special forces. The visor has been removed for comfort."
+msgstr "Стальной бронешлем для штурмовых групп и спецназа. Забрало снято ради удобства."
+
+msgid "Ballistic steel helmet designed for special police forces. It is equipped with a slotted steel visor."
+msgstr "Стальной бронешлем для спецподразделений милиции. Оснащён стальным забралом со смотровой щелью."
+
+msgid "Ballistic steel helmet designed for special police forces. It's rated to stop pistol cartridges. The visor was removed for comfort."
+msgstr "Стальной бронешлем для спецподразделений милиции. Выдерживает пистолетные пули. Забрало снято ради удобства."
+
+msgid "Ballistic steel helmet designed for special police forces. Since it weighs over 4 kilograms, it's not recommended to wear it for extended periods."
+msgstr "Стальной бронешлем для спецподразделений милиции. Весит более 4 килограммов, поэтому долго носить его не рекомендуется."
+
+msgid "Ballistic steel helmet replacing the STSh-81 as a cheaper revision. It's rated to stop pistol rounds and fragmentation."
+msgstr "Стальной бронешлем, пришедший на смену СТШ-81 как более дешёвая версия. Защищает от пистолетных пуль и осколков."
+
+msgid "Ballistic titanium helmet made of 3 seperate plates laced together. It's rated to stop pistol rounds."
+msgstr "Титановый бронешлем из трёх скреплённых между собой пластин. Защищает от пистолетных пуль."
+
+msgid "Ballistic titanium helmet sold for commercial use."
+msgstr "Титановый бронешлем, поставляемый на коммерческий рынок."
+
+msgid "Ballistic titanium helmet sold for commercial use. Composite materials make it stronger than other helmets."
+msgstr "Титановый бронешлем для коммерческого рынка. Композитные материалы делают его прочнее других шлемов."
+
+msgid "Bandages will stop your bleeding, allowing you to slowly heal back to full health."
+msgstr "Бинты останавливают кровотечение, позволяя постепенно восстановить здоровье до максимума."
+
+msgid "Bandits Found Dead, No Trace Of Killer"
+msgstr "Бандиты найдены мёртвыми, убийца не оставил следов"
+
+msgid "Bandits Kill Several SMOG Officers, Reports Say"
+msgstr "По сообщениям, бандиты убили нескольких сотрудников СМОГ"
+
+msgid "Bandits Killed By SMOG In Total Assault"
+msgstr "Бандиты уничтожены в ходе тотального штурма СМОГ"
+
+msgid "Bandits Killed, but Negotiations Prevailed"
+msgstr "Бандиты убиты, но переговоры всё же увенчались успехом"
+
+msgid "Bandits and SMOG Take Losses During Tense, Successful Negotiations"
+msgstr "Обе стороны понесли потери в ходе напряжённых, но удачных переговоров"
+
+msgid "Banking prospects continue to look grim"
+msgstr "Перспективы банковского сектора остаются мрачными"
+
+msgid "Banks to curb inflation by distributing vouchers"
+msgstr "Банки обуздают инфляцию раздачей ваучеров"
+
+msgid "Banned from lobby."
+msgstr "Вы заблокированы в лобби."
+
+msgid "Baratov"
+msgstr "Баратов"
+
+msgid "Bartek"
+msgstr "Бартек"
+
+msgid "Bartolomeu"
+msgstr "Бартоломеу"
+
+msgid "Bartosiak"
+msgstr "Бартосяк"
+
+msgid "Baryshev"
+msgstr "Барышев"
+
+msgid "Belic"
+msgstr "Белич"
+
+msgid "Belt-fed machine gun, taken from old storage."
+msgstr "Пулемёт с ленточным питанием со старых складов."
+
+msgid "Berezin"
+msgstr "Березин"
+
+msgid "Bestuzhev Arrested In Police Shootout"
+msgstr "Бестужев арестован в ходе перестрелки с милицией"
+
+msgid "Bestuzhev Arrested!"
+msgstr "Бестужев арестован!"
+
+msgid "Bestuzhev Arrested, Zelenomash Members Killed"
+msgstr "Бестужев арестован, боевики Зеленомаша ликвидированы"
+
+msgid "Bestuzhev Detained, Zelenomash Decapitated"
+msgstr "Бестужев задержан, Зеленомаш обезглавлен"
+
+msgid "Bestuzhev Escapes Arrest Amid Police Shootout"
+msgstr "Бестужев ушёл от ареста в ходе перестрелки"
+
+msgid "Bestuzhev Killed By Police 'Robin Hoods'"
+msgstr "Бестужев убит милицейскими «Робин Гудами»"
+
+msgid "Bestuzhev Killed In Police Sting"
+msgstr "Бестужев ликвидирован в ходе милицейской облавы"
+
+msgid "Bestuzhev trial dismissed - corruption suspected"
+msgstr "Дело Бестужева закрыто — подозревают коррупцию"
+
+msgid "Blach"
+msgstr "Блах"
+
+msgid "Blindfire"
+msgstr "Стрельба вслепую"
+
+msgid "Bloody Massacre Leaves Bandits, SMOG Officers Dead"
+msgstr "Кровавая бойня унесла жизни бандитов и бойцов СМОГ"
+
+msgid "Bloody Massacre Leaves No Apparent Survivors"
+msgstr "Кровавая бойня: выживших, похоже, нет"
+
+msgid "Bobrov"
+msgstr "Бобров"
+
+msgid "Bobrovsky"
+msgstr "Бобровский"
+
+msgid "Bolt-action hunting rifle manufactured for civilian markets."
+msgstr "Охотничья винтовка с продольно-скользящим затвором для гражданского рынка."
+
+msgid "Boris"
+msgstr "Борис"
+
+msgid "Brevda"
+msgstr "Бревда"
+
+msgid "Bricklayer"
+msgstr "Каменщик"
+
+msgid "Broken beer bottle."
+msgstr "Разбитая пивная бутылка."
+
+msgid "Broker"
+msgstr "Брокер"
+
+msgid "Bullpup rifle equipped with a grenade launcher."
+msgstr "Автомат булл-пап с подствольным гранатомётом."
+
+msgid "Bulychev"
+msgstr "Булычёв"
+
+msgid "Bundle of wooden planks."
+msgstr "Связка деревянных досок."
+
+msgid "Bursak"
+msgstr "Бурсак"
+
+msgid "Butcher"
+msgstr "Мясник"
+
+msgid "Butusov"
+msgstr "Бутусов"
+
+msgid "CAMERA"
+msgstr "ФОТОАППАРАТ"
+
+msgid "CANCEL"
+msgstr "ОТМЕНА"
+
+msgid "CANT AFFORD"
+msgstr "НЕ ХВАТАЕТ"
+
+msgid "CARBINE"
+msgstr "КАРАБИН"
+
+msgid "CAROUSEL BANK"
+msgstr "КАРУСЕЛЬ БАНК"
+
+msgid "CARPENTER"
+msgstr "ПЛОТНИК"
+
+msgid "CASH "
+msgstr "НАЛ. "
+
+msgid "CCCP/URSS"
+msgstr "СССР"
+
+msgid "CHAGIN"
+msgstr "ЧАГИН"
+
+msgid "CHANGE"
+msgstr "СДАЧА"
+
+msgid "CHEAP TRACK PANTS FOR FRUGAL ATHLETES."
+msgstr "ДЕШЁВЫЕ СПОРТИВНЫЕ ШТАНЫ ДЛЯ ЭКОНОМНЫХ СПОРТСМЕНОВ."
+
+msgid "CHEBYKIN"
+msgstr "ЧЕБЫКИН"
+
+msgid "CHEF"
+msgstr "ПОВАР"
+
+msgid "CHEKHOV"
+msgstr "ЧЕХОВ"
+
+msgid "CHELYABINSK"
+msgstr "ЧЕЛЯБИНСК"
+
+msgid "CHEMIST"
+msgstr "ХИМИК"
+
+msgid "CHERNIK"
+msgstr "ЧЕРНИК"
+
+msgid "CHERTOV"
+msgstr "ЧЕРТОВ"
+
+msgid "CHINOS (A)"
+msgstr "ЧИНОСЫ (А)"
+
+msgid "CHINOS (B)"
+msgstr "ЧИНОСЫ (Б)"
+
+msgid "CHOOSE GAMEMODE"
+msgstr "ВЫБОР РЕЖИМА"
+
+msgid "CHOOSE LEVEL"
+msgstr "ВЫБОР УРОВНЯ"
+
+msgid "CIGARETTE"
+msgstr "СИГАРЕТА"
+
+msgid "CIRCULAR SAW"
+msgstr "ДИСКОВАЯ ПИЛА"
+
+msgid "CITY"
+msgstr "ГОРОД"
+
+msgid "CLEANER"
+msgstr "УБОРЩИК"
+
+msgid "CLOSE"
+msgstr "ЗАКРЫТЬ"
+
+msgid "COMMANDER"
+msgstr "КОМАНДИР"
+
+msgid "COMPLETE"
+msgstr "ВЫПОЛНЕНО"
+
+msgid "CONSTRUCT MAKESHIFT BARRIERS. INCLUDES 4 CHARGES."
+msgstr "ДЛЯ ПОСТРОЙКИ САМОДЕЛЬНЫХ БАРРИКАД. ХВАТАЕТ НА 4 УСТАНОВКИ."
+
+msgid "CONSULTANT"
+msgstr "КОНСУЛЬТАНТ"
+
+msgid "CONTRIBUTORS"
+msgstr "УЧАСТНИКИ"
+
+msgid "CONTROLLER"
+msgstr "КОНТРОЛЁР"
+
+msgid "COPY LOBBY ID"
+msgstr "КОПИРОВАТЬ ID ЛОББИ"
+
+msgid "COURTYARD IN THE SUBURBAN DISTRICT."
+msgstr "ДВОР В СПАЛЬНОМ РАЙОНЕ."
+
+msgid "COVERALLS"
+msgstr "СПЕЦОВКА"
+
+msgid "CREDITS"
+msgstr "ТИТРЫ"
+
+msgid "CUSTOMIZE"
+msgstr "ВНЕШНОСТЬ"
+
+msgid "CZACHOWSKI"
+msgstr "ЧАХОВСКИЙ"
+
+msgid "Called 1 number."
+msgstr "Сделан 1 звонок."
+
+msgid "Called 2 numbers."
+msgstr "Сделано 2 звонка."
+
+msgid "Called all numbers!"
+msgstr "Сделаны все звонки!"
+
+msgid "Can you all add me after this game? I loved playing with you guys!"
+msgstr "Добавите меня в друзья после матча? Мне так понравилось с вами играть!"
+
+msgid "Cannot place on upright human."
+msgstr "Нельзя установить на стоящего человека."
+
+msgid "Carbine variant of AKS-74, common with police units."
+msgstr "Укороченный вариант АКС-74, часто встречается у милиции."
+
+msgid "Carpenter"
+msgstr "Плотник"
+
+msgid "Cellular phone."
+msgstr "Сотовый телефон."
+
+msgid "Chagin"
+msgstr "Чагин"
+
+msgid "Change Communication Mode (Radio/Pager)"
+msgstr "Режим связи (Рация/Пейджер)"
+
+msgid "Cheap concealable rifle designed for police units."
+msgstr "Дешёвый компактный автомат для подразделений милиции."
+
+msgid "Cheap foreign submachine gun."
+msgstr "Дешёвый импортный пистолет-пулемёт."
+
+msgid "Cheap lager."
+msgstr "Дешёвое светлое пиво."
+
+msgid "Cheap track pants for frugal athletes."
+msgstr "Дешёвые спортивные штаны для экономных спортсменов."
+
+msgid "Chebykin"
+msgstr "Чебыкин"
+
+msgid "Chef"
+msgstr "Повар"
+
+msgid "Chekhov"
+msgstr "Чехов"
+
+msgid "Chelyabinsk"
+msgstr "Челябинск"
+
+msgid "Chemist"
+msgstr "Химик"
+
+msgid "Chernik"
+msgstr "Черник"
+
+msgid "Chertov"
+msgstr "Чертов"
+
+msgid "Chinos (A)"
+msgstr "Чиносы (А)"
+
+msgid "Chinos (B)"
+msgstr "Чиносы (Б)"
+
+msgid "Cigarette"
+msgstr "Сигарета"
+
+msgid "Circular concrete saw from the hardware store."
+msgstr "Дисковая пила по бетону из хозмага."
+
+msgid "Cleaner"
+msgstr "Уборщик"
+
+msgid "Cleared path points."
+msgstr "Точки пути очищены."
+
+msgid "Click on end-of-game headshots to save them here."
+msgstr "Нажмите на портреты в конце матча, чтобы сохранить их здесь."
+
+msgid "Click on end-of-round newspaper photos to save them here."
+msgstr "Нажмите на фото в газете в конце раунда, чтобы сохранить его здесь."
+
+msgid "Color Depth: 12"
+msgstr "Глубина цвета: 12"
+
+msgid "Color Depth: 16"
+msgstr "Глубина цвета: 16"
+
+msgid "Color Depth: 24"
+msgstr "Глубина цвета: 24"
+
+msgid "Color Depth: 8"
+msgstr "Глубина цвета: 8"
+
+msgid "Common screwdriver."
+msgstr "Обычная отвёртка."
+
+msgid "Common switchblade."
+msgstr "Обычный выкидной нож."
+
+msgid "Common workman's hammer."
+msgstr "Обычный рабочий молоток."
+
+msgid "Compact submachine gun issued to patrol police."
+msgstr "Компактный пистолет-пулемёт патрульной милиции."
+
+msgid "Concealable submachine gun designed for police units."
+msgstr "Пистолет-пулемёт скрытого ношения для милиции."
+
+msgid "Construct makeshift barriers. Includes 4 charges."
+msgstr "Для постройки самодельных баррикад. Хватает на 4 установки."
+
+msgid "Consultant"
+msgstr "Консультант"
+
+msgid "Contains %sP"
+msgstr "Внутри %sР"
+
+msgid "Contract killings - how to protect yourself"
+msgstr "Заказные убийства — как уберечь себя"
+
+msgid "Copyright 2026 Hipton. All Rights Reserved."
+msgstr "Copyright 2026 Hipton. Все права защищены."
+
+msgid "Corruption - is some necessary?"
+msgstr "Коррупция — а вдруг без неё нельзя?"
+
+msgid "Cosmetic"
+msgstr "Косметика"
+
+msgid "Courtyard in the suburban district."
+msgstr "Двор в спальном районе."
+
+msgid "Coveralls"
+msgstr "Спецовка"
+
+msgid "Crouch walking is completely silent."
+msgstr "Ходьба в приседе абсолютно бесшумна."
+
+msgid "Crouch/Get Up"
+msgstr "Присесть / встать"
+
+msgid "Current map/mode -"
+msgstr "Карта / режим -"
+
+msgid "Current tool: none"
+msgstr "Инструмент: нет"
+
+msgid "Czachowski"
+msgstr "Чаховский"
+
+msgid "DANILA"
+msgstr "ДАНИЛА"
+
+msgid "DATE OF REGISTRATION"
+msgstr "ДАТА РЕГИСТРАЦИИ"
+
+msgid "DEATHMATCH"
+msgstr "БОЙ НАСМЕРТЬ"
+
+msgid "DEBUG BOX"
+msgstr "ТЕСТОВЫЙ ЯЩИК"
+
+msgid "DEFAULT"
+msgstr "БАЗОВЫЙ"
+
+msgid "DEFEND"
+msgstr "ОБОРОНА"
+
+msgid "DEFENDER"
+msgstr "ЗАЩИТНИК"
+
+msgid "DEGTYAREV"
+msgstr "ДЕГТЯРЁВ"
+
+msgid "DEJMEK"
+msgstr "ДЕЙМЕК"
+
+msgid "DELETE"
+msgstr "УДАЛИТЬ"
+
+msgid "DEMI-SEASON JACKET "
+msgstr "ДЕМИСЕЗОННАЯ КУРТКА "
+
+msgid "DEMI-SEASON JACKET (BZH-SN 61)"
+msgstr "ДЕМИСЕЗОННАЯ КУРТКА (БЖ-СН 61)"
+
+msgid "DEMI-SEASON JACKET (VERA-M)"
+msgstr "ДЕМИСЕЗОННАЯ КУРТКА (ВЕРА-М)"
+
+msgid "DEMI-SEASON PANTS"
+msgstr "ДЕМИСЕЗОННЫЕ БРЮКИ"
+
+msgid "DEMICHEV"
+msgstr "ДЕМИЧЕВ"
+
+msgid "DENIM JACKET (A)"
+msgstr "ДЖИНСОВКА (А)"
+
+msgid "DENIM JACKET (B)"
+msgstr "ДЖИНСОВКА (Б)"
+
+msgid "DENIS"
+msgstr "ДЕНИС"
+
+msgid "DEPOSIT"
+msgstr "ВНЕСЕНИЕ"
+
+msgid "DERZHAVIN"
+msgstr "ДЕРЖАВИН"
+
+msgid "DESK LAMP"
+msgstr "НАСТОЛЬНАЯ ЛАМПА"
+
+msgid "DESPERATION"
+msgstr "ОТЧАЯНИЕ"
+
+msgid "DETONATOR"
+msgstr "ДЕТОНАТОР"
+
+msgid "DETZER"
+msgstr "ДЕТЦЕР"
+
+msgid "DEV TEAM"
+msgstr "РАЗРАБОТЧИКИ"
+
+msgid "DIMITROVICH"
+msgstr "ДИМИТРОВИЧ"
+
+msgid "DIRECT CONNECT"
+msgstr "ПРЯМОЕ ПОДКЛЮЧЕНИЕ"
+
+msgid "DISABLES NEGOTIATION, SHOOT TO KILL!"
+msgstr "ОТКЛЮЧАЕТ ПЕРЕГОВОРЫ — ОГОНЬ НА ПОРАЖЕНИЕ!"
+
+msgid "DISPLAYNAME"
+msgstr "ИМЯ ИГРОКА"
+
+msgid "DISTRICT"
+msgstr "РАЙОН"
+
+msgid "DMITRIYEVICH"
+msgstr "ДМИТРИЕВИЧ"
+
+msgid "DMITRY"
+msgstr "ДМИТРИЙ"
+
+msgid "DOCTOR"
+msgstr "ВРАЧ"
+
+msgid "DOLGOV"
+msgstr "ДОЛГОВ"
+
+msgid "DOOR"
+msgstr "ДВЕРЬ"
+
+msgid "DORIAN"
+msgstr "ДОРИАН"
+
+msgid "DOUBLE-BREASTED JACKET"
+msgstr "ДВУБОРТНЫЙ ПИДЖАК"
+
+msgid "DOUBLE-BREASTED SUIT JACKET"
+msgstr "ДЕЛОВОЙ ДВУБОРТНЫЙ ПИДЖАК"
+
+msgid "DRAFTER"
+msgstr "ЧЕРТЁЖНИК"
+
+msgid "DRILL"
+msgstr "ДРЕЛЬ"
+
+msgid "DRIVER"
+msgstr "ВОДИТЕЛЬ"
+
+msgid "DROZD"
+msgstr "ДРОЗД"
+
+msgid "DROZDETSKY"
+msgstr "ДРОЗДЕЦКИЙ"
+
+msgid "DRUNKARD"
+msgstr "АЛКАШ"
+
+msgid "DUBIN"
+msgstr "ДУБИН"
+
+msgid "DUCHOSLAV"
+msgstr "ДУХОСЛАВ"
+
+msgid "DUDKO"
+msgstr "ДУДКО"
+
+msgid "DUFFEL BAG"
+msgstr "СПОРТСУМКА"
+
+msgid "DUMMY GRENADE"
+msgstr "УЧЕБНАЯ ГРАНАТА"
+
+msgid "DUNAYEV"
+msgstr "ДУНАЕВ"
+
+msgid "DURIC"
+msgstr "ДЖУРИЧ"
+
+msgid "DYATLOV"
+msgstr "ДЯТЛОВ"
+
+msgid "DYNKIN"
+msgstr "ДЫНКИН"
+
+msgid "Danila"
+msgstr "Данила"
+
+msgid "Decrement Movement State (Run/Walk/Aim)"
+msgstr "Замедлить шаг (Бег/Шаг/Прицел)"
+
+msgid "Defended hostage."
+msgstr "Заложник удержан."
+
+msgid "Degtyarev"
+msgstr "Дегтярёв"
+
+msgid "Dejmek"
+msgstr "Деймек"
+
+msgid "Demi-season Jacket "
+msgstr "Демисезонная куртка "
+
+msgid "Demi-season Jacket (BZh-SN 61)"
+msgstr "Демисезонная куртка (БЖ-СН 61)"
+
+msgid "Demi-season Jacket (Vera-M)"
+msgstr "Демисезонная куртка (Вера-М)"
+
+msgid "Demi-season Pants"
+msgstr "Демисезонные брюки"
+
+msgid "Demichev"
+msgstr "Демичев"
+
+msgid "Denim Jacket (A)"
+msgstr "Джинсовка (А)"
+
+msgid "Denim Jacket (B)"
+msgstr "Джинсовка (Б)"
+
+msgid "Denis"
+msgstr "Денис"
+
+msgid "Depot this duffel bag at the 'SECURE CASH' objective marker, or negotiate \t\t\tfor more. The bag spawns with a random amount of cash between 500P and 4000P. Inspect with %s/%s to see how much is inside."
+msgstr "Отнесите эту сумку к метке цели «СДАТЬ НАЛИЧНЫЕ» или выторгуйте \t\t\tбольше. В сумке появляется случайная сумма от 500Р до 4000Р. Осмотрите её (%s/%s), чтобы узнать, сколько внутри."
+
+msgid "Deranged Bandits Execute Hostage, Family Mourns"
+msgstr "Обезумевшие бандиты казнили заложника, семья в трауре"
+
+msgid "Derzhavin"
+msgstr "Державин"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "Desperation"
+msgstr "Отчаяние"
+
+msgid "Despite Bloody Shootout, Hostage Was Released"
+msgstr "Несмотря на кровавую перестрелку, заложника отпустили"
+
+msgid "Despite SMOG Casualties, Negotiations Successful With Zelenomash"
+msgstr "Несмотря на потери СМОГ, переговоры с Зеленомашем состоялись"
+
+msgid "Detained the VIP immediately!"
+msgstr "VIP задержан мгновенно!"
+
+msgid "Detained the VIP."
+msgstr "VIP задержан."
+
+msgid "Detonate"
+msgstr "Подорвать"
+
+msgid "Detzer"
+msgstr "Детцер"
+
+msgid "Development Help, Zheltogorod FM"
+msgstr "Помощь в разработке, Желтогород FM"
+
+msgid "Dial a number first!"
+msgstr "Сначала наберите номер!"
+
+msgid "Dial a number with %s! After dialing the phone will start ringing, hold it up to your ear with %s/%s to complete the call! Make sure to stay near the 'ESCORT VIP' objective marker."
+msgstr "Наберите номер клавишей %s! Когда пойдут гудки, поднесите трубку к уху (%s/%s), чтобы завершить звонок! Не отходите от метки цели «СОПРОВОДИТЬ VIP»."
+
+msgid "Didn't kill hostage."
+msgstr "Заложник не пострадал по вашей вине."
+
+msgid "Dimitrovich"
+msgstr "Димитрович"
+
+msgid "Disables negotiation, shoot to kill!"
+msgstr "Отключает переговоры — огонь на поражение!"
+
+msgid "District"
+msgstr "Район"
+
+msgid "Dithering"
+msgstr "Дизеринг"
+
+msgid "Dmitriyevich"
+msgstr "Дмитриевич"
+
+msgid "Dmitry"
+msgstr "Дмитрий"
+
+msgid "Doctor"
+msgstr "Врач"
+
+msgid "Dolgov"
+msgstr "Долгов"
+
+msgid "Dolzhenkov gives meandering speech to disinterested assembly"
+msgstr "Долженков выступил со сбивчивой речью перед скучающей думой"
+
+msgid "Dolzhenkov polls well with elderly and infirmed"
+msgstr "Долженков лидирует в опросах среди пожилых и немощных"
+
+msgid "Door"
+msgstr "Дверь"
+
+msgid "Dorian"
+msgstr "Дориан"
+
+msgid "Double-breasted Jacket"
+msgstr "Двубортный пиджак"
+
+msgid "Double-breasted Suit Jacket"
+msgstr "Деловой двубортный пиджак"
+
+msgid "Drafter"
+msgstr "Чертёжник"
+
+msgid "Dragunov's modernized sniper rifle."
+msgstr "Модернизированная снайперская винтовка Драгунова."
+
+msgid "Drill"
+msgstr "Сверлить"
+
+msgid "Drink"
+msgstr "Выпить"
+
+msgid "Driver"
+msgstr "Водитель"
+
+msgid "Drop/Throw Item"
+msgstr "Бросить / кинуть"
+
+msgid "Drozd"
+msgstr "Дрозд"
+
+msgid "Drozdetsky"
+msgstr "Дроздецкий"
+
+msgid "Dubin"
+msgstr "Дубин"
+
+msgid "Duchoslav"
+msgstr "Духослав"
+
+msgid "Dudko"
+msgstr "Дудко"
+
+msgid "Dunayev"
+msgstr "Дунаев"
+
+msgid "Duric"
+msgstr "Джурич"
+
+msgid "Dyatlov"
+msgstr "Дятлов"
+
+msgid "Dying is bad."
+msgstr "Умирать — плохо."
+
+msgid "Dynkin"
+msgstr "Дынкин"
+
+msgid "EASY TARGET"
+msgstr "ЛЁГКАЯ МИШЕНЬ"
+
+msgid "EDUARD"
+msgstr "ЭДУАРД"
+
+msgid "EDVIN"
+msgstr "ЭДВИН"
+
+msgid "EHLERT"
+msgstr "ЭЛЕРТ"
+
+msgid "ELECTRICIAN"
+msgstr "ЭЛЕКТРИК"
+
+msgid "ELIAS"
+msgstr "ЭЛИАС"
+
+msgid "EMIL"
+msgstr "ЭМИЛЬ"
+
+msgid "ENABLED SETTINGS"
+msgstr "АКТИВНЫЕ НАСТРОЙКИ"
+
+msgid "ENABLES REPUTATION, WHICH PUNISHES KILLING AND REWARDS NEGOTIATION."
+msgstr "ВКЛЮЧАЕТ РЕПУТАЦИЮ: НАКАЗЫВАЕТ ЗА УБИЙСТВА И ПООЩРЯЕТ ПЕРЕГОВОРЫ."
+
+msgid "ENFORCER"
+msgstr "СИЛОВИК"
+
+msgid "ENGINEER"
+msgstr "ИНЖЕНЕР"
+
+msgid "EQUIPMENT NAME"
+msgstr "НАЗВАНИЕ СНАРЯЖЕНИЯ"
+
+msgid "ESCORT VIP"
+msgstr "СОПРОВОДИТЬ VIP"
+
+msgid "EUGEN"
+msgstr "ЭУГЕН"
+
+msgid "EVERYBODY'S ARMED"
+msgstr "ВСЕ ВООРУЖЕНЫ"
+
+msgid "EXAMPLE"
+msgstr "ПРИМЕР"
+
+msgid "EXPERIMENT AND LEARN THE ROPES."
+msgstr "ПОЭКСПЕРИМЕНТИРУЙТЕ И ОСВОЙТЕСЬ С МЕХАНИКАМИ."
+
+msgid "EXPLOSIVE CHARGE"
+msgstr "ПОДРЫВНОЙ ЗАРЯД"
+
+msgid "Edit Keybinds"
+msgstr "Настроить клавиши"
+
+msgid "Eduard"
+msgstr "Эдуард"
+
+msgid "Edvin"
+msgstr "Эдвин"
+
+msgid "Ehlert"
+msgstr "Элерт"
+
+msgid "Electric hand drill."
+msgstr "Ручная электродрель."
+
+msgid "Electrician"
+msgstr "Электрик"
+
+msgid "Elias"
+msgstr "Элиас"
+
+msgid "Emil"
+msgstr "Эмиль"
+
+msgid "Enables reputation, which punishes killing and rewards negotiation."
+msgstr "Включает репутацию: наказывает за убийства и поощряет переговоры."
+
+msgid "Engineer"
+msgstr "Инженер"
+
+msgid "Enter password here"
+msgstr "Введите пароль"
+
+msgid "Equipment"
+msgstr "Снаряжение"
+
+msgid "Escort the VIP to the 'ESCORT VIP' objective markers where he will make a call. When the VIP makes 3 calls you win. Waves of SMOG officers will try to stop you."
+msgstr "Сопроводите VIP к меткам цели «СОПРОВОДИТЬ VIP», чтобы он смог позвонить. 3 звонка принесут вам победу. Волны бойцов СМОГ попытаются вас остановить."
+
+msgid "Eugen"
+msgstr "Эуген"
+
+msgid "Eventually detained the VIP."
+msgstr "VIP всё-таки задержан."
+
+msgid "Everybody's Armed"
+msgstr "Все вооружены"
+
+msgid "Everyone has their own personality."
+msgstr "У каждого свой характер."
+
+msgid "Exchange this duffel bag for the hostage. Inspect it with %s/%s to see how much cash \t\t\tis inside, it can vary from 500P to 4000P. Money can be taken in and out with %s while inspecting to adjust the deal."
+msgstr "Обменяйте эту сумку на заложника. Осмотрите её (%s/%s), чтобы узнать, сколько \t\t\tвнутри — от 500Р до 4000Р. Во время осмотра деньги можно вынимать и добавлять клавишей %s, чтобы скорректировать сделку."
+
+msgid "Experiment and learn the ropes."
+msgstr "Поэкспериментируйте и освойтесь с механиками."
+
+msgid "Eye color"
+msgstr "Цвет глаз"
+
+msgid "FAAS"
+msgstr "ФААС"
+
+msgid "FABIJAN"
+msgstr "ФАБИЯН"
+
+msgid "FACTION INFO"
+msgstr "О ФРАКЦИИ"
+
+msgid "FACTORY OVERALLS WORN OVER A SWEATSHIRT."
+msgstr "ЗАВОДСКОЙ КОМБИНЕЗОН ПОВЕРХ ТОЛСТОВКИ."
+
+msgid "FAMILY"
+msgstr "СЕМЬЯ"
+
+msgid "FARMER"
+msgstr "ФЕРМЕР"
+
+msgid "FATIGUE JACKET"
+msgstr "ПОЛЕВАЯ КУРТКА"
+
+msgid "FATIGUE JACKET (BULLETPROOF VEST) (A)"
+msgstr "ПОЛЕВАЯ КУРТКА (БРОНЕЖИЛЕТ) (А)"
+
+msgid "FATIGUE JACKET (BULLETPROOF VEST) (B)"
+msgstr "ПОЛЕВАЯ КУРТКА (БРОНЕЖИЛЕТ) (Б)"
+
+msgid "FATIGUE JACKET (KASKAD-0) (A)"
+msgstr "ПОЛЕВАЯ КУРТКА (КАСКАД-0) (А)"
+
+msgid "FATIGUE JACKET (KASKAD-0) (B)"
+msgstr "ПОЛЕВАЯ КУРТКА (КАСКАД-0) (Б)"
+
+msgid "FATIGUE JACKET (LIFE VEST) (A)"
+msgstr "ПОЛЕВАЯ КУРТКА (СПАСЖИЛЕТ) (А)"
+
+msgid "FATIGUE JACKET (LIFE VEST) (B)"
+msgstr "ПОЛЕВАЯ КУРТКА (СПАСЖИЛЕТ) (Б)"
+
+msgid "FATIGUE JACKET (PATROL VEST) (A)"
+msgstr "ПОЛЕВАЯ КУРТКА (ПАТРУЛЬНЫЙ ЖИЛЕТ) (А)"
+
+msgid "FATIGUE JACKET (PATROL VEST) (B)"
+msgstr "ПОЛЕВАЯ КУРТКА (ПАТРУЛЬНЫЙ ЖИЛЕТ) (Б)"
+
+msgid "FATIGUE JACKET (VERA-M) (A)"
+msgstr "ПОЛЕВАЯ КУРТКА (ВЕРА-М) (А)"
+
+msgid "FATIGUE JACKET (VERA-M) (B)"
+msgstr "ПОЛЕВАЯ КУРТКА (ВЕРА-М) (Б)"
+
+msgid "FATIGUE PANTS"
+msgstr "ПОЛЕВЫЕ БРЮКИ"
+
+msgid "FATIGUE PANTS (A)"
+msgstr "ПОЛЕВЫЕ БРЮКИ (А)"
+
+msgid "FEDEROVICH"
+msgstr "ФЁДОРОВИЧ"
+
+msgid "FEDIN"
+msgstr "ФЕДИН"
+
+msgid "FERDINAND"
+msgstr "ФЕРДИНАНД"
+
+msgid "FIEDOROWICZ"
+msgstr "ФЕДОРОВИЧ"
+
+msgid "FIGHTER"
+msgstr "БОЕЦ"
+
+msgid "FILATOV"
+msgstr "ФИЛАТОВ"
+
+msgid "FILIP"
+msgstr "ФИЛИПП"
+
+msgid "FIRE STARTER"
+msgstr "ПОДЖИГАТЕЛЬ"
+
+msgid "FIRM"
+msgstr "ФИРМА"
+
+msgid "FIRM (PRACTICE)"
+msgstr "ФИРМА (ТРЕНИР.)"
+
+msgid "FISHER"
+msgstr "РЫБАК"
+
+msgid "FITTER"
+msgstr "МОНТАЖНИК"
+
+msgid "FLANKER"
+msgstr "ФЛАНГОВЫЙ"
+
+msgid "FLASH GRENADE"
+msgstr "СВЕТОШУМОВАЯ"
+
+msgid "FOLLOW ME"
+msgstr "ЗА МНОЙ"
+
+msgid "FOLLOWING YOU"
+msgstr "ИДЁТ ЗА ВАМИ"
+
+msgid "FOMIN"
+msgstr "ФОМИН"
+
+msgid "FORMAL, DOUBLE-PLEATED SLACKS."
+msgstr "КЛАССИЧЕСКИЕ БРЮКИ СО СТРЕЛКАМИ И ДВОЙНЫМИ СКЛАДКАМИ."
+
+msgid "FORMANEK"
+msgstr "ФОРМАНЕК"
+
+msgid "FORMOZEV"
+msgstr "ФОРМОЗОВ"
+
+msgid "FOUSEK"
+msgstr "ФОУСЕК"
+
+msgid "FRAG GRENADE"
+msgstr "ОСКОЛОЧНАЯ ГРАНАТА"
+
+msgid "FRANK"
+msgstr "ФРАНК"
+
+msgid "FRANTSEVICH"
+msgstr "ФРАНЦЕВИЧ"
+
+msgid "FREE"
+msgstr "БЕСПЛ."
+
+msgid "FREE MARKET KITS"
+msgstr "НАБОРЫ СВОБОДНОГО РЫНКА"
+
+msgid "FREEPLAY"
+msgstr "СВОБОДНАЯ ИГРА"
+
+msgid "FRIDOLIN"
+msgstr "ФРИДОЛИН"
+
+msgid "FYODOR"
+msgstr "ФЁДОР"
+
+msgid "Faas"
+msgstr "Фаас"
+
+msgid "Fabijan"
+msgstr "Фабиян"
+
+msgid "Factory overalls worn over a sweatshirt."
+msgstr "Заводской комбинезон поверх толстовки."
+
+msgid "Failed to join lobby for reason: %s Please retry."
+msgstr "Не удалось войти в лобби: %s Попробуйте ещё раз."
+
+msgid "False"
+msgstr "Выкл."
+
+msgid "Farmer"
+msgstr "Фермер"
+
+msgid "Fatigue Jacket"
+msgstr "Полевая куртка"
+
+msgid "Fatigue Jacket (Bulletproof Vest) (A)"
+msgstr "Полевая куртка (бронежилет) (А)"
+
+msgid "Fatigue Jacket (Bulletproof Vest) (B)"
+msgstr "Полевая куртка (бронежилет) (Б)"
+
+msgid "Fatigue Jacket (Kaskad-0) (A)"
+msgstr "Полевая куртка (Каскад-0) (А)"
+
+msgid "Fatigue Jacket (Kaskad-0) (B)"
+msgstr "Полевая куртка (Каскад-0) (Б)"
+
+msgid "Fatigue Jacket (Life Vest) (A)"
+msgstr "Полевая куртка (спасжилет) (А)"
+
+msgid "Fatigue Jacket (Life Vest) (B)"
+msgstr "Полевая куртка (спасжилет) (Б)"
+
+msgid "Fatigue Jacket (Patrol Vest) (A)"
+msgstr "Полевая куртка (патрульный жилет) (А)"
+
+msgid "Fatigue Jacket (Patrol Vest) (B)"
+msgstr "Полевая куртка (патрульный жилет) (Б)"
+
+msgid "Fatigue Jacket (Vera-M) (A)"
+msgstr "Полевая куртка (Вера-М) (А)"
+
+msgid "Fatigue Jacket (Vera-M) (B)"
+msgstr "Полевая куртка (Вера-М) (Б)"
+
+msgid "Fatigue Pants"
+msgstr "Полевые брюки"
+
+msgid "Fatigue Pants (A)"
+msgstr "Полевые брюки (А)"
+
+msgid "Federovich"
+msgstr "Фёдорович"
+
+msgid "Fedin"
+msgstr "Федин"
+
+msgid "Fellow undercover cops are marked with a red icon. Work with them."
+msgstr "Другие агенты под прикрытием отмечены красным значком. Действуйте сообща."
+
+msgid "Ferdinand"
+msgstr "Фердинанд"
+
+msgid "Fiedorowicz"
+msgstr "Федорович"
+
+msgid "Filatov"
+msgstr "Филатов"
+
+msgid "Filip"
+msgstr "Филипп"
+
+msgid "Firm"
+msgstr "Фирма"
+
+msgid "Firm (Practice)"
+msgstr "Фирма (Тренир.)"
+
+msgid "Fisher"
+msgstr "Рыбак"
+
+msgid "Fitter"
+msgstr "Монтажник"
+
+msgid "Flashbang stun grenade, produces a flash and a bang."
+msgstr "Светошумовая граната: ослепляет и оглушает."
+
+msgid "Flathead screwdriver."
+msgstr "Плоская отвёртка."
+
+msgid "Fomin"
+msgstr "Фомин"
+
+msgid "Food ration coupons. Not an indicator of wealth."
+msgstr "Продовольственные талоны. Не признак богатства."
+
+msgid "For surviving the previous round, your equipment was recovered:\n\nITEM\n\n(Each unique purchased equipment can only be recovered once.)"
+msgstr "За выживание в прошлом раунде ваше снаряжение сохранено:\n\nПРЕДМЕТ\n\n(Каждое купленное снаряжение можно сохранить только один раз.)"
+
+msgid "Force Ragdoll"
+msgstr "Упасть (рэгдолл)"
+
+msgid "Foreign-made handgun fitted with a silencer."
+msgstr "Импортный пистолет с глушителем."
+
+msgid "Foreign-made submachine gun. Somehow appeared here."
+msgstr "Импортный пистолет-пулемёт. Каким-то образом оказался здесь."
+
+msgid "Formal, double-pleated slacks."
+msgstr "Классические брюки со стрелками и двойными складками."
+
+msgid "Formanek"
+msgstr "Форманек"
+
+msgid "Formozev"
+msgstr "Формозов"
+
+msgid "Fousek"
+msgstr "Фоусек"
+
+msgid "Frag grenade with a lethal radius of 3-4 meters."
+msgstr "Осколочная граната с радиусом поражения 3-4 метра."
+
+msgid "Frank"
+msgstr "Франк"
+
+msgid "Frantsevich"
+msgstr "Францевич"
+
+msgid "Free Market Kits"
+msgstr "Наборы Свободного рынка"
+
+msgid "Freeing..."
+msgstr "Освобождение..."
+
+msgid "Fridolin"
+msgstr "Фридолин"
+
+msgid "Friends Only"
+msgstr "Только для друзей"
+
+msgid "Fullscreen"
+msgstr "Полный экран"
+
+msgid "Funeral held for victims of avalanche"
+msgstr "Прошли похороны жертв схода лавины"
+
+msgid "Fyodor"
+msgstr "Фёдор"
+
+msgid "GALANOV"
+msgstr "ГАЛАНОВ"
+
+msgid "GALLERY"
+msgstr "ГАЛЕРЕЯ"
+
+msgid "GALOWYCH"
+msgstr "ГАЛОВЫХ"
+
+msgid "GAME FINISHED!"
+msgstr "ИГРА ЗАВЕРШЕНА!"
+
+msgid "GAME PROGRESS"
+msgstr "ХОД ИГРЫ"
+
+msgid "GAME PROGRESS - %s"
+msgstr "ХОД ИГРЫ - %s"
+
+msgid "GAME PROGRESS - ?"
+msgstr "ХОД ИГРЫ - ?"
+
+msgid "GAMEPLAY"
+msgstr "ГЕЙМПЛЕЙ"
+
+msgid "GARY"
+msgstr "ГАРИ"
+
+msgid "GAS CAN"
+msgstr "КАНИСТРА"
+
+msgid "GAS GRENADE"
+msgstr "ГАЗОВАЯ ГРАНАТА"
+
+msgid "GAS MASK"
+msgstr "ПРОТИВОГАЗ"
+
+msgid "GENNADIY"
+msgstr "ГЕННАДИЙ"
+
+msgid "GEORGI"
+msgstr "ГЕОРГИ"
+
+msgid "GEORGY"
+msgstr "ГЕОРГИЙ"
+
+msgid "GITSELOV"
+msgstr "ГИЦЕЛОВ"
+
+msgid "GIVER"
+msgstr "МЕЦЕНАТ"
+
+msgid "GIVES SMOG ACTUAL ARMOR THAT PROTECTS THE TORSO AND HEAD."
+msgstr "ВЫДАЁТ СМОГ НАСТОЯЩУЮ БРОНЮ, ЗАЩИЩАЮЩУЮ ТОРС И ГОЛОВУ."
+
+msgid "GNESIN"
+msgstr "ГНЕСИН"
+
+msgid "GOLIC"
+msgstr "ГОЛИЧ"
+
+msgid "GOLIK"
+msgstr "ГОЛИК"
+
+msgid "GOLYSHEV"
+msgstr "ГОЛЫШЕВ"
+
+msgid "GORKY OBL."
+msgstr "ГОРЬКОВСКАЯ ОБЛ."
+
+msgid "GOROKHOVSKY"
+msgstr "ГОРОХОВСКИЙ"
+
+msgid "GOTFRYD"
+msgstr "ГОТФРИД"
+
+msgid "GOTTWALD"
+msgstr "ГОТВАЛЬД"
+
+msgid "GOVOROV"
+msgstr "ГОВОРОВ"
+
+msgid "GRAPH : EARNINGS PER ROUND"
+msgstr "ГРАФИК : ДОХОД ПО РАУНДАМ"
+
+msgid "GREGORCZYK"
+msgstr "ГРЕГОРЧИК"
+
+msgid "GRENADES / MEDICINE"
+msgstr "ГРАНАТЫ / МЕДИЦИНА"
+
+msgid "GRIGORY"
+msgstr "ГРИГОРИЙ"
+
+msgid "GROMEK"
+msgstr "ГРОМЕК"
+
+msgid "GROSMAN"
+msgstr "ГРОСМАН"
+
+msgid "GROZA"
+msgstr "ГРОЗА"
+
+msgid "GROZA AMMO"
+msgstr "ПАТРОНЫ ГРОЗА"
+
+msgid "GRUBER"
+msgstr "ГРУБЕР"
+
+msgid "GRUSHIN"
+msgstr "ГРУШИН"
+
+msgid "GRYAZIN"
+msgstr "ГРЯЗИН"
+
+msgid "GUARD"
+msgstr "ОХРАННИК"
+
+msgid "GULMAN"
+msgstr "ГУЛЬМАН"
+
+msgid "GUN - x3 AMMO"
+msgstr "ОРУЖИЕ - x3 ПАТР."
+
+msgid "GUNMAN"
+msgstr "СТРЕЛОК"
+
+msgid "GUSTAV"
+msgstr "ГУСТАВ"
+
+msgid "Galanov"
+msgstr "Галанов"
+
+msgid "Galowych"
+msgstr "Галовых"
+
+msgid "Game Mechanic Tips"
+msgstr "Подсказки по механикам"
+
+msgid "Gamemode Settings -"
+msgstr "Настройки режима -"
+
+msgid "Gang Disagreements End in Bloody Massacre"
+msgstr "Бандитские разборки закончились кровавой бойней"
+
+msgid "Gary"
+msgstr "Гари"
+
+msgid "Gas Mask"
+msgstr "Противогаз"
+
+msgid "Gas grenade for riot control and incapacitation."
+msgstr "Газовая граната для разгона толпы и вывода из строя."
+
+msgid "Gas masks prevent the negative effects of flashbangs too."
+msgstr "Противогазы защищают и от эффекта светошумовых гранат."
+
+msgid "Gas-powered nailgun."
+msgstr "Газовый строительный пистолет."
+
+msgid "Gennadiy"
+msgstr "Геннадий"
+
+msgid "Georgi"
+msgstr "Георги"
+
+msgid "Georgy"
+msgstr "Георгий"
+
+msgid "Gitselov"
+msgstr "Гицелов"
+
+msgid "Gives SMOG actual armor that protects the torso and head."
+msgstr "Выдаёт СМОГ настоящую броню, защищающую торс и голову."
+
+msgid "Global search enabled"
+msgstr "Глобальный поиск включён"
+
+msgid "Gnesin"
+msgstr "Гнесин"
+
+msgid "Godot's License (link)"
+msgstr "Лицензия Godot (ссылка)"
+
+msgid "Golic"
+msgstr "Голич"
+
+msgid "Golik"
+msgstr "Голик"
+
+msgid "Golyshev"
+msgstr "Голышев"
+
+msgid "Gorky obl."
+msgstr "Горьковская обл."
+
+msgid "Gorokhovsky"
+msgstr "Гороховский"
+
+msgid "Got it!"
+msgstr "Понял!"
+
+msgid "Gotfryd"
+msgstr "Готфрид"
+
+msgid "Gottwald"
+msgstr "Готвальд"
+
+msgid "Govorov"
+msgstr "Говоров"
+
+msgid "Grab"
+msgstr "Схватить"
+
+msgid "Grab other people to use medicine/handcuffs on them."
+msgstr "Схватите другого человека, чтобы применить к нему медицину или надеть наручники."
+
+msgid "Grab the floor while ragdolled to crawl."
+msgstr "Хватайтесь за пол, когда лежите, чтобы ползти."
+
+msgid "Grab the hostage with %s/%s and shake him down with %s to take his wallet. It will provide valuable information."
+msgstr "Схватите заложника (%s/%s) и потрясите его (%s), чтобы забрать кошелёк. В нём найдутся ценные сведения."
+
+msgid "Graphics: Extremely Reduced"
+msgstr "Графика: Минимальная"
+
+msgid "Graphics: Normal"
+msgstr "Графика: Обычная"
+
+msgid "Graphics: Reduced"
+msgstr "Графика: Низкая"
+
+msgid "Gregorczyk"
+msgstr "Грегорчик"
+
+msgid "Grenade launcher with a revolving cylinder."
+msgstr "Револьверный ручной гранатомёт."
+
+msgid "Grigory"
+msgstr "Григорий"
+
+msgid "Gromek"
+msgstr "Громек"
+
+msgid "Grosman"
+msgstr "Гросман"
+
+msgid "Gruber"
+msgstr "Грубер"
+
+msgid "Grushin"
+msgstr "Грушин"
+
+msgid "Gulman"
+msgstr "Гульман"
+
+msgid "Gustav"
+msgstr "Густав"
+
+msgid "HADAMCZIK"
+msgstr "ГАДАМЧИК"
+
+msgid "HAMMER"
+msgstr "МОЛОТОК"
+
+msgid "HANDCUFFS"
+msgstr "НАРУЧНИКИ"
+
+msgid "HANDHELD BALLISTIC SHIELD TO COVER YOUR HEAD AND TORSO. USEFUL FOR BREACHING, WHERE PROTECTION IS NEEDED."
+msgstr "РУЧНОЙ БРОНЕЩИТ, ПРИКРЫВАЮЩИЙ ГОЛОВУ И ТОРС. НЕЗАМЕНИМ ПРИ ШТУРМЕ, КОГДА НУЖНА ЗАЩИТА."
+
+msgid "HEADCASE"
+msgstr "ПСИХ"
+
+msgid "HEALER"
+msgstr "САНИТАР"
+
+msgid "HEAP"
+msgstr "НАСЫПЬ"
+
+msgid "HEAVY POCKETS"
+msgstr "ТУГИЕ КАРМАНЫ"
+
+msgid "HERMAN"
+msgstr "ГЕРМАН"
+
+msgid "HIGH RISK, HIGH REWARD KIT."
+msgstr "НАБОР С ВЫСОКИМ РИСКОМ И ВЫСОКОЙ ОТДАЧЕЙ."
+
+msgid "HILEVICH"
+msgstr "ГИЛЕВИЧ"
+
+msgid "HIPTON'S LOBBY"
+msgstr "ЛОББИ HIPTON"
+
+msgid "HOROWICZ"
+msgstr "ГОРОВИЦ"
+
+msgid "HORVAT"
+msgstr "ХОРВАТ"
+
+msgid "HOST"
+msgstr "СОЗДАТЬ"
+
+msgid "HOST MENU"
+msgstr "МЕНЮ ХОСТА"
+
+msgid "HOSTAGE"
+msgstr "ЗАЛОЖНИК"
+
+msgid "HOSTAGE - Pipeline"
+msgstr "ЗАЛОЖНИК - Трубопровод"
+
+msgid "HOSTAGE'S WALLET"
+msgstr "КОШЕЛЁК ЗАЛОЖНИКА"
+
+msgid "HUGO"
+msgstr "ХУГО"
+
+msgid "Hadamczik"
+msgstr "Гадамчик"
+
+msgid "Handheld ballistic shield to cover your head and torso. Useful for breaching, where protection is needed."
+msgstr "Ручной бронещит, прикрывающий голову и торс. Незаменим при штурме, когда нужна защита."
+
+msgid "Handmade craftsman revolver in .38 caliber."
+msgstr "Кустарный револьвер калибра .38."
+
+msgid "He's eligible for medical insurance."
+msgstr "У него есть медстраховка."
+
+msgid "Headshots usually kill..."
+msgstr "Выстрел в голову обычно убивает..."
+
+msgid "Heap"
+msgstr "Насыпь"
+
+msgid "Heavy sledgehammer."
+msgstr "Тяжёлая кувалда."
+
+msgid "Hell on Earth - conditions for prisoners"
+msgstr "Ад на земле — условия содержания заключённых"
+
+msgid "Herman"
+msgstr "Герман"
+
+msgid "Heroin and other contraband found in school bus"
+msgstr "Героин и контрабанда найдены в школьном автобусе"
+
+msgid "Hide modded lobbies"
+msgstr "Скрыть лобби с модами"
+
+msgid "Hide password protected lobbies"
+msgstr "Скрыть лобби с паролем"
+
+msgid "High risk, high reward kit."
+msgstr "Набор с высоким риском и высокой отдачей."
+
+msgid "Hilevich"
+msgstr "Гилевич"
+
+msgid "His documentation checks out. This is our guy."
+msgstr "Документы в порядке. Это наш человек."
+
+msgid "Hold crouch after jumping to land without ragdolling."
+msgstr "Зажмите приседание после прыжка, чтобы приземлиться и не растянуться на полу."
+
+msgid "Hold down %s/%s to freely swing melee weapons around."
+msgstr "Удерживайте %s/%s, чтобы свободно размахивать холодным оружием."
+
+msgid "Homemade tripwire trap. "
+msgstr "Самодельная растяжка. "
+
+msgid "Horowicz"
+msgstr "Горовиц"
+
+msgid "Horvat"
+msgstr "Хорват"
+
+msgid "Host is now Cinecam"
+msgstr "Хост перешёл в режим кинокамеры"
+
+msgid "Hostage Executed By Unhinged Bandits; SMOG Must Take Action!"
+msgstr "Отморозки казнили заложника — СМОГ обязан действовать!"
+
+msgid "Hostage Killed By Bandits, Criminal Investigations Continue"
+msgstr "Заложник убит бандитами, следствие продолжается"
+
+msgid "Hostage Killed By SMOG Crossfire, Later Identified As %s"
+msgstr "Заложник погиб под перекрёстным огнём СМОГ; опознан как %s"
+
+msgid "Hostage Killed By SMOG, Officers Interrogated"
+msgstr "Заложник убит бойцами СМОГ, офицеров допрашивают"
+
+msgid "Hostage Killed In Failed Rescue, SMOG To Be Investigated"
+msgstr "Заложник погиб при провальном штурме — в СМОГ грядёт проверка"
+
+msgid "Hostage Rescue Unsuccessful, Negotiations Failed"
+msgstr "Освобождение провалено, переговоры сорваны"
+
+msgid "Hostage Rescued By SMOG In Bloodless Operation"
+msgstr "СМОГ освободил заложника в ходе бескровной операции"
+
+msgid "Hostage Rescued Despite Bloody Massacre"
+msgstr "Заложник спасён, несмотря на кровавую бойню"
+
+msgid "Hostage Rescued Despite SMOG Casualties In Bloody Shootout"
+msgstr "Заложник освобождён, несмотря на потери СМОГ в кровавой перестрелке"
+
+msgid "Hostage Rescued in SMOG Siege, Bandits Killed"
+msgstr "Заложник спасён при штурме СМОГ, бандиты ликвидированы"
+
+msgid "Hostage Saved, But At What Cost?"
+msgstr "Заложник спасён, но какой ценой?"
+
+msgid "Hugo"
+msgstr "Хуго"
+
+msgid "I hope you all have an amazing rest of your day!"
+msgstr "Желаю всем вам прекрасного остатка дня!"
+
+msgid "I think we're all gonna become fast friends!"
+msgstr "Мне кажется, мы все скоро станем лучшими друзьями!"
+
+msgid "I understand."
+msgstr "Понятно."
+
+msgid "I'll follow you!"
+msgstr "Я пойду за вами!"
+
+msgid "I'm coming!"
+msgstr "Иду!"
+
+msgid "I've been having a bad day but you all brought it around!"
+msgstr "День у меня не задался, но вы все его просто скрасили!"
+
+msgid "I've had such an amazing time with you all. I'll cherish this day forever!"
+msgstr "Я так чудесно провёл с вами время! Запомню этот день навсегда!"
+
+msgid "IGNATOV"
+msgstr "ИГНАТОВ"
+
+msgid "IGNAZ"
+msgstr "ИГНАЦ"
+
+msgid "IGOR"
+msgstr "ИГОРЬ"
+
+msgid "IGORYEVICH"
+msgstr "ИГОРЕВИЧ"
+
+msgid "ILINYKH"
+msgstr "ИЛЬИНЫХ"
+
+msgid "ILLEGAL ACTIVITY"
+msgstr "НЕЗАКОННЫЕ ДЕЛА"
+
+msgid "ILYA"
+msgstr "ИЛЬЯ"
+
+msgid "ILYICH"
+msgstr "ИЛЬИЧ"
+
+msgid "ILYUSHECHKIN"
+msgstr "ИЛЮШЕЧКИН"
+
+msgid "IMMIGRATION"
+msgstr "ИММИГРАЦИЯ"
+
+msgid "IMPORTED JEANS. EVERYONE WANTS THEM."
+msgstr "ИМПОРТНЫЕ ДЖИНСЫ. О ТАКИХ МЕЧТАЕТ КАЖДЫЙ."
+
+msgid "INCLUDES:"
+msgstr "СОСТАВ:"
+
+msgid "INSULATED BOMBER JACKET, IT WILL KEEP YOU WARM."
+msgstr "УТЕПЛЁННЫЙ БОМБЕР — В НЁМ НЕ ЗАМЁРЗНЕШЬ."
+
+msgid "INSULATED BOMBER JACKET, PURCHASED AT A FLEA MARKET."
+msgstr "УТЕПЛЁННЫЙ БОМБЕР, КУПЛЕННЫЙ НА БАРАХОЛКЕ."
+
+msgid "INVESTIGATOR"
+msgstr "СЛЕДОВАТЕЛЬ"
+
+msgid "IONOV"
+msgstr "ИОНОВ"
+
+msgid "IPATOV"
+msgstr "ИПАТОВ"
+
+msgid "IRKUTSK OBL."
+msgstr "ИРКУТСКАЯ ОБЛ."
+
+msgid "ISAAK"
+msgstr "ИСААК"
+
+msgid "IT'S YOU!"
+msgstr "ЭТО ВЫ!"
+
+msgid "ITEM"
+msgstr "ПРЕДМЕТ"
+
+msgid "ITEM DROPS"
+msgstr "ПОЯВЛЕНИЕ ОРУЖИЯ"
+
+msgid "ITEMNAME"
+msgstr "ПРЕДМЕТ"
+
+msgid "IVAN"
+msgstr "ИВАН"
+
+msgid "IVANOVICH"
+msgstr "ИВАНОВИЧ"
+
+msgid "IVANOVO OBL."
+msgstr "ИВАНОВСКАЯ ОБЛ."
+
+msgid "IZMAYLOV"
+msgstr "ИЗМАЙЛОВ"
+
+msgid "If you don't like negotiating, try Attack/Defense Mode on Hostage."
+msgstr "Не любите переговоры? Попробуйте режим «Атака/Оборона» в «Заложнике»."
+
+msgid "Ignatov"
+msgstr "Игнатов"
+
+msgid "Ignaz"
+msgstr "Игнац"
+
+msgid "Igor"
+msgstr "Игорь"
+
+msgid "Igoryevich"
+msgstr "Игоревич"
+
+msgid "Ilinykh"
+msgstr "Ильиных"
+
+msgid "Ilya"
+msgstr "Илья"
+
+msgid "Ilyich"
+msgstr "Ильич"
+
+msgid "Ilyushechkin"
+msgstr "Илюшечкин"
+
+msgid "Imported jeans. Everyone wants them."
+msgstr "Импортные джинсы. О таких мечтает каждый."
+
+msgid "In FREEPLAY, all players can open up the admin menu with %s to spawn in any item, and to respawn when killed."
+msgstr "В СВОБОДНОЙ ИГРЕ все игроки могут открыть меню администратора клавишей %s, чтобы заспавнить любой предмет или возродиться после гибели."
+
+msgid "In a real game, SMOG would exchange this duffel bag for the hostage. Inspect it with %s/%s to see how much cash is inside, it can vary from 500P to 4000P. Money can be taken in and out with %s while inspecting to adjust the deal."
+msgstr "В настоящей игре СМОГ обменивает эту сумку на заложника. Осмотрите её (%s/%s), чтобы проверить сумму — внутри может быть от 500Р до 4000Р. Во время осмотра деньги можно доставать и докладывать клавишей %s, чтобы скорректировать сделку."
+
+msgid "Increment Movement State (Run/Walk/Aim)"
+msgstr "Ускорить шаг (Бег/Шаг/Прицел)"
+
+msgid "Individual medical kit with morphine shot."
+msgstr "Индивидуальная аптечка с уколом морфина."
+
+msgid "Inflation continues rising"
+msgstr "Инфляция продолжает расти"
+
+msgid "Inflation is getting really bad."
+msgstr "Инфляция совсем распоясалась."
+
+msgid "Input device is determined by Steam. \nShift+Tab > Settings > In-Game Voice"
+msgstr "Микрофон выбирается в Steam. \nShift+Tab > Настройки > Голос"
+
+msgid "Inspect"
+msgstr "Осмотреть"
+
+msgid "Inspect the hostage's wallet with %s to determine his value. Hostages that seem wealthier go for higher prices (max 4000P, min 500P)."
+msgstr "Осмотрите кошелёк заложника клавишей %s, чтобы оценить его выкуп. Более состоятельные заложники стоят дороже (от 500Р до 4000Р)."
+
+msgid "Inspect the hostage's wallet with %s to determine his value. Hostages that seem wealthier go for higher prices (max 4000P, min 500P). It can be given to SMOG for them to inspect too."
+msgstr "Осмотрите кошелёк заложника клавишей %s, чтобы оценить его выкуп. Более состоятельные заложники стоят дороже (от 500Р до 4000Р). Кошелёк также можно передать СМОГ на осмотр."
+
+msgid "Inspect to determine the value of the hostage."
+msgstr "Осмотрите, чтобы узнать цену заложника."
+
+msgid "Insulated bomber jacket, it will keep you warm."
+msgstr "Утеплённый бомбер — в нём не замёрзнешь."
+
+msgid "Insulated bomber jacket, purchased at a flea market."
+msgstr "Утеплённый бомбер, купленный на барахолке."
+
+msgid "Interact"
+msgstr "Взаимодействие"
+
+msgid "Ionov"
+msgstr "Ионов"
+
+msgid "Ipatov"
+msgstr "Ипатов"
+
+msgid "Irkutsk obl."
+msgstr "Иркутская обл."
+
+msgid "Is the Internet our future? - Study says no"
+msgstr "Интернет — наше будущее? Исследование говорит: нет"
+
+msgid "Is your framerate struggling? Try reduced graphics."
+msgstr "Тормозит картинка? Попробуйте упрощённую графику."
+
+msgid "Isaak"
+msgstr "Исаак"
+
+msgid "It is 1996."
+msgstr "Сейчас 1996 год."
+
+msgid "Item"
+msgstr "Предмет"
+
+msgid "Item Drops"
+msgstr "Появление оружия"
+
+msgid "Ivan"
+msgstr "Иван"
+
+msgid "Ivanovich"
+msgstr "Иванович"
+
+msgid "Ivanovo obl."
+msgstr "Ивановская обл."
+
+msgid "Izmaylov"
+msgstr "Измайлов"
+
+msgid "JACKET"
+msgstr "КУРТКА"
+
+msgid "JACKET (A)"
+msgstr "КУРТКА (А)"
+
+msgid "JACKET (B)"
+msgstr "КУРТКА (Б)"
+
+msgid "JACKET (C)"
+msgstr "КУРТКА (В)"
+
+msgid "JAGUAR"
+msgstr "ЯГУАР"
+
+msgid "JAKOB"
+msgstr "ЯКОБ"
+
+msgid "JAN"
+msgstr "ЯН"
+
+msgid "JANIC"
+msgstr "ЯНИЧ"
+
+msgid "JAREK"
+msgstr "ЯРЕК"
+
+msgid "JASCHEK"
+msgstr "ЯШЕК"
+
+msgid "JEANS"
+msgstr "ДЖИНСЫ"
+
+msgid "JEANS (A)"
+msgstr "ДЖИНСЫ (А)"
+
+msgid "JEANS (B)"
+msgstr "ДЖИНСЫ (Б)"
+
+msgid "JOIN"
+msgstr "ВОЙТИ"
+
+msgid "JOIN SPECTATOR"
+msgstr "В НАБЛЮДАТЕЛИ"
+
+msgid "JOSEF"
+msgstr "ЙОЗЕФ"
+
+msgid "JUNKIE"
+msgstr "ТОРЧОК"
+
+msgid "JUREWICZ"
+msgstr "ЮРЕВИЧ"
+
+msgid "Jacket"
+msgstr "Куртка"
+
+msgid "Jacket (A)"
+msgstr "Куртка (А)"
+
+msgid "Jacket (B)"
+msgstr "Куртка (Б)"
+
+msgid "Jacket (C)"
+msgstr "Куртка (В)"
+
+msgid "Jakob"
+msgstr "Якоб"
+
+msgid "Jan"
+msgstr "Ян"
+
+msgid "Janic"
+msgstr "Янич"
+
+msgid "January 1st, 1993"
+msgstr "1 января 1993 года"
+
+msgid "January 1st, 1996"
+msgstr "1 января 1996"
+
+msgid "Jarek"
+msgstr "Ярек"
+
+msgid "Jaschek"
+msgstr "Яшек"
+
+msgid "Jeans"
+msgstr "Джинсы"
+
+msgid "Jeans (A)"
+msgstr "Джинсы (А)"
+
+msgid "Jeans (B)"
+msgstr "Джинсы (Б)"
+
+msgid "Join SMOG or Zelenomash and click “START ROUND”."
+msgstr "Выберите СМОГ или Зеленомаш и нажмите «НАЧАТЬ РАУНД»."
+
+msgid "Josef"
+msgstr "Йозеф"
+
+msgid "Jump"
+msgstr "Прыжок"
+
+msgid "Jurewicz"
+msgstr "Юревич"
+
+msgid "Just stick to standard procedures."
+msgstr "Просто следуйте стандартным процедурам."
+
+msgid "KABACHNIK"
+msgstr "КАБАЧНИК"
+
+msgid "KALACHYOV"
+msgstr "КАЛАЧЁВ"
+
+msgid "KALININGRAD"
+msgstr "КАЛИНИНГРАД"
+
+msgid "KALUGIN"
+msgstr "КАЛУГИН"
+
+msgid "KAMALOV"
+msgstr "КАМАЛОВ"
+
+msgid "KARAZIN"
+msgstr "КАРАЗИН"
+
+msgid "KARL"
+msgstr "КАРЛ"
+
+msgid "KARPOV"
+msgstr "КАРПОВ"
+
+msgid "KASUN"
+msgstr "КАСУН"
+
+msgid "KAZAN"
+msgstr "КАЗАНЬ"
+
+msgid "KEDR"
+msgstr "КЕДР"
+
+msgid "KEDR AMMO"
+msgstr "МАГАЗИН КЕДР"
+
+msgid "KEEP THE PEACE"
+msgstr "СОХРАНИТЬ МИР"
+
+msgid "KHAZOV"
+msgstr "ХАЗОВ"
+
+msgid "KHOLMOGOROV"
+msgstr "ХОЛМОГОРОВ"
+
+msgid "KHOROKHODIN"
+msgstr "ХОРОХОДИН"
+
+msgid "KHUDAYBERDIEV"
+msgstr "ХУДАЙБЕРДИЕВ"
+
+msgid "KICK"
+msgstr "КИК"
+
+msgid "KILL ANYONE YOU SEE."
+msgstr "УБИВАЙТЕ КАЖДОГО, КОГО УВИДИТЕ."
+
+msgid "KILL THE ENEMY TEAM."
+msgstr "УНИЧТОЖЬТЕ КОМАНДУ ПРОТИВНИКА."
+
+msgid "KILLER"
+msgstr "КИЛЛЕР"
+
+msgid "KIPARIS"
+msgstr "КИПАРИС"
+
+msgid "KIPARIS AMMO"
+msgstr "ПАТРОНЫ КИПАРИС"
+
+msgid "KIRILL"
+msgstr "КИРИЛЛ"
+
+msgid "KIRILLOVICH"
+msgstr "КИРИЛЛОВИЧ"
+
+msgid "KIROV OBL."
+msgstr "КИРОВСКАЯ ОБЛ."
+
+msgid "KISIEL"
+msgstr "КИСЕЛЬ"
+
+msgid "KIT SELECTION"
+msgstr "ВЫБОР НАБОРА"
+
+msgid "KITS WILL CONTAIN LOWER POWERED WEAPONRY."
+msgstr "В НАБОРАХ БУДЕТ БОЛЕЕ СЛАБОЕ ОРУЖИЕ."
+
+msgid "KITS WILL ONLY CONTAIN MELEE WEAPONS."
+msgstr "В НАБОРАХ БУДЕТ ТОЛЬКО ОРУЖИЕ БЛИЖНЕГО БОЯ."
+
+msgid "KLIGMAN"
+msgstr "КЛИГМАН"
+
+msgid "KLOCEK"
+msgstr "КЛОЦЕК"
+
+msgid "KMZ prepares for bankruptcy - investors jump ship"
+msgstr "КМЗ готовится к банкротству — инвесторы бегут с корабля"
+
+msgid "KNIFE"
+msgstr "НОЖ"
+
+msgid "KOFFKA"
+msgstr "КОФФКА"
+
+msgid "KOGAN"
+msgstr "КОГАН"
+
+msgid "KOLJIC"
+msgstr "КОЛЬИЧ"
+
+msgid "KOLPAK-1"
+msgstr "КОЛПАК-1"
+
+msgid "KONSTANTIN"
+msgstr "КОНСТАНТИН"
+
+msgid "KONSTANTINOVICH"
+msgstr "КОНСТАНТИНОВИЧ"
+
+msgid "KORENJAK"
+msgstr "КОРЕНЯК"
+
+msgid "KOZAK"
+msgstr "КОЗАК"
+
+msgid "KRAKOUER"
+msgstr "КРАКАУЭР"
+
+msgid "KRASNODAR"
+msgstr "КРАСНОДАР"
+
+msgid "KRASNOYARSK"
+msgstr "КРАСНОЯРСК"
+
+msgid "KREISKY"
+msgstr "КРАЙСКИЙ"
+
+msgid "KRISTOFER"
+msgstr "КРИСТОФЕР"
+
+msgid "KRUGLOV"
+msgstr "КРУГЛОВ"
+
+msgid "KRUPIN"
+msgstr "КРУПИН"
+
+msgid "KUCHTA"
+msgstr "КУХТА"
+
+msgid "KUYBYSHEV"
+msgstr "КУЙБЫШЕВ"
+
+msgid "KUZNETSOV"
+msgstr "КУЗНЕЦОВ"
+
+msgid "Kabachnik"
+msgstr "Кабачник"
+
+msgid "Kalachyov"
+msgstr "Калачёв"
+
+msgid "Kalashnikov's assault rifle for the internal troops."
+msgstr "Автомат Калашникова для внутренних войск."
+
+msgid "Kalashnikov's assault rifle for the paratroopers."
+msgstr "Автомат Калашникова для ВДВ."
+
+msgid "Kalashnikov's assault rifle w/ grenade launcher."
+msgstr "Автомат Калашникова с подствольным гранатомётом."
+
+msgid "Kaliningrad"
+msgstr "Калининград"
+
+msgid "Kalugin"
+msgstr "Калугин"
+
+msgid "Kamalov"
+msgstr "Камалов"
+
+msgid "Karazin"
+msgstr "Каразин"
+
+msgid "Karl"
+msgstr "Карл"
+
+msgid "Karpov"
+msgstr "Карпов"
+
+msgid "Kasun"
+msgstr "Касун"
+
+msgid "Kazan"
+msgstr "Казань"
+
+msgid "Khaletskaya gang boss allegedly decapitated"
+msgstr "Главарь халецкой ОПГ предположительно обезглавлен"
+
+msgid "Khazov"
+msgstr "Хазов"
+
+msgid "Kholmogorov"
+msgstr "Холмогоров"
+
+msgid "Khorokhodin"
+msgstr "Хороходин"
+
+msgid "Khudayberdiev"
+msgstr "Худайбердиев"
+
+msgid "Kick"
+msgstr "Пинок"
+
+msgid "Kicked from lobby."
+msgstr "Вы исключены из лобби."
+
+msgid "Kicks can kick open doors!"
+msgstr "Двери можно выбивать пинком!"
+
+msgid "Kill anyone you see."
+msgstr "Убивайте каждого, кого увидите."
+
+msgid "Kill the enemy team for cash."
+msgstr "Убивайте команду противника ради денег."
+
+msgid "Kill the enemy team."
+msgstr "Уничтожьте команду противника."
+
+msgid "Killed %s."
+msgstr "Убит: %s."
+
+msgid "Killed VIP (try arresting!)."
+msgstr "VIP убит (нужно было арестовать!)."
+
+msgid "Killed hostage"
+msgstr "Убийство заложника"
+
+msgid "Killed hostage."
+msgstr "Заложник убит."
+
+msgid "Kirill"
+msgstr "Кирилл"
+
+msgid "Kirillovich"
+msgstr "Кириллович"
+
+msgid "Kirov obl."
+msgstr "Кировская обл."
+
+msgid "Kisiel"
+msgstr "Кисель"
+
+msgid "Kit"
+msgstr "Набор"
+
+msgid "Kits will contain lower powered weaponry."
+msgstr "В наборах будет более слабое оружие."
+
+msgid "Kits will only contain melee weapons."
+msgstr "В наборах будет только оружие ближнего боя."
+
+msgid "Kligman"
+msgstr "Клигман"
+
+msgid "Klocek"
+msgstr "Клоцек"
+
+msgid "Koffka"
+msgstr "Коффка"
+
+msgid "Kogan"
+msgstr "Коган"
+
+msgid "Koljic"
+msgstr "Кольич"
+
+msgid "Kolpak-1"
+msgstr "Колпак-1"
+
+msgid "Konstantin"
+msgstr "Константин"
+
+msgid "Konstantinovich"
+msgstr "Константинович"
+
+msgid "Korenjak"
+msgstr "Кореняк"
+
+msgid "Kozak"
+msgstr "Козак"
+
+msgid "Krakouer"
+msgstr "Кракауэр"
+
+msgid "Krasnodar"
+msgstr "Краснодар"
+
+msgid "Krasnoyarsk"
+msgstr "Красноярск"
+
+msgid "Kreisky"
+msgstr "Крайский"
+
+msgid "Kristofer"
+msgstr "Кристофер"
+
+msgid "Kruglov"
+msgstr "Круглов"
+
+msgid "Krupin"
+msgstr "Крупин"
+
+msgid "Kuchta"
+msgstr "Кухта"
+
+msgid "Kuybyshev"
+msgstr "Куйбышев"
+
+msgid "Kuznetsov"
+msgstr "Кузнецов"
+
+msgid "LAGUNOV"
+msgstr "ЛАГУНОВ"
+
+msgid "LAPIN"
+msgstr "ЛАПИН"
+
+msgid "LASKE"
+msgstr "ЛАСКЕ"
+
+msgid "LAWYER"
+msgstr "ЮРИСТ"
+
+msgid "LEADER"
+msgstr "ЛИДЕР"
+
+msgid "LEATHER COAT (A)"
+msgstr "КОЖАНЫЙ ПЛАЩ (А)"
+
+msgid "LEATHER COAT (B)"
+msgstr "КОЖАНЫЙ ПЛАЩ (Б)"
+
+msgid "LEATHER JACKET"
+msgstr "КОЖАНАЯ КУРТКА"
+
+msgid "LEATHER JACKET (A)"
+msgstr "КОЖАНАЯ КУРТКА (А)"
+
+msgid "LEATHER JACKET (B)"
+msgstr "КОЖАНАЯ КУРТКА (Б)"
+
+msgid "LEATHER JACKET (C)"
+msgstr "КОЖАНАЯ КУРТКА (В)"
+
+msgid "LEATHER JACKET (D)"
+msgstr "КОЖАНАЯ КУРТКА (Г)"
+
+msgid "LEAVE"
+msgstr "ВЫЙТИ"
+
+msgid "LEAVE LOBBY"
+msgstr "ВЫЙТИ ИЗ ЛОББИ"
+
+msgid "LEONID"
+msgstr "ЛЕОНИД"
+
+msgid "LEPYOKHIN"
+msgstr "ЛЕПЁХИН"
+
+msgid "LESS-LETHAL TRAUMATIC PISTOL, DESIGNED TO INCAPACITATE ATTACKERS WITHIN A SHORT RANGE. 4 SHOT CAPACITY."
+msgstr "ТРАВМАТИЧЕСКИЙ ПИСТОЛЕТ НЕЛЕТАЛЬНОГО ДЕЙСТВИЯ ДЛЯ ВЫВОДА ПРОТИВНИКА ИЗ СТРОЯ НА БЛИЖНЕЙ ДИСТАНЦИИ. ЗАРЯД НА 4 ВЫСТРЕЛА."
+
+msgid "LEV"
+msgstr "ЛЕВ"
+
+msgid "LEVEL :"
+msgstr "УРОВЕНЬ :"
+
+msgid "LIBRARIAN"
+msgstr "БИБЛИОТЕКАРЬ"
+
+msgid "LIGHT SWITCH"
+msgstr "ВЫКЛЮЧАТЕЛЬ"
+
+msgid "LIGHTWEIGHT SHOCK-PROOF HELMET CREATED FOR RIOT CONTROL DUTIES."
+msgstr "ЛЁГКИЙ ПРОТИВОУДАРНЫЙ ШЛЕМ, СОЗДАННЫЙ ДЛЯ РАЗГОНА БЕСПОРЯДКОВ."
+
+msgid "LIKE A SMOKE GRENADE, BUT CONTAINS A COMPOUND THAT KNOCKS PEOPLE UNCONSCIOUS IF THEY STAY IN IT FOR TOO LONG."
+msgstr "КАК ДЫМОВАЯ ГРАНАТА, НО С ГАЗОМ, ОТ КОТОРОГО ТЕРЯЮТ СОЗНАНИЕ, ЕСЛИ ЗАДЕРЖАТЬСЯ В ОБЛАКЕ."
+
+msgid "LINE"
+msgstr "ЛИНИЯ"
+
+msgid "LIPKIN"
+msgstr "ЛИПКИН"
+
+msgid "LISOWSKI"
+msgstr "ЛИСОВСКИЙ"
+
+msgid "LITMAN"
+msgstr "ЛИТМАН"
+
+msgid "LOADING LEVEL - 0%"
+msgstr "ЗАГРУЗКА УРОВНЯ - 0%"
+
+msgid "LOBBY"
+msgstr "ЛОББИ"
+
+msgid "LOBBY INFO"
+msgstr "О ЛОББИ"
+
+msgid "LOBBY SETTINGS"
+msgstr "НАСТРОЙКИ ЛОББИ"
+
+msgid "LOBBY SIZE MULTIPLIER x%s"
+msgstr "МНОЖИТЕЛЬ ЛОББИ x%s"
+
+msgid "LOBBY SIZE MULTIPLIER x1.0"
+msgstr "МНОЖИТЕЛЬ РАЗМЕРА ЛОББИ x1.0"
+
+msgid "LOGGER"
+msgstr "ЛЕСОРУБ"
+
+msgid "LOOSE CASH"
+msgstr "СВОБОДНЫЕ НАЛИЧНЫЕ"
+
+msgid "LOOSE HEAVYWEIGHT SWEATPANTS PAIRED WITH BOOTS."
+msgstr "СВОБОДНЫЕ ПЛОТНЫЕ ТРЕНИКИ С БОТИНКАМИ."
+
+msgid "LOOSER-FITTING JEANS WITH SNEAKERS."
+msgstr "БОЛЕЕ СВОБОДНЫЕ ДЖИНСЫ С КРОССОВКАМИ."
+
+msgid "LOTZ"
+msgstr "ЛОТЦ"
+
+msgid "LUKA"
+msgstr "ЛУКА"
+
+msgid "LVOVICH"
+msgstr "ЛЬВОВИЧ"
+
+msgid "LYUBUSHKIN"
+msgstr "ЛЮБУШКИН"
+
+msgid "Lagunov"
+msgstr "Лагунов"
+
+msgid "Lapin"
+msgstr "Лапин"
+
+msgid "Laske"
+msgstr "Ласке"
+
+msgid "Lawyer"
+msgstr "Юрист"
+
+msgid "Leather Coat (A)"
+msgstr "Кожаный плащ (А)"
+
+msgid "Leather Coat (B)"
+msgstr "Кожаный плащ (Б)"
+
+msgid "Leather Jacket"
+msgstr "Кожаная куртка"
+
+msgid "Leather Jacket (A)"
+msgstr "Кожаная куртка (А)"
+
+msgid "Leather Jacket (B)"
+msgstr "Кожаная куртка (Б)"
+
+msgid "Leather Jacket (C)"
+msgstr "Кожаная куртка (В)"
+
+msgid "Leather Jacket (D)"
+msgstr "Кожаная куртка (Г)"
+
+msgid "Leave blank for no password."
+msgstr "Оставьте пустым, если без пароля."
+
+msgid "Leonid"
+msgstr "Леонид"
+
+msgid "Lepyokhin"
+msgstr "Лепёхин"
+
+msgid "Less-lethal traumatic pistol, designed to incapacitate attackers within a short range. 4 shot capacity."
+msgstr "Травматический пистолет нелетального действия для вывода противника из строя на ближней дистанции. Заряд на 4 выстрела."
+
+msgid "Lev"
+msgstr "Лев"
+
+msgid "Level"
+msgstr "Уровень"
+
+msgid "Librarian"
+msgstr "Библиотекарь"
+
+msgid "Lightweight shield for dispersion and protection."
+msgstr "Лёгкий щит для разгона толпы и защиты."
+
+msgid "Lightweight shock-proof helmet created for riot control duties."
+msgstr "Лёгкий противоударный шлем, созданный для разгона беспорядков."
+
+msgid "Like a smoke grenade, but contains a compound that knocks people unconscious if they stay in it for too long."
+msgstr "Как дымовая граната, но с газом, от которого теряют сознание, если задержаться в облаке."
+
+msgid "Line"
+msgstr "Линия"
+
+msgid "Lipkin"
+msgstr "Липкин"
+
+msgid "Lisowski"
+msgstr "Лисовский"
+
+msgid "Listening for input..."
+msgstr "Нажмите клавишу..."
+
+msgid "Litman"
+msgstr "Литман"
+
+msgid "Lobby Name"
+msgstr "Название лобби"
+
+msgid "Lobby Password"
+msgstr "Пароль лобби"
+
+msgid "Lobby host disconnected."
+msgstr "Хост лобби отключился."
+
+msgid "Lobby name -"
+msgstr "Название лобби -"
+
+msgid "Lobby no longer exists."
+msgstr "Лобби больше не существует."
+
+msgid "Logger"
+msgstr "Лесоруб"
+
+msgid "Logo, Steam Library Assets"
+msgstr "Логотип, обложки Steam"
+
+msgid "Lone Bandit Survives SMOG Siege, Hostage Safety Uncertain"
+msgstr "Одинокий бандит пережил осаду СМОГ, судьба заложника неясна"
+
+msgid "Lone SMOG Officer Rescues Hostage, Hailed As Hero"
+msgstr "Одинокий боец СМОГ спас заложника — его чествуют как героя"
+
+msgid "Lone SMOG Officer Survives Shootout With Bandits"
+msgstr "Одинокий боец СМОГ выжил в перестрелке с бандитами"
+
+msgid "Look around the level and try out some of the equipment in the briefing menu (%s). Also, check out the door under the flashing light..."
+msgstr "Осмотрите уровень и опробуйте снаряжение в меню инструктажа (%s). А ещё проверьте дверь под мигающей лампой..."
+
+msgid "Loose heavyweight sweatpants paired with boots."
+msgstr "Свободные плотные треники с ботинками."
+
+msgid "Looser-fitting jeans with sneakers."
+msgstr "Более свободные джинсы с кроссовками."
+
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vulputate pharetra nisi vel consequat. Maecenas enim diam, tempor ut convallis eget, faucibus nec ipsum. Fusce accumsan orci sit amet purus molestie feugiat. Suspendisse potenti. Ut maximus nisi vitae augue iaculis placerat. Donec sed tristique eros. Curabitur a odio vel ex pretium placerat. Curabitur ex quam, cursus sed nunc sed, ultrices aliquet felis. Pellentesque justo dolor, suscipit ac erat in, tristique tristique sem. Curabitur aliquam est enim, eget dapibus tortor pellentesque nec. In non vulputate lectus. Maecenas tempus leo non turpis suscipit tristique. Suspendisse in velit vitae dui auctor molestie ut at erat. Vestibulum hendrerit sed mi in dignissim. In sapien dui, viverra non urna sit amet, elementum porta nulla. Nam auctor laoreet purus dignissim hendrerit. "
+msgstr "Описание выбранной фракции. "
+
+msgid "Lotz"
+msgstr "Лотц"
+
+msgid "Luka"
+msgstr "Лука"
+
+msgid "Lvovich"
+msgstr "Львович"
+
+msgid "Lyubushkin"
+msgstr "Любушкин"
+
+msgid "M/M"
+msgstr "М"
+
+msgid "M5904 AMMO"
+msgstr "МАГАЗИН M5904"
+
+msgid "MAGDZIAK"
+msgstr "МАГДЗЯК"
+
+msgid "MAJER"
+msgstr "МАЙЕР"
+
+msgid "MAKES IT SO EACH TEAM HAS THEIR OWN UNIQUE WEAPON SET."
+msgstr "ВЫДАЁТ КАЖДОЙ КОМАНДЕ СОБСТВЕННЫЙ УНИКАЛЬНЫЙ НАБОР ОРУЖИЯ."
+
+msgid "MAKSIM"
+msgstr "МАКСИМ"
+
+msgid "MALEYEV"
+msgstr "МАЛЕЕВ"
+
+msgid "MALYSHEV"
+msgstr "МАЛЫШЕВ"
+
+msgid "MANIPULATOR"
+msgstr "МАНИПУЛЯТОР"
+
+msgid "MARCHEWKA"
+msgstr "МАРХЕВКА"
+
+msgid "MAREK"
+msgstr "МАРЕК"
+
+msgid "MARKO"
+msgstr "МАРКО"
+
+msgid "MAROWICZ"
+msgstr "МАРОВИЧ"
+
+msgid "MARTIN"
+msgstr "МАРТИН"
+
+msgid "MASKA-1 (A)"
+msgstr "МАСКА-1 (А)"
+
+msgid "MASKA-1 (B)"
+msgstr "МАСКА-1 (Б)"
+
+msgid "MASKA-1SCH"
+msgstr "МАСКА-1Щ"
+
+msgid "MASUR"
+msgstr "МАЗУР"
+
+msgid "MATEY"
+msgstr "МАТЕЙ"
+
+msgid "MATIAS"
+msgstr "МАТИАС"
+
+msgid "MATKO"
+msgstr "МАТКО"
+
+msgid "MATVEY"
+msgstr "МАТВЕЙ"
+
+msgid "MATYUNIN"
+msgstr "МАТЮНИН"
+
+msgid "MEDIC"
+msgstr "МЕДИК"
+
+msgid "MEDKIT"
+msgstr "АПТЕЧКА"
+
+msgid "MEGAPHONE"
+msgstr "МЕГАФОН"
+
+msgid "MELEE KITS"
+msgstr "НАБОРЫ БЛИЖНЕГО БОЯ"
+
+msgid "MEMBER LIST"
+msgstr "СПИСОК ИГРОКОВ"
+
+msgid "METALWORKER"
+msgstr "СЛЕСАРЬ"
+
+msgid "MIGUNOV"
+msgstr "МИГУНОВ"
+
+msgid "MIKAEL"
+msgstr "МИКАЭЛЬ"
+
+msgid "MIKHAIL"
+msgstr "МИХАИЛ"
+
+msgid "MIKHAILOVICH"
+msgstr "МИХАЙЛОВИЧ"
+
+msgid "MILITARY-GRADE GAS MASK FOR PROTECTION AGAINST INHALANTS."
+msgstr "АРМЕЙСКИЙ ПРОТИВОГАЗ ДЛЯ ЗАЩИТЫ ОТ ОТРАВЛЯЮЩИХ ГАЗОВ."
+
+msgid "MILOS"
+msgstr "МИЛОШ"
+
+msgid "MINER"
+msgstr "ШАХТЁР"
+
+msgid "MISPLACED WALLET (-25%)"
+msgstr "ПОТЕРЯН КОШЕЛЁК (-25%)"
+
+msgid "MISSION: Earn 1000000P"
+msgstr "ЦЕЛЬ: Заработать 1000000Р"
+
+msgid "MITROFAN"
+msgstr "МИТРОФАН"
+
+msgid "MODE :"
+msgstr "РЕЖИМ :"
+
+msgid "MOGILNY"
+msgstr "МОГИЛЬНЫЙ"
+
+msgid "MOLOTOV"
+msgstr "МОЛОТОВ"
+
+msgid "MONEY"
+msgstr "ДЕНЬГИ"
+
+msgid "MORAVEC"
+msgstr "МОРАВЕЦ"
+
+msgid "MORDOVIA"
+msgstr "МОРДОВИЯ"
+
+msgid "MOSCOW"
+msgstr "МОСКВА"
+
+msgid "MOVEMENT"
+msgstr "ДВИЖЕНИЕ"
+
+msgid "MOZGOV"
+msgstr "МОЗГОВ"
+
+msgid "MP5 AMMO"
+msgstr "ПАТРОНЫ MP5"
+
+msgid "MROCZEK"
+msgstr "МРОЧЕК"
+
+msgid "MUKHIN"
+msgstr "МУХИН"
+
+msgid "MURMANSK"
+msgstr "МУРМАНСК"
+
+msgid "Made %s arrests."
+msgstr "Проведено арестов: %s."
+
+msgid "Made an arrest."
+msgstr "Проведён арест."
+
+msgid "Made more from deal (bonus)."
+msgstr "Выгодная сделка (бонус)."
+
+msgid "Made using Godot Engine 4.8"
+msgstr "Создано на Godot Engine 4.8"
+
+msgid "Magdziak"
+msgstr "Магдзяк"
+
+msgid "Majer"
+msgstr "Майер"
+
+msgid "Makarov's pistol, common among police and bandits."
+msgstr "Пистолет Макарова, популярный у милиции и бандитов."
+
+msgid "Make a call"
+msgstr "Позвонить"
+
+msgid "Makes it so each team has their own unique weapon set."
+msgstr "Выдаёт каждой команде собственный уникальный набор оружия."
+
+msgid "Maksim"
+msgstr "Максим"
+
+msgid "Maleyev"
+msgstr "Малеев"
+
+msgid "Malyshev"
+msgstr "Малышев"
+
+msgid "Marchewka"
+msgstr "Мархевка"
+
+msgid "Marek"
+msgstr "Марек"
+
+msgid "Marko"
+msgstr "Марко"
+
+msgid "Marowicz"
+msgstr "Марович"
+
+msgid "Martin"
+msgstr "Мартин"
+
+msgid "Maska-1 (A)"
+msgstr "Маска-1 (А)"
+
+msgid "Maska-1 (B)"
+msgstr "Маска-1 (Б)"
+
+msgid "Maska-1SCh"
+msgstr "Маска-1Щ"
+
+msgid "Master Volume"
+msgstr "Общая громкость"
+
+msgid "Master Volume - %s"
+msgstr "Общая громкость - %s"
+
+msgid "Masur"
+msgstr "Мазур"
+
+msgid "Matey"
+msgstr "Матей"
+
+msgid "Matias"
+msgstr "Матиас"
+
+msgid "Matko"
+msgstr "Матко"
+
+msgid "Matvey"
+msgstr "Матвей"
+
+msgid "Matyunin"
+msgstr "Матюнин"
+
+msgid "Max results:"
+msgstr "Макс. лобби:"
+
+msgid "Medicinal bandage to stop bleeding."
+msgstr "Медицинский бинт для остановки кровотечения."
+
+msgid "Medicine can be used to do stuff. "
+msgstr "Медикаменты можно использовать для лечения. "
+
+msgid "Medkits don't stop bleeding, only bandages do."
+msgstr "Аптечки не останавливают кровотечение — только бинты."
+
+msgid "Medkits won't stop bleeding, but will bring you back from the brink if you’ve taken heavy damage."
+msgstr "Аптечки не останавливают кровотечение, но вытащат вас с того света после тяжёлых ранений."
+
+msgid "Melee Kits"
+msgstr "Наборы ближнего боя"
+
+msgid "Message"
+msgstr "Сообщение"
+
+msgid "Metalworker"
+msgstr "Слесарь"
+
+msgid "Metro train stalled, passengers trapped for hours"
+msgstr "Поезд метро застрял, пассажиры просидели в тоннеле часами"
+
+msgid "Migunov"
+msgstr "Мигунов"
+
+msgid "Mikael"
+msgstr "Микаэль"
+
+msgid "Mikhail"
+msgstr "Михаил"
+
+msgid "Mikhailovich"
+msgstr "Михайлович"
+
+msgid "Military-grade gas mask for protection against inhalants."
+msgstr "Армейский противогаз для защиты от отравляющих газов."
+
+msgid "Military-grade gas mask."
+msgstr "Армейский противогаз."
+
+msgid "Milos"
+msgstr "Милош"
+
+msgid "Miner"
+msgstr "Шахтёр"
+
+msgid "Mitrofan"
+msgstr "Митрофан"
+
+msgid "Modded Lobby"
+msgstr "Лобби с модами"
+
+msgid "Mogilny"
+msgstr "Могильный"
+
+msgid "Molotov cocktail. Don't drop it."
+msgstr "Коктейль Молотова. Не урони."
+
+msgid "Money... keep it safe. Take out your wallet and put it inside."
+msgstr "Деньги... берегите их. Достаньте кошелёк и уберите их внутрь."
+
+msgid "Moravec"
+msgstr "Моравец"
+
+msgid "Mordovia"
+msgstr "Мордовия"
+
+msgid "Moscow"
+msgstr "Москва"
+
+msgid "Most lights can be shot out."
+msgstr "Большинство лампочек можно разбить выстрелом."
+
+msgid "Move Backwards"
+msgstr "Идти назад"
+
+msgid "Move Forward"
+msgstr "Идти вперёд"
+
+msgid "Move Left"
+msgstr "Идти влево"
+
+msgid "Move Right"
+msgstr "Идти вправо"
+
+msgid "Movies, music, and other entertainment to see this week"
+msgstr "Кино, музыка и другие развлечения на этой неделе"
+
+msgid "Mozgov"
+msgstr "Мозгов"
+
+msgid "Mroczek"
+msgstr "Мрочек"
+
+msgid "Mukhin"
+msgstr "Мухин"
+
+msgid "Murmansk"
+msgstr "Мурманск"
+
+msgid "Music Volume"
+msgstr "Громкость музыки"
+
+msgid "Music Volume - %s"
+msgstr "Громкость музыки - %s"
+
+msgid "My Lobby"
+msgstr "Моё лобби"
+
+msgid "Mясо-\nпродукты"
+msgstr "Мясо-\nпродукты"
+
+msgid "NABOKOV"
+msgstr "НАБОКОВ"
+
+msgid "NADEZHDIN"
+msgstr "НАДЕЖДИН"
+
+msgid "NAILGUN"
+msgstr "ГВОЗДОМЁТ"
+
+msgid "NAME"
+msgstr "Ф.И.О."
+
+msgid "NEGOTIATE"
+msgstr "ПЕРЕГОВОРЫ"
+
+msgid "NESVADBA"
+msgstr "НЕСВАДБА"
+
+msgid "NIEMETZ"
+msgstr "НИМЕЦ"
+
+msgid "NIKITA"
+msgstr "НИКИТА"
+
+msgid "NIKOLAY"
+msgstr "НИКОЛАЙ"
+
+msgid "NIKOLAYEVICH"
+msgstr "НИКОЛАЕВИЧ"
+
+msgid "NISCHWICZ"
+msgstr "НИШВИЦ"
+
+msgid "NO COMPROMISES"
+msgstr "БЕЗ КОМПРОМИССОВ"
+
+msgid "NO CONNECTION"
+msgstr "НЕТ СОЕДИНЕНИЯ"
+
+msgid "NO OBJECTIVES. EXPLORE."
+msgstr "НИКАКИХ ЦЕЛЕЙ. ПРОСТО ОСМОТРИТЕСЬ."
+
+msgid "NO ONE WINS"
+msgstr "НИЧЬЯ"
+
+msgid "NO PHOTO ON FILE"
+msgstr "НЕТ ФОТО В ДЕЛЕ"
+
+msgid "NO SHIRT"
+msgstr "БЕЗ РУБАШКИ"
+
+msgid "NO SIGNAL!\nGet to the \"ESCORT VIP\" objective marker!"
+msgstr "НЕТ СИГНАЛА!\nИдите к метке \"СОПРОВОДИТЬ VIP\"!"
+
+msgid "NO SIGNAL! Stay near the ESCORT VIP objective marker!"
+msgstr "НЕТ СИГНАЛА! Держитесь рядом с меткой «СОПРОВОДИТЬ VIP»!"
+
+msgid "NORKIN"
+msgstr "НОРКИН"
+
+msgid "NOT A GOOD IDEA."
+msgstr "ПЛОХАЯ ИДЕЯ."
+
+msgid "NOT A REAL PLACE..."
+msgstr "НЕНАСТОЯЩЕЕ МЕСТО..."
+
+msgid "NOT NOTABLE"
+msgstr "НЕ ОТЛИЧИЛСЯ"
+
+msgid "NOT STARTED"
+msgstr "НЕ НАЧАТО"
+
+msgid "NOTHING"
+msgstr "НИЧЕГО"
+
+msgid "NOTHING HAPPENED"
+msgstr "НИЧЕГО НЕ ПРОИЗОШЛО"
+
+msgid "NOTHING HAPPENED TODAY"
+msgstr "СЕГОДНЯ НИЧЕГО НЕ ПРОИЗОШЛО"
+
+msgid "NOTHING..."
+msgstr "НИЧЕГО..."
+
+msgid "NOVIK"
+msgstr "НОВИК"
+
+msgid "NOVOSIBIRSK"
+msgstr "НОВОСИБИРСК"
+
+msgid "NOVOTNY"
+msgstr "НОВОТНЫ"
+
+msgid "NOWACZYK"
+msgstr "НОВАЧИК"
+
+msgid "NOWHERE"
+msgstr "НИКУДА"
+
+msgid "NUISANCE"
+msgstr "БОЛТУН"
+
+msgid "NUROV"
+msgstr "НУРОВ"
+
+msgid "Nabokov"
+msgstr "Набоков"
+
+msgid "Nadezhdin"
+msgstr "Надеждин"
+
+msgid "Needless Violence"
+msgstr "Бессмысленное насилие"
+
+msgid "Needless death"
+msgstr "Бессмысленная смерть"
+
+msgid "Negotiating"
+msgstr "Переговоры"
+
+msgid "Negotiations With Zelenomash Successful, Hostage Released"
+msgstr "Переговоры с Зеленомашем удались, заложник на свободе"
+
+msgid "Nesvadba"
+msgstr "Несвадба"
+
+msgid "Niemetz"
+msgstr "Нимец"
+
+msgid "Nikita"
+msgstr "Никита"
+
+msgid "Nikolay"
+msgstr "Николай"
+
+msgid "Nikolayevich"
+msgstr "Николаевич"
+
+msgid "Nischwicz"
+msgstr "Нишвиц"
+
+msgid "No Shirt"
+msgstr "Без рубашки"
+
+msgid "No change"
+msgstr "Без изменений"
+
+msgid "No description provided."
+msgstr "Описание отсутствует."
+
+msgid "No friendly casualties."
+msgstr "Без потерь среди своих."
+
+msgid "No objectives. Explore."
+msgstr "Никаких целей. Просто осмотритесь."
+
+msgid "Norkin"
+msgstr "Норкин"
+
+msgid "Not a good idea."
+msgstr "Плохая идея."
+
+msgid "Not a real place..."
+msgstr "Ненастоящее место..."
+
+msgid "Nothing"
+msgstr "Ничего"
+
+msgid "Nothing..."
+msgstr "Ничего..."
+
+msgid "Notice to guests: All property rights are forfeit to the staff and management \nof this establishment. The loss of any valuable items (jewelry, money, or valuables \nof any kind) is the responsibility of the guest and their party, not hotel staff."
+msgstr "Вниманию гостей: все права на имущество переходят персоналу и администрации\nданного заведения. За утерю ценных вещей (украшений, денег и любых иных\nценностей) ответственность несёт гость и его спутники, но не персонал."
+
+msgid "Novik"
+msgstr "Новик"
+
+msgid "Novosibirsk"
+msgstr "Новосибирск"
+
+msgid "Novotny"
+msgstr "Новотны"
+
+msgid "Nowaczyk"
+msgstr "Новачик"
+
+msgid "Null"
+msgstr "Нет"
+
+msgid "Nurov"
+msgstr "Нуров"
+
+msgid "OBJECTIVE SCORE : 0"
+msgstr "ОЧКИ ЗАДАЧИ : 0"
+
+msgid "OFFICE"
+msgstr "ОФИС"
+
+msgid "OFFICES IN THE DOWNTOWN AREA."
+msgstr "ОФИСЫ В ЦЕНТРЕ ГОРОДА."
+
+msgid "OGURETSKAYA STATION."
+msgstr "СТАНЦИЯ «ОГУРЕЦКАЯ»."
+
+msgid "OK"
+msgstr "ОК"
+
+msgid "OK!"
+msgstr "Ладно!"
+
+msgid "OLEG"
+msgstr "ОЛЕГ"
+
+msgid "OLEGOVICH"
+msgstr "ОЛЕГОВИЧ"
+
+msgid "OMSK OBL."
+msgstr "ОМСКАЯ ОБЛ."
+
+msgid "ONDREJ"
+msgstr "ОНДРЖЕЙ"
+
+msgid "ONUCHIN"
+msgstr "ОНУЧИН"
+
+msgid "OPEN FILE"
+msgstr "ОТКРЫТЬ ФАЙЛ"
+
+msgid "OPPOLZER"
+msgstr "ОППОЛЬЦЕР"
+
+msgid "ORYOL"
+msgstr "ОРЁЛ"
+
+msgid "OSA"
+msgstr "ОСА"
+
+msgid "OSA CARTRIDGES"
+msgstr "ПАТРОНЫ ОСА"
+
+msgid "OSINSKY"
+msgstr "ОСИНСКИЙ"
+
+msgid "OSOKIN"
+msgstr "ОСОКИН"
+
+msgid "OTS-03A"
+msgstr "ОЦ-03А"
+
+msgid "OTS-03A AMMO"
+msgstr "ПАТРОНЫ ОЦ-03А"
+
+msgid "OTs-03A"
+msgstr "ОЦ-03А"
+
+msgid "OTs-03A AMMO"
+msgstr "ПАТРОНЫ ОЦ-03А"
+
+msgid "OVERALLS"
+msgstr "КОМБИНЕЗОН"
+
+msgid "October 2nd, 1996"
+msgstr "2 октября 1996 г."
+
+msgid "Offices in the downtown area."
+msgstr "Офисы в центре города."
+
+msgid "Offline Lobby"
+msgstr "Офлайн-лобби"
+
+msgid "Oguretskaya station."
+msgstr "Станция «Огурецкая»."
+
+msgid "Okay!"
+msgstr "Хорошо!"
+
+msgid "Old fast-shooting submachine gun used during the war."
+msgstr "Старый скорострельный пистолет-пулемёт времён войны."
+
+msgid "Oleg"
+msgstr "Олег"
+
+msgid "Olegovich"
+msgstr "Олегович"
+
+msgid "Omsk obl."
+msgstr "Омская обл."
+
+msgid "On-Screen Controls"
+msgstr "Подсказки управления"
+
+msgid "Ondrej"
+msgstr "Ондржей"
+
+msgid "Only One Bandit Survives Failed SMOG Assault"
+msgstr "Лишь один бандит пережил провальный штурм СМОГ"
+
+msgid "Only One SMOG Officer Survives Deadly Shootout, Rescues Hostage"
+msgstr "Единственный выживший боец СМОГ вывел заложника из бойни"
+
+msgid "Only SMOG can interact with the duffel bag."
+msgstr "Только СМОГ может взаимодействовать с сумкой."
+
+msgid "Onuchin"
+msgstr "Онучин"
+
+msgid "Open Hand Signal Menu"
+msgstr "Меню жестов"
+
+msgid "Open Inventory"
+msgstr "Открыть инвентарь"
+
+msgid "Opinion: Bestuzhev is “our guy”"
+msgstr "Мнение: Бестужев — «наш человек»"
+
+msgid "Opinion: Close the schools"
+msgstr "Мнение: закрыть школы"
+
+msgid "Opinion: Nothing wrong with 'a little heroin'"
+msgstr "Мнение: ничего страшного в «чуточке героина»"
+
+msgid "Oppolzer"
+msgstr "Оппольцер"
+
+msgid "Oryol"
+msgstr "Орёл"
+
+msgid "Osinsky"
+msgstr "Осинский"
+
+msgid "Osokin"
+msgstr "Осокин"
+
+msgid "Over 30 gang members arrested in theater sting"
+msgstr "Более 30 бандитов задержаны на облаве в театре"
+
+msgid "Overalls"
+msgstr "Комбинезон"
+
+msgid "Ozarovsky allegedly holds meeting with Bestuzhev"
+msgstr "Озаровский якобы провёл встречу с Бестужевым"
+
+msgid "Ozarovsky continues banking voucher venture"
+msgstr "Озаровский продолжает авантюру с банковскими ваучерами"
+
+msgid "P"
+msgstr "Р"
+
+msgid "PACIFIST"
+msgstr "ПАЦИФИСТ"
+
+msgid "PAGER"
+msgstr "ПЕЙДЖЕР"
+
+msgid "PAGER INACTIVE"
+msgstr "ПЕЙДЖЕР ВЫКЛ."
+
+msgid "PAINTER"
+msgstr "МАЛЯР"
+
+msgid "PANIN"
+msgstr "ПАНИН"
+
+msgid "PANTS FOR A SOLDIER."
+msgstr "ШТАНЫ ДЛЯ СОЛДАТА."
+
+msgid "PANYUSHKIN"
+msgstr "ПАНЮШКИН"
+
+msgid "PARYS"
+msgstr "ПАРЫС"
+
+msgid "PAUL"
+msgstr "ПАУЛЬ"
+
+msgid "PAUSED"
+msgstr "ПАУЗА"
+
+msgid "PAVEL"
+msgstr "ПАВЕЛ"
+
+msgid "PAWLAK"
+msgstr "ПАВЛЯК"
+
+msgid "PB"
+msgstr "ПБ"
+
+msgid "PB AMMO"
+msgstr "ПАТРОНЫ ПБ"
+
+msgid "PB-4 OSA"
+msgstr "ПБ-4 ОСА"
+
+msgid "PCHYOLKIN"
+msgstr "ПЧЁЛКИН"
+
+msgid "PEACE KEEPER"
+msgstr "МИРОТВОРЕЦ"
+
+msgid "PEKAR"
+msgstr "ПЕКАР"
+
+msgid "PEREKHOD\nSUPERMARKET #6"
+msgstr "ПЕРЕХОД\nУНИВЕРСАМ №6"
+
+msgid "PERM"
+msgstr "ПЕРМЬ"
+
+msgid "PETRAKOV"
+msgstr "ПЕТРАКОВ"
+
+msgid "PETROVIC"
+msgstr "ПЕТРОВИЧ"
+
+msgid "PETUNIN"
+msgstr "ПЕТУНИН"
+
+msgid "PHONE"
+msgstr "ТЕЛЕФОН"
+
+msgid "PHOTO"
+msgstr "ФОТО"
+
+msgid "PHYSICIST"
+msgstr "ФИЗИК"
+
+msgid "PIPAN"
+msgstr "ПИПАН"
+
+msgid "PIPES"
+msgstr "ТРУБЫ"
+
+msgid "PLANKS"
+msgstr "ДОСКИ"
+
+msgid "PLASTERER"
+msgstr "ШТУКАТУР"
+
+msgid "PLAYGROUND"
+msgstr "ПОЛИГОН"
+
+msgid "PLEVA"
+msgstr "ПЛЕВА"
+
+msgid "PLUMBER"
+msgstr "САНТЕХНИК"
+
+msgid "PM"
+msgstr "ПМ"
+
+msgid "PM AMMO"
+msgstr "ПАТРОНЫ ПМ"
+
+msgid "POINT"
+msgstr "УКАЗАТЬ"
+
+msgid "POISON"
+msgstr "ЯД"
+
+msgid "POLIS HOTEL"
+msgstr "ГОСТИНИЦА ПОЛИС"
+
+msgid "POWOLNY"
+msgstr "ПОВОЛЬНЫ"
+
+msgid "PP-90"
+msgstr "ПП-90"
+
+msgid "PP-90 AMMO"
+msgstr "ПАТРОНЫ ПП-90"
+
+msgid "PP-93"
+msgstr "ПП-93"
+
+msgid "PP-93 AMMO"
+msgstr "ПАТРОНЫ ПП-93"
+
+msgid "PPS-43"
+msgstr "ППС-43"
+
+msgid "PPS-43 AMMO"
+msgstr "МАГАЗИН ППС-43"
+
+msgid "PRACTICE"
+msgstr "ТРЕНИРОВКА"
+
+msgid "PRACTICE MODE IS FOCUSED ON THE HOSTAGE GAMEMODE. OTHER MODES DO NOT FEATURE EVERY MECHANIC YOU WILL SEE HERE."
+msgstr "ТРЕНИРОВКА ОРИЕНТИРОВАНА НА РЕЖИМ ЗАЛОЖНИК. В ДРУГИХ РЕЖИМАХ ИСПОЛЬЗУЮТСЯ НЕ ВСЕ ПОКАЗАННЫЕ ЗДЕСЬ МЕХАНИКИ."
+
+msgid "PREGAME"
+msgstr "ПОДГОТОВКА"
+
+msgid "PRESSURE"
+msgstr "ДАВЛЕНИЕ"
+
+msgid "PREV."
+msgstr "ПРЕД."
+
+msgid "PRIVATE PLAYTESTERS"
+msgstr "ЗАКРЫТЫЕ ТЕСТЕРЫ"
+
+msgid "PROFESSOR"
+msgstr "ПРОФЕССОР"
+
+msgid "PROFIT"
+msgstr "ПРИБЫЛЬ"
+
+msgid "PROPANE TANK"
+msgstr "ГАЗОВЫЙ БАЛЛОН"
+
+msgid "PROROK"
+msgstr "ПРОРОК"
+
+msgid "PROTSCHKA"
+msgstr "ПРОЧКА"
+
+msgid "PURCHASED"
+msgstr "КУПЛЕНО"
+
+msgid "PUT AWAY"
+msgstr "УБРАТЬ"
+
+msgid "PYOTR"
+msgstr "ПЁТР"
+
+msgid "Painter"
+msgstr "Маляр"
+
+msgid "Panin"
+msgstr "Панин"
+
+msgid "Pants"
+msgstr "Штаны"
+
+msgid "Pants for a soldier."
+msgstr "Штаны для солдата."
+
+msgid "Panyushkin"
+msgstr "Панюшкин"
+
+msgid "Parys"
+msgstr "Парыс"
+
+msgid "Paul"
+msgstr "Пауль"
+
+msgid "Pavel"
+msgstr "Павел"
+
+msgid "Pawlak"
+msgstr "Павляк"
+
+msgid "Pchyolkin"
+msgstr "Пчёлкин"
+
+msgid "Pekar"
+msgstr "Пекар"
+
+msgid "Perm"
+msgstr "Пермь"
+
+msgid "Petrakov"
+msgstr "Петраков"
+
+msgid "Petrovic"
+msgstr "Петрович"
+
+msgid "Petunin"
+msgstr "Петунин"
+
+msgid "Photograph of something."
+msgstr "Фотография чего-то."
+
+msgid "Photos you take with the camera will be saved here. \tPhotos other people take can be picked up and saved with [ %s ]."
+msgstr "Снимки, сделанные фотоаппаратом, сохраняются здесь. \tЧужие фотографии можно подобрать и сохранить клавишей [ %s ]."
+
+msgid "Photos you take with the camera will be saved here. Photos other people take can be picked up and saved with [ %s ]."
+msgstr "Сделанные на камеру фото сохраняются здесь. Чужие снимки можно подобрать и сохранить клавишей [ %s ]."
+
+msgid "Photos you take with the camera will be saved to your gallery. Check out the gallery on the main menu!"
+msgstr "Снимки с фотоаппарата сохраняются в вашей галерее. Загляните в галерею в главном меню!"
+
+msgid "Physicist"
+msgstr "Физик"
+
+msgid "Pick up items with %s and drop them with %s. \t\tIf you are holding a usable item, like a gun or bandage, \t\t%s uses the item in your right hand and %s uses the item in your left. \t\tPress %s to swap items between your hands."
+msgstr "Подбирайте предметы клавишей %s и бросайте клавишей %s. \t\tЕсли в руках активный предмет вроде оружия или бинта, \t\t%s использует предмет в правой руке, а %s — в левой. \t\tНажмите %s, чтобы переложить предметы между руками."
+
+msgid "Pickpocketing..."
+msgstr "Обыск карманов..."
+
+msgid "Pipan"
+msgstr "Пипан"
+
+msgid "Pipes"
+msgstr "Трубы"
+
+msgid "Place"
+msgstr "Установить"
+
+msgid "Placed path point."
+msgstr "Точка пути установлена."
+
+msgid "Plasterer"
+msgstr "Штукатур"
+
+msgid "Player"
+msgstr "Игрок"
+
+msgid "Player Limit"
+msgstr "Лимит игроков"
+
+msgid "Playground"
+msgstr "Полигон"
+
+msgid "Please don't hurt me."
+msgstr "Пожалуйста, не трогайте меня."
+
+msgid "Pleva"
+msgstr "Плева"
+
+msgid "Plumber"
+msgstr "Сантехник"
+
+msgid "Police megaphone with adjustable pitch."
+msgstr "Милицейский мегафон с регулировкой тона."
+
+msgid "Police-issue handcuffs."
+msgstr "Милицейские наручники."
+
+msgid "Politician falls from office window - police investigate"
+msgstr "Политик выпал из окна кабинета — милиция ведёт проверку"
+
+msgid "Poorly made detonator. Triggers explosive charges."
+msgstr "Кустарный детонатор. Подрывает взрывные заряды."
+
+msgid "Powered by the Godot Engine"
+msgstr "Работает на движке Godot Engine"
+
+msgid "Powolny"
+msgstr "Повольны"
+
+msgid "Practice"
+msgstr "Тренировка"
+
+msgid "Practice mode is focused on the HOSTAGE gamemode. Other modes do not feature every mechanic you will see here."
+msgstr "Тренировка ориентирована на режим ЗАЛОЖНИК. В других режимах используются не все показанные здесь механики."
+
+msgid "President creates new committee to oversee grain production"
+msgstr "Президент создал комиссию по надзору за зерновыми"
+
+msgid "President dismantles committee to oversee president"
+msgstr "Президент распустил комиссию по надзору за президентом"
+
+msgid "Primary Action (Left Hand)"
+msgstr "Осн. действие (лев. рука)"
+
+msgid "Primary Action (Right Hand)"
+msgstr "Осн. действие (прав. рука)"
+
+msgid "Professor"
+msgstr "Профессор"
+
+msgid "Programming, Design, Music"
+msgstr "Программирование, дизайн, музыка"
+
+msgid "Prorok"
+msgstr "Пророк"
+
+msgid "Prostitution markets alive and well"
+msgstr "Рынок проституции живёт и процветает"
+
+msgid "Protect and serve: an inside look at elite SMOG training"
+msgstr "Служить и защищать: взгляд изнутри на элитную подготовку СМОГ"
+
+msgid "Protschka"
+msgstr "Прочка"
+
+msgid "Pull the grenade’s pin with %s. Press and hold %s to start throwing. \t\tDrag your mouse up and down to throw it overhandedly or underhandedly. Release %s to actually throw."
+msgstr "Выдерните чеку гранаты клавишей %s. Зажмите %s, чтобы подготовить бросок. \t\tДвигайте мышь вверх или вниз для броска сверху или снизу. Отпустите %s, чтобы бросить."
+
+msgid "Pump-action shotgun."
+msgstr "Помповый дробовик."
+
+msgid "Push-to-talk is enabled by default."
+msgstr "По умолчанию: активация по кнопке."
+
+msgid "Pyotr"
+msgstr "Пётр"
+
+msgid "QUIT"
+msgstr "ВЫХОД"
+
+msgid "RADIO"
+msgstr "РАЦИЯ"
+
+msgid "RADOVAN"
+msgstr "РАДОВАН"
+
+msgid "RADUNOV"
+msgstr "РАДУНОВ"
+
+msgid "RAGULIN"
+msgstr "РАГУЛИН"
+
+msgid "RANGER"
+msgstr "ЕГЕРЬ"
+
+msgid "RASPBERRY JACKET"
+msgstr "МАЛИНОВЫЙ ПИДЖАК"
+
+msgid "REFRESH"
+msgstr "ОБНОВИТЬ"
+
+msgid "REGISTRATION CARD"
+msgstr "КАРТОЧКА ГОСТЯ"
+
+msgid "RELAXED FITTING PANTS. YOU COULD WEAR THEM FOR ANY OCCASION."
+msgstr "СВОБОДНЫЕ БРЮКИ. ПОДОЙДУТ НА ЛЮБОЙ СЛУЧАЙ."
+
+msgid "REP MULT (x%s) -"
+msgstr "МНОЖ. РЕП. (x%s) -"
+
+msgid "REP MULT (x1.0) -"
+msgstr "МНОЖ. РЕП. (x1.0) -"
+
+msgid "REPAIRMAN"
+msgstr "РЕМОНТНИК"
+
+msgid "REPUTATION"
+msgstr "РЕПУТАЦИЯ"
+
+msgid "RESET ALL"
+msgstr "СБРОСИТЬ ВСЁ"
+
+msgid "RESPAWN SELF"
+msgstr "ВОЗРОДИТЬСЯ"
+
+msgid "RESUME"
+msgstr "ПРОДОЛЖИТЬ"
+
+msgid "RETURN TO LOBBY"
+msgstr "ВЕРНУТЬСЯ В ЛОББИ"
+
+msgid "REVOLVER"
+msgstr "РЕВОЛЬВЕР"
+
+msgid "RG-6"
+msgstr "РГ-6"
+
+msgid "RIFLE"
+msgstr "ВИНТОВКА"
+
+msgid "RIFLE AMMO"
+msgstr "ВИНТ. ПАТРОНЫ"
+
+msgid "RIFLEMAN"
+msgstr "АВТОМАТЧИК"
+
+msgid "RINGS"
+msgstr "ПЕРСТНИ"
+
+msgid "RODION"
+msgstr "РОДИОН"
+
+msgid "RODMER"
+msgstr "РОДМЕР"
+
+msgid "ROLEDER"
+msgstr "РОЛЕДЕР"
+
+msgid "ROMAN"
+msgstr "РОМАН"
+
+msgid "ROMANOVICH"
+msgstr "РОМАНОВИЧ"
+
+msgid "ROOM"
+msgstr "НОМЕР"
+
+msgid "ROUND"
+msgstr "РАУНД"
+
+msgid "ROUND %s"
+msgstr "РАУНД %s"
+
+msgid "ROUND 0/0"
+msgstr "РАУНД 0/0"
+
+msgid "ROUND 1"
+msgstr "РАУНД 1"
+
+msgid "ROUND ACTIVE"
+msgstr "ИДЁТ РАУНД"
+
+msgid "ROUND EARNINGS"
+msgstr "ДОХОД ЗА РАУНД"
+
+msgid "ROUND MULTIPLIER x%s"
+msgstr "МНОЖИТЕЛЬ РАУНДА x%s"
+
+msgid "ROUND MULTIPLIER x1.0"
+msgstr "МНОЖИТЕЛЬ РАУНДА x1.0"
+
+msgid "ROUND OVER!"
+msgstr "РАУНД ОКОНЧЕН!"
+
+msgid "ROUND STARTING..."
+msgstr "РАУНД НАЧИНАЕТСЯ..."
+
+msgid "ROZENBAUM"
+msgstr "РОЗЕНБАУМ"
+
+msgid "RPD"
+msgstr "РПД"
+
+msgid "RPD AMMO"
+msgstr "ПАТРОНЫ РПД"
+
+msgid "RPG-26"
+msgstr "РПГ-26"
+
+msgid "RUDNEV"
+msgstr "РУДНЕВ"
+
+msgid "RUKAVISHNIKOV"
+msgstr "РУКАВИШНИКОВ"
+
+msgid "RUSLAN BESTUZHEV'S HEAD"
+msgstr "ГОЛОВА РУСЛАНА БЕСТУЖЕВА"
+
+msgid "RYAZAN OBL."
+msgstr "РЯЗАНСКАЯ ОБЛ."
+
+msgid "RYCHLY"
+msgstr "РЫХЛЫ"
+
+msgid "RYZHKIN"
+msgstr "РЫЖКИН"
+
+msgid "Radio Music, Trailer Music"
+msgstr "Музыка для радио и трейлера"
+
+msgid "Radovan"
+msgstr "Радован"
+
+msgid "Radunov"
+msgstr "Радунов"
+
+msgid "Ragulin"
+msgstr "Рагулин"
+
+msgid "Raspberry Jacket"
+msgstr "Малиновый пиджак"
+
+msgid "Relaxed fitting pants. You could wear them for any occasion."
+msgstr "Свободные брюки. Подойдут на любой случай."
+
+msgid "Repairman"
+msgstr "Ремонтник"
+
+msgid "Repeatedly press [ %s ] to free from handcuffs."
+msgstr "Нажимайте [ %s ], чтобы снять наручники."
+
+msgid "Repeatedly press [ %s ] to pickpocket."
+msgstr "Нажимайте [ %s ], чтобы обчистить карманы."
+
+msgid "Repeatedly press [ %s ] to take wallet."
+msgstr "Нажимайте [ %s ], чтобы забрать кошелёк."
+
+msgid "Reputation"
+msgstr "Репутация"
+
+msgid "Reset Achievements"
+msgstr "Сбросить достижения"
+
+msgid "Retail price - unfixed"
+msgstr "Цена договорная"
+
+msgid "Retrieved hostage's corpse."
+msgstr "Эвакуировано тело заложника."
+
+msgid "Rifle bayonet with a sharp blade."
+msgstr "Острый штык-нож для автомата."
+
+msgid "Right click on a weapon (grey) to spawn it's magazine instead."
+msgstr "ПКМ по оружию (серому) — создать магазин к нему."
+
+msgid "Rings"
+msgstr "Перстни"
+
+msgid "Rodion"
+msgstr "Родион"
+
+msgid "Rodmer"
+msgstr "Родмер"
+
+msgid "Roleder"
+msgstr "Роледер"
+
+msgid "Roman"
+msgstr "Роман"
+
+msgid "Romanovich"
+msgstr "Романович"
+
+msgid "Round length:"
+msgstr "Длина раунда:"
+
+msgid "Round over. %s wins!"
+msgstr "Раунд окончен. Победил %s!"
+
+msgid "Round over. Bystanders win!"
+msgstr "Раунд окончен. Победа бандитов!"
+
+msgid "Round over. No one wins."
+msgstr "Раунд окончен. Никто не победил."
+
+msgid "Round over. Undercover cops win!"
+msgstr "Раунд окончен. Победа агентов под прикрытием!"
+
+msgid "Rozenbaum"
+msgstr "Розенбаум"
+
+msgid "Rudnev"
+msgstr "Руднев"
+
+msgid "Rukavishnikov"
+msgstr "Рукавишников"
+
+msgid "Ruslan Bestuzhev's Head"
+msgstr "Голова Руслана Бестужева"
+
+msgid "Ryazan obl."
+msgstr "Рязанская обл."
+
+msgid "Rychly"
+msgstr "Рыхлы"
+
+msgid "Ryzhkin"
+msgstr "Рыжкин"
+
+msgid "SA-26 AMMO"
+msgstr "МАГАЗИН SA-26"
+
+msgid "SABLIN"
+msgstr "САБЛИН"
+
+msgid "SACK"
+msgstr "МЕШОК"
+
+msgid "SAMEC"
+msgstr "САМЕЦ"
+
+msgid "SAMPLE TEXT"
+msgstr "ОБРАЗЕЦ ТЕКСТА"
+
+msgid "SARATOV"
+msgstr "САРАТОВ"
+
+msgid "SATCHEL"
+msgstr "СУМКА"
+
+msgid "SAVICHEV"
+msgstr "САВИЧЕВ"
+
+msgid "SAWED-OFF"
+msgstr "ОБРЕЗ"
+
+msgid "SCREWDRIVER"
+msgstr "ОТВЁРТКА"
+
+msgid "SECONDARY"
+msgstr "СРЕДНЕЕ"
+
+msgid "SECURE CASH"
+msgstr "СДАТЬ ДЕНЬГИ"
+
+msgid "SECURE HOSTAGE"
+msgstr "СДАТЬ ЗАЛОЖНИКА"
+
+msgid "SECURITY"
+msgstr "ОХРАННИК"
+
+msgid "SECURITY CAM"
+msgstr "КАМЕРА НАБЛ."
+
+msgid "SECURITY CAMERA"
+msgstr "КАМЕРА"
+
+msgid "SELEZNYOV"
+msgstr "СЕЛЕЗНЁВ"
+
+msgid "SEMYON"
+msgstr "СЕМЁН"
+
+msgid "SEREBRENIKOV"
+msgstr "СЕРЕБРЕНИКОВ"
+
+msgid "SERGEI V."
+msgstr "СЕРГЕЙ В."
+
+msgid "SERGEY"
+msgstr "СЕРГЕЙ"
+
+msgid "SETTINGS"
+msgstr "НАСТРОЙКИ"
+
+msgid "SETUP"
+msgstr "ПОДГОТОВКА"
+
+msgid "SHAKHOV"
+msgstr "ШАХОВ"
+
+msgid "SHIELD"
+msgstr "ЩИТ"
+
+msgid "SHIRT"
+msgstr "РУБАШКА"
+
+msgid "SHIRT (A)"
+msgstr "РУБАШКА (А)"
+
+msgid "SHIRT (B)"
+msgstr "РУБАШКА (Б)"
+
+msgid "SHOOTOUT"
+msgstr "ПЕРЕСТРЕЛКА"
+
+msgid "SHOTGUN"
+msgstr "ДРОБОВИК"
+
+msgid "SHOTGUNNER"
+msgstr "ШТУРМОВИК"
+
+msgid "SHOW BANNED PLAYERS"
+msgstr "ПОКАЗАТЬ ЗАБАНЕННЫХ"
+
+msgid "SHOWER HALL OF THE OKAZAVOD FACTORY."
+msgstr "ДУШЕВОЙ ЗАЛ ЗАВОДА «ОКАЗАВОД»."
+
+msgid "SIDOROVICH"
+msgstr "СИДОРОВИЧ"
+
+msgid "SILNY"
+msgstr "СИЛЬНЫ"
+
+msgid "SIMEON"
+msgstr "СИМЕОН"
+
+msgid "SIMON"
+msgstr "СИМОН"
+
+msgid "SIX-PACK"
+msgstr "УПАКОВКА ПИВА"
+
+msgid "SKIP TIMER"
+msgstr "ПРОПУСТИТЬ"
+
+msgid "SKIRMISH"
+msgstr "СТЫЧКА"
+
+msgid "SLACKS"
+msgstr "БРЮКИ"
+
+msgid "SLANINA"
+msgstr "СЛАНИНА"
+
+msgid "SLEDGEHAMMER"
+msgstr "КУВАЛДА"
+
+msgid "SLEZAK"
+msgstr "СЛЕЗАК"
+
+msgid "SLOT 1"
+msgstr "СЛОТ 1"
+
+msgid "SMALL ARMS WILL SPAWN EVERY 30-50 SECONDS."
+msgstr "СТРЕЛКОВОЕ ОРУЖИЕ ПОЯВЛЯЕТСЯ КАЖДЫЕ 30-50 СЕКУНД."
+
+msgid "SMOG"
+msgstr "СМОГ"
+
+msgid "SMOG - %s"
+msgstr "СМОГ - %s"
+
+msgid "SMOG - ?"
+msgstr "СМОГ - ?"
+
+msgid "SMOG ARMORED"
+msgstr "БРОНЯ СМОГ"
+
+msgid "SMOG And Zelenomash Reach Agreement; Can Negotiations Bring Success?"
+msgstr "СМОГ и Зеленомаш договорились: способны ли переговоры сработать?"
+
+msgid "SMOG Armored"
+msgstr "Броня СМОГ"
+
+msgid "SMOG Arrests Zelenomash Boss"
+msgstr "СМОГ арестовал главаря Зеленомаша"
+
+msgid "SMOG Botches Rescue Operation, Hostage Dead"
+msgstr "СМОГ провалил операцию по спасению, заложник погиб"
+
+msgid "SMOG Concedes To Zelenomash, Hostage’s Safety Uncertain"
+msgstr "СМОГ уступил Зеленомашу, судьба заложника неизвестна"
+
+msgid "SMOG Concedes To Zelenomash’s Demands, Hostage Returns To Family"
+msgstr "СМОГ пошёл на требования Зеленомаша, заложник дома"
+
+msgid "SMOG Engaged In Shootout with Zelenomash, Casualties Reported"
+msgstr "СМОГ вступил в перестрелку с Зеленомашем, сообщается о потерях"
+
+msgid "SMOG Killed In Failed Negotiation For Hostage's Release"
+msgstr "Сотрудники СМОГ погибли на сорванных переговорах"
+
+msgid "SMOG Leave Only One Survivor After Botched Hostage Rescue"
+msgstr "После провального спасения СМОГ оставил в живых лишь одного"
+
+msgid "SMOG Leaves Only One Survivor After Failed Operation"
+msgstr "После провальной операции СМОГ оставил одного выжившего"
+
+msgid "SMOG Negotiates For Hostage's Release Amid Violent Assault"
+msgstr "СМОГ выторговал заложника прямо посреди жёсткого штурма"
+
+msgid "SMOG Negotiations Fail Amid Shootout, Money Stolen By Bandits"
+msgstr "Переговоры СМОГ провалились в перестрелке, деньги ушли бандитам"
+
+msgid "SMOG Negotiations Successful Amid Violent Shootout"
+msgstr "Переговоры СМОГ удались на фоне ожесточённой перестрелки"
+
+msgid "SMOG Negotiations Turned Massacre, Money Stolen By Bandits"
+msgstr "Переговоры СМОГ обернулись бойней, бандиты забрали деньги"
+
+msgid "SMOG Officers Killed In Deadly Shootout"
+msgstr "Бойцы СМОГ погибли в смертельной перестрелке"
+
+msgid "SMOG Officers Killed In Undercover Operation"
+msgstr "Офицеры СМОГ погибли в операции под прикрытием"
+
+msgid "SMOG Officers Killed, Hostage Released By Zelenomash"
+msgstr "Бойцы СМОГ погибли, заложник отпущен Зеленомашем"
+
+msgid "SMOG REDEPLOYING"
+msgstr "ПЕРЕБРОСКА СМОГ"
+
+msgid "SMOG Rescues Hostage Amid Deadly Shootout, Several Casualties Reported"
+msgstr "СМОГ вытащил заложника из смертельной перестрелки; есть погибшие"
+
+msgid "SMOG Rescues Hostage, No Casualties Reported"
+msgstr "СМОГ спас заложника — о потерях не сообщается"
+
+msgid "SMOG Resorts To Brutality, Hostage Rescued"
+msgstr "СМОГ действовал жёстко — заложник на свободе"
+
+msgid "SMOG Shows No Mercy To Bandits"
+msgstr "СМОГ не проявил пощады к бандитам"
+
+msgid "SMOG Shows Restraint In Negotiations, Bloodless Success"
+msgstr "СМОГ проявил выдержку на переговорах — бескровный успех"
+
+msgid "SMOG WAS CREATED ON MARCH 21ST, 1992, SPECIFICALLY UNDER THE \"DIRECTORATE FOR COMBATING THE ORGANIZED CRIME\" BY THE RUSSIAN INTERNAL MINISTRY. THE FIRST DETACHMENTS WERE FORMED PRIMARILY FROM RIOT POLICE, HIGH-RANKING OFFICERS AND OTHER INTERNAL TROOPS. THE PRIMARY ROLE OF SMOG IS TO COMBAT ORGANIZED CRIME THROUGH TACTICAL OPERATIONS, AND SECONDARILY AS HIGH-RISK TAX COLLECTION AND HOSTAGE RESCUE. NEGOTIATIONS SERVE AS AN IMPORTANT TOOL FOR THEIR OPERATIONS, AND OFFICERS ARE APPOINTED IN PART DUE TO THEIR \"MORAL CONTENT.\" DURING THE EARLY DAYS, SOME REGIONAL SMOG DETACHMENTS SECONDARILY FUNCTIONED AS SECURITY FORCES, AND ALSO TOOK PART IN RIOT CONTROL DUTIES. \n\nWITH THE INCREASING WAVE OF ORGANIZED CRIME, SMOG HAVE SERVED IN A NUMBER OF URBAN CRIME-FIGHTING OPERATIONS. SMOG RECENTLY TOOK PART IN AN OPERATION THAT LED TO THE ARREST OF OVER 60 MEMBERS OF THE KHALETSKAYA GANG. MOST NOTABLY AMONG THE ARRESTED WERE THE LEADER, ANDREY BELAYEV, AND THE FORMER ATHLETE, SERGEY GRYAZIN. MORE RECENTLY, THEY HAVE SET THEIR SIGHTS ON THE OPERATIONS OF ZELENOMASH, AN ORGANIZED GANG OPERATING OUT OF THE PLANT OF THE SAME NAME.\n\nNOTABLE PEOPLE:\n\nOLEG ANDREYEVICH POLOSIN, REGIONAL COMMANDER"
+msgstr "СМОГ БЫЛ СОЗДАН 21 МАРТА 1992 ГОДА ПРИ УПРАВЛЕНИИ ПО БОРЬБЕ С ОРГАНИЗОВАННОЙ ПРЕСТУПНОСТЬЮ (УБОП) МВД РОССИИ. ПЕРВЫЕ ОТРЯДЫ ФОРМИРОВАЛИСЬ ПРЕИМУЩЕСТВЕННО ИЗ БОЙЦОВ ОМОН, СТАРШИХ ОФИЦЕРОВ И ВОЕННОСЛУЖАЩИХ ВНУТРЕННИХ ВОЙСК. ОСНОВНАЯ ЗАДАЧА СМОГ — БОРЬБА С ОРГАНИЗОВАННОЙ ПРЕСТУПНОСТЬЮ ПУТЁМ ПРОВЕДЕНИЯ СИЛОВЫХ ОПЕРАЦИЙ, А ТАКЖЕ СИЛОВОЕ СОПРОВОЖДЕНИЕ НАЛОГОВЫХ ПРОВЕРОК И ОСВОБОЖДЕНИЕ ЗАЛОЖНИКОВ. ВАЖНУЮ РОЛЬ В ИХ РАБОТЕ ИГРАЮТ ПЕРЕГОВОРЫ, А ПРИ ОТБОРЕ СОТРУДНИКОВ УЧИТЫВАЮТСЯ ИХ «МОРАЛЬНО-ДЕЛОВЫЕ КАЧЕСТВА». В ПЕРВЫЕ ГОДЫ НЕКОТОРЫЕ РЕГИОНАЛЬНЫЕ ОТРЯДЫ СМОГ ТАКЖЕ ВЫПОЛНЯЛИ ОХРАННЫЕ ФУНКЦИИ И ПРИВЛЕКАЛИСЬ К ПРЕСЕЧЕНИЮ МАССОВЫХ БЕСПОРЯДКОВ.\n\nНА ФОНЕ ЗАХЛЕСТНУВШЕЙ СТРАНУ ВОЛНЫ ПРЕСТУПНОСТИ СМОГ ПРОВЁЛ РЯД ОПЕРАЦИЙ ПО ЗАЧИСТКЕ ГОРОДОВ ОТ КРИМИНАЛА. НЕДАВНО ОТРЯД УЧАСТВОВАЛ В ОПЕРАЦИИ, В ХОДЕ КОТОРОЙ БЫЛИ ЗАДЕРЖАНЫ БОЛЕЕ 60 УЧАСТНИКОВ ХАЛЕЦКОЙ ОПГ. СРЕДИ АРЕСТОВАННЫХ ОКАЗАЛИСЬ ГЛАВАРЬ АНДРЕЙ БЕЛЯЕВ И БЫВШИЙ СПОРТСМЕН СЕРГЕЙ ГРЯЗИН. В ПОСЛЕДНЕЕ ВРЕМЯ ВНИМАНИЕ ПОДРАЗДЕЛЕНИЯ СОСРЕДОТОЧЕНО НА ДЕЯТЕЛЬНОСТИ «ЗЕЛЕНОМАША» — ОРГАНИЗОВАННОЙ ГРУППИРОВКИ, БАЗИРУЮЩЕЙСЯ НА ОДНОИМЁННОМ ЗАВОДЕ.\n\nИЗВЕСТНЫЕ ЛИЦА:\n\nОЛЕГ АНДРЕЕВИЧ ПОЛОСИН, РЕГИОНАЛЬНЫЙ КОМАНДИР"
+
+msgid "SMOG WINS!"
+msgstr "ПОБЕДА СМОГ!"
+
+msgid "SMOG holds orientation event at local school"
+msgstr "СМОГ провёл день открытых дверей в местной школе"
+
+msgid "SMOG officer’s home destroyed by arson"
+msgstr "Дом офицера СМОГ сгорел в результате поджога"
+
+msgid "SMOG was created on March 21st, 1992, specifically under the \"Directorate for Combating the Organized Crime\" by the Russian internal ministry. The first detachments were formed primarily from riot police, high-ranking officers and other internal troops. The primary role of SMOG is to combat organized crime through tactical operations, and secondarily as high-risk tax collection and hostage rescue. Negotiations serve as an important tool for their operations, and officers are appointed in part due to their \"moral content.\" During the early days, some regional SMOG detachments secondarily functioned as security forces, and also took part in riot control duties. \n\nWith the increasing wave of organized crime, SMOG have served in a number of urban crime-fighting operations. SMOG recently took part in an operation that led to the arrest of over 60 members of the Khaletskaya gang. Most notably among the arrested were the leader, Andrey Belayev, and the former athlete, Sergey Gryazin. More recently, they have set their sights on the operations of Zelenomash, an organized gang operating out of the plant of the same name.\n\nNotable people:\n\nOleg Andreyevich Polosin, regional commander"
+msgstr "СМОГ был создан 21 марта 1992 года при Управлении по борьбе с организованной преступностью (УБОП) МВД России. Первые отряды формировались преимущественно из бойцов ОМОН, старших офицеров и военнослужащих внутренних войск. Основная задача СМОГ — борьба с организованной преступностью путём проведения силовых операций, а также силовое сопровождение налоговых проверок и освобождение заложников. Важную роль в их работе играют переговоры, а при отборе сотрудников учитываются их «морально-деловые качества». В первые годы некоторые региональные отряды СМОГ также выполняли охранные функции и привлекались к пресечению массовых беспорядков.\n\nНа фоне захлестнувшей страну волны преступности СМОГ провёл ряд операций по зачистке городов от криминала. Недавно отряд участвовал в операции, в ходе которой были задержаны более 60 участников Халецкой ОПГ. Среди арестованных оказались главарь Андрей Беляев и бывший спортсмен Сергей Грязин. В последнее время внимание подразделения сосредоточено на деятельности «Зеленомаша» — организованной группировки, базирующейся на одноимённом заводе.\n\nИзвестные лица:\n\nОлег Андреевич Полосин, региональный командир"
+
+msgid "SMOG will redeploy soon..."
+msgstr "СМОГ скоро высадится повторно..."
+
+msgid "SMOKE GRENADE"
+msgstr "ДЫМОВАЯ ГРАНАТА"
+
+msgid "SMOLENSK"
+msgstr "СМОЛЕНСК"
+
+msgid "SMOLOV"
+msgstr "СМОЛОВ"
+
+msgid "SMOOTH TRADE"
+msgstr "ГЛАДКАЯ СДЕЛКА"
+
+msgid "SNIPER"
+msgstr "СНАЙПЕР"
+
+msgid "SNUBNOSE"
+msgstr "КОРОТКОСТВОЛ"
+
+msgid "SOMEONE'S LOBBY"
+msgstr "ЧЬЁ-ТО ЛОББИ"
+
+msgid "SOMETHING A BROKE LOSER WOULD WEAR."
+msgstr "ТО, ЧТО НОСИЛ БЫ НИЩИЙ ЛОХ."
+
+msgid "SOMETHING A BROKE WORKER WOULD WEAR."
+msgstr "ТО, ЧТО НОСИТ РАБОТЯГА БЕЗ ГРОША."
+
+msgid "SOMETHING A BUSINESSMAN WOULD WEAR."
+msgstr "ТО, ЧТО НОСИТ ДЕЛОВОЙ ЧЕЛОВЕК."
+
+msgid "SOMETHING A LOSER MOTHERFUCKER WOULD WEAR."
+msgstr "ТО, ЧТО НОСИЛ БЫ КОНЧЕНЫЙ ЛОХ."
+
+msgid "SOMETHING A NORMAL GUY WOULD WEAR."
+msgstr "ТО, ЧТО НОСИТ ОБЫЧНЫЙ МУЖИК."
+
+msgid "SOMETHING A SOLDIER WOULD WEAR."
+msgstr "ТО, ЧТО НОСИТ СОЛДАТ."
+
+msgid "SOMETHING THAT YOUR MOTHER WOULD PROBABLY WANT YOU TO WEAR."
+msgstr "ТО, В ЧЁМ ТЕБЯ НАВЕРНЯКА ХОТЕЛА БЫ ВИДЕТЬ МАМА."
+
+msgid "SOMETHING THE BOSS WOULD WEAR."
+msgstr "ТО, ЧТО НОСИТ САМ БОСС."
+
+msgid "SOUND"
+msgstr "ЗВУК"
+
+msgid "SPAWN BANDIT"
+msgstr "СОЗДАТЬ БАНДИТА"
+
+msgid "SPAWN HOSTAGE"
+msgstr "СОЗДАТЬ ЗАЛОЖНИКА"
+
+msgid "SPAWN POLICE"
+msgstr "СОЗДАТЬ МИЛИЦИЮ"
+
+msgid "SPAWN VIP"
+msgstr "СОЗДАТЬ VIP"
+
+msgid "SPECIAL EDITION\n"
+msgstr "СПЕЦВЫПУСК\n"
+
+msgid "SPECIAL THANKS"
+msgstr "ОСОБАЯ БЛАГОДАРНОСТЬ"
+
+msgid "SPEECH"
+msgstr "РЕЧЬ"
+
+msgid "SPRAWL"
+msgstr "ПРОМЗОНА"
+
+msgid "SSSH-94"
+msgstr "ССШ-94"
+
+msgid "SSSh-94"
+msgstr "ССШ-94"
+
+msgid "STANDARD SCENARIO"
+msgstr "СТАНДАРТНЫЙ СЦЕНАРИЙ"
+
+msgid "STANDARD SENARIO"
+msgstr "СТАНДАРТНЫЙ СЦЕНАРИЙ"
+
+msgid "STANDARD scenario"
+msgstr "СТАНДАРТНЫЙ сценарий"
+
+msgid "START"
+msgstr "СТАРТ"
+
+msgid "START (OFFLINE)"
+msgstr "СТАРТ (ОФЛАЙН)"
+
+msgid "START ROUND"
+msgstr "НАЧАТЬ РАУНД"
+
+msgid "STARTING CASH"
+msgstr "СТАРТОВЫЕ ДЕНЬГИ"
+
+msgid "STAVROPOL"
+msgstr "СТАВРОПОЛЬ"
+
+msgid "STECHKIN"
+msgstr "АПС"
+
+msgid "STECHKIN AMMO"
+msgstr "ПАТРОНЫ АПС"
+
+msgid "STEFAN"
+msgstr "СТЕФАН"
+
+msgid "STEPAN"
+msgstr "СТЕПАН"
+
+msgid "STIMULANTS"
+msgstr "СТИМУЛЯТОРЫ"
+
+msgid "STOCH"
+msgstr "СТОХ"
+
+msgid "STOP"
+msgstr "СТОП"
+
+msgid "STREET"
+msgstr "УЛИЦА"
+
+msgid "STREET SWEEPING"
+msgstr "ЗАЧИСТКА УЛИЦ"
+
+msgid "STRELKOV"
+msgstr "СТРЕЛКОВ"
+
+msgid "STSH-81"
+msgstr "СТШ-81"
+
+msgid "STSh-81"
+msgstr "СТШ-81"
+
+msgid "STUN GUN"
+msgstr "ЭЛЕКТРОШОКЕР"
+
+msgid "STUN GUN DART"
+msgstr "КАРТРИДЖ ШОКЕРА"
+
+msgid "SUBMIT"
+msgstr "ПРИНЯТЬ"
+
+msgid "SUIT JACKET"
+msgstr "ПИДЖАК"
+
+msgid "SURGEON"
+msgstr "ХИРУРГ"
+
+msgid "SUROVY"
+msgstr "СУРОВЫ"
+
+msgid "SUSLOV"
+msgstr "СУСЛОВ"
+
+msgid "SV-94"
+msgstr "СВ-94"
+
+msgid "SV-94 AMMO"
+msgstr "МАГАЗИН СВ-94"
+
+msgid "SVD"
+msgstr "СВД"
+
+msgid "SVD AMMO"
+msgstr "МАГАЗИН СВД"
+
+msgid "SVERDLIN"
+msgstr "СВЕРДЛИН"
+
+msgid "SVERDLOVSK"
+msgstr "СВЕРДЛОВСК"
+
+msgid "SVOBODA"
+msgstr "СВОБОДА"
+
+msgid "SWEATPANTS"
+msgstr "ТРЕНИКИ"
+
+msgid "SWEATSHIRT (A)"
+msgstr "ТОЛСТОВКА (А)"
+
+msgid "SWEATSHIRT (B)"
+msgstr "ТОЛСТОВКА (Б)"
+
+msgid "Sablin"
+msgstr "Саблин"
+
+msgid "Sack"
+msgstr "Мешок"
+
+msgid "Samec"
+msgstr "Самец"
+
+msgid "Sample Text"
+msgstr "Пример текста"
+
+msgid "Saratov"
+msgstr "Саратов"
+
+msgid "Saved photo to gallery!"
+msgstr "Фото сохранено в галерее!"
+
+msgid "Savichev"
+msgstr "Савичев"
+
+msgid "Saw"
+msgstr "Пилить"
+
+msgid "Sawed-off double-barreled shotgun, common with bandits."
+msgstr "Обрез двустволки, любимое оружие бандитов."
+
+msgid "Secondary"
+msgstr "Среднее"
+
+msgid "Secondary Item Action"
+msgstr "Доп. действие предмета"
+
+msgid "Secured duffel bag."
+msgstr "Сумка доставлена."
+
+msgid "Secured hostage."
+msgstr "Заложник спасён."
+
+msgid "Security"
+msgstr "Охранник"
+
+msgid "Select Gamemode"
+msgstr "Выбрать режим"
+
+msgid "Select Level"
+msgstr "Выберите уровень"
+
+msgid "Selected spots for food and beverage"
+msgstr "Лучшие места, где поесть и выпить"
+
+msgid "Seleznyov"
+msgstr "Селезнёв"
+
+msgid "Self care"
+msgstr "Забота о себе"
+
+msgid "Semi-automatic shotgun marketed for private security."
+msgstr "Полуавтоматический дробовик для частной охраны."
+
+msgid "Semyon"
+msgstr "Семён"
+
+msgid "Sensitivity"
+msgstr "Чувствительность"
+
+msgid "Sensitivity - %s"
+msgstr "Чувствительность - %s"
+
+msgid "September 13th, 1996"
+msgstr "13 сентября 1996"
+
+msgid "September 25th, 1996"
+msgstr "25 сентября 1996"
+
+msgid "Serebrenikov"
+msgstr "Серебреников"
+
+msgid "Sergey"
+msgstr "Сергей"
+
+msgid "Serial killer remains at large"
+msgstr "Серийный убийца всё ещё на свободе"
+
+msgid "Shakhov"
+msgstr "Шахов"
+
+msgid "Shirt"
+msgstr "Рубашка"
+
+msgid "Shirt (A)"
+msgstr "Рубашка (А)"
+
+msgid "Shirt (B)"
+msgstr "Рубашка (Б)"
+
+msgid "Shoot"
+msgstr "Стрелять"
+
+msgid "Should we trust our government?"
+msgstr "Стоит ли доверять нашему правительству?"
+
+msgid "Shower hall of the Okazavod factory."
+msgstr "Душевой зал завода «Оказавод»."
+
+msgid "Sidorovich"
+msgstr "Сидорович"
+
+msgid "Silenced assault rifle designed for special units."
+msgstr "Бесшумный автомат для спецподразделений."
+
+msgid "Silenced pistol designed for covert operations."
+msgstr "Бесшумный пистолет для спецопераций."
+
+msgid "Silny"
+msgstr "Сильны"
+
+msgid "Simeon"
+msgstr "Симеон"
+
+msgid "Simon"
+msgstr "Симон"
+
+msgid "Simulation speed: x%s"
+msgstr "Скорость симуляции: x%s"
+
+msgid "Single-use disposable rocket launcher."
+msgstr "Одноразовый реактивный гранатомёт."
+
+msgid "Skin color"
+msgstr "Цвет кожи"
+
+msgid "Slacks"
+msgstr "Брюки"
+
+msgid "Slanina"
+msgstr "Сланина"
+
+msgid "Slezak"
+msgstr "Слезак"
+
+msgid "Small arms will spawn every 30-50 seconds."
+msgstr "Стрелковое оружие появляется каждые 30-50 секунд."
+
+msgid "Small propane tank for home use."
+msgstr "Небольшой бытовой газовый баллон."
+
+msgid "Small traumatic pistol for self-defense."
+msgstr "Компактный травматический пистолет для самообороны."
+
+msgid "Smoke grenade, useful for creating smoke screens."
+msgstr "Дымовая граната для постановки дымовых завес."
+
+msgid "Smolensk"
+msgstr "Смоленск"
+
+msgid "Smolov"
+msgstr "Смолов"
+
+msgid "Smooth camera: %s"
+msgstr "Плавная камера: %s"
+
+msgid "Smoother Object Motion"
+msgstr "Плавность объектов"
+
+msgid "Snubnose revolver with pearl grips. Looks expensive."
+msgstr "Короткоствольный револьвер с перламутровой рукояткой. Выглядит дорого."
+
+msgid "Some weapons can pierce SMOG's armor."
+msgstr "Некоторое оружие пробивает броню СМОГ."
+
+msgid "Something a broke loser would wear."
+msgstr "То, что носил бы нищий лох."
+
+msgid "Something a broke worker would wear."
+msgstr "То, что носит работяга без гроша."
+
+msgid "Something a businessman would wear."
+msgstr "То, что носит деловой человек."
+
+msgid "Something a loser motherfucker would wear."
+msgstr "То, что носил бы конченый лох."
+
+msgid "Something a normal guy would wear."
+msgstr "То, что носит обычный мужик."
+
+msgid "Something a soldier would wear."
+msgstr "То, что носит солдат."
+
+msgid "Something has occured."
+msgstr "Что-то пошло не так."
+
+msgid "Something that your mother would probably want you to wear."
+msgstr "То, в чём тебя наверняка хотела бы видеть мама."
+
+msgid "Something the boss would wear."
+msgstr "То, что носит сам босс."
+
+msgid "Something unexpected happened!"
+msgstr "Произошла непредвиденная ошибка!"
+
+msgid "Sports bag that is used to hold money."
+msgstr "Спортивная сумка для перевозки денег."
+
+msgid "Sprawl"
+msgstr "Промзона"
+
+msgid "Stable Camera"
+msgstr "Стабильная камера"
+
+msgid "Standard Lobby"
+msgstr "Обычное лобби"
+
+msgid "Standard police baton."
+msgstr "Штатная милицейская дубинка."
+
+msgid "Standard submachine gun issued to the internal troops."
+msgstr "Штатный пистолет-пулемёт внутренних войск."
+
+msgid "Start fuse"
+msgstr "Запустить запал"
+
+msgid "Start typing to filter items..."
+msgstr "Введите название для поиска..."
+
+msgid "Starting cash:"
+msgstr "Старт. деньги:"
+
+msgid "Stavropol"
+msgstr "Ставрополь"
+
+msgid "Stealing govt. funds"
+msgstr "Хищение госсредств"
+
+msgid "Stechkin's automatic pistol, popular with police units."
+msgstr "Автоматический пистолет Стечкина, популярный в подразделениях милиции."
+
+msgid "Stefan"
+msgstr "Стефан"
+
+msgid "Stepan"
+msgstr "Степан"
+
+msgid "Stimulants prevent you from losing consciousness. Don’t take too many."
+msgstr "Стимуляторы не дают потерять сознание. Только не переборщите с дозой."
+
+msgid "Stoch"
+msgstr "Стох"
+
+msgid "Stole %s wallets."
+msgstr "Украдено кошельков: %s."
+
+msgid "Stole %s's wallet."
+msgstr "Украден кошелёк (%s)."
+
+msgid "Stole a wallet."
+msgstr "Украден кошелёк."
+
+msgid "Street"
+msgstr "Улица"
+
+msgid "Strelkov"
+msgstr "Стрелков"
+
+msgid "Submachine gun designed as a non-folding version of the PP-90."
+msgstr "Пистолет-пулемёт, нескладная версия ПП-90."
+
+msgid "Successful negotiation!"
+msgstr "Удачные переговоры!"
+
+msgid "Suit Jacket"
+msgstr "Пиджак"
+
+msgid "Surgeon"
+msgstr "Хирург"
+
+msgid "Surovy"
+msgstr "Суровы"
+
+msgid "Suslov"
+msgstr "Суслов"
+
+msgid "Suspicious satchel with dangling fuze."
+msgstr "Подозрительная сумка с торчащим фитилём."
+
+msgid "Sverdlin"
+msgstr "Свердлин"
+
+msgid "Sverdlovsk"
+msgstr "Свердловск"
+
+msgid "Svoboda"
+msgstr "Свобода"
+
+msgid "Swap Arm Priority"
+msgstr "Сменить ведущую руку"
+
+msgid "Swap Items in Hands"
+msgstr "Поменять руки"
+
+msgid "Sweatpants"
+msgstr "Треники"
+
+msgid "Sweatshirt (A)"
+msgstr "Толстовка (А)"
+
+msgid "Sweatshirt (B)"
+msgstr "Толстовка (Б)"
+
+msgid "Swing"
+msgstr "Ударить"
+
+msgid "Syringe with a powerful poison."
+msgstr "Шприц с сильным ядом."
+
+msgid "Syringe with a powerful stimulant."
+msgstr "Шприц с сильным стимулятором."
+
+msgid "TAILOR"
+msgstr "ПОРТНОЙ"
+
+msgid "TALLY"
+msgstr "ИТОГ"
+
+msgid "TARASOV"
+msgstr "ТАРАСОВ"
+
+msgid "TARGET"
+msgstr "ЦЕЛЬ"
+
+msgid "TATARSTAN"
+msgstr "ТАТАРСТАН"
+
+msgid "TAX"
+msgstr "НДС"
+
+msgid "TEAM DEATHMATCH"
+msgstr "КОМАНДНЫЙ БОЙ"
+
+msgid "TEAM DIFFERENCES"
+msgstr "РАЗЛИЧИЯ КОМАНД"
+
+msgid "TEAM SKIRMISH"
+msgstr "КОМАНДНАЯ СТЫЧКА"
+
+msgid "TEAMWORK SCORE : 0"
+msgstr "КОМАНДНЫЕ ОЧКИ : 0"
+
+msgid "TEREKHOV"
+msgstr "ТЕРЕХОВ"
+
+msgid "TERTIARY"
+msgstr "ВЫСШЕЕ"
+
+msgid "TEST"
+msgstr "ТЕСТ"
+
+msgid "TEXT"
+msgstr "ТЕКСТ"
+
+msgid "THANK YOU"
+msgstr "СПАСИБО"
+
+msgid "THE \"BZH-SN 61\" ARMORED VEST WAS DESIGNED FOR SPECIAL POLICE UNITS. IT'S SUPPOSED TO BE CONCEALABLE."
+msgstr "БРОНЕЖИЛЕТ «БЖ-СН 61» РАЗРАБОТАН ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ПРЕДПОЛАГАЕТСЯ, ЧТО ЕГО МОЖНО НОСИТЬ СКРЫТНО."
+
+msgid "THE \"KASKAD-0\" EQUIPMENT VEST WAS DESIGNED FOR LAW ENFORCEMENT USE. IT FEATURES SEVERAL LAYERED POUCHES AND A UTILITARIAN DESIGN."
+msgstr "РАЗГРУЗОЧНЫЙ ЖИЛЕТ «КАСКАД-0» СОЗДАН ДЛЯ СОТРУДНИКОВ ПРАВООХРАНИТЕЛЬНЫХ ОРГАНОВ. ОТЛИЧАЕТСЯ МНОГОСЛОЙНЫМИ ПОДСУМКАМИ И ПРАКТИЧНЫМ КРОЕМ."
+
+msgid "THE \"KORA-1M\" ARMORED VEST WAS DESIGNED FOR LAW ENFORCEMENT USE. THE DESIGN IS FAIRLY ERGONOMIC."
+msgstr "БРОНЕЖИЛЕТ «КОРА-1М» СОЗДАН ДЛЯ ОРГАНОВ ПРАВОПОРЯДКА. ОТЛИЧАЕТСЯ ДОВОЛЬНО УДОБНОЙ КОНСТРУКЦИЕЙ."
+
+msgid "THE \"TEN'\" EQUIPMENT VEST WAS DESIGNED FOR RIOT DUTY AND LAW ENFORCEMENT USE. IT HAS SHOULDER AND NECK GUARDS TO PROTECT THE WEARER."
+msgstr "РАЗГРУЗОЧНЫЙ ЖИЛЕТ «ТЕНЬ» РАЗРАБОТАН ДЛЯ ОРГАНОВ ПРАВОПОРЯДКА И ПОДАВЛЕНИЯ БЕСПОРЯДКОВ. ОСНАЩЁН ЗАЩИТОЙ ПЛЕЧ И ШЕИ."
+
+msgid "THE \"VERA-M\" EQUIPMENT VEST WAS CREATED WITH THE NEEDS OF LAW ENFORCEMENT IN MIND. IT HAS SEVERAL POUCHES FOR DIFFERENT ITEMS."
+msgstr "РАЗГРУЗОЧНЫЙ ЖИЛЕТ «ВЕРА-М» РАЗРАБОТАН С УЧЁТОМ НУЖД ПРАВООХРАНИТЕЛЬНЫХ ОРГАНОВ. ИМЕЕТ НЕСКОЛЬКО ПОДСУМКОВ ПОД РАЗНОЕ СНАРЯЖЕНИЕ."
+
+msgid "THE DERELICT GRAIN STRUCTURES."
+msgstr "ЗАБРОШЕННЫЕ ЗЕРНОХРАНИЛИЩА."
+
+msgid "THE LIFE VEST DESIGNED FOR VEHICLE CREWMEN HAS FOUND USAGE IN TRAINING FOR SPECIAL POLICE UNITS."
+msgstr "СПАСАТЕЛЬНЫЙ ЖИЛЕТ, РАЗРАБОТАННЫЙ ДЛЯ ЭКИПАЖЕЙ ТЕХНИКИ, НАШЁЛ ПРИМЕНЕНИЕ НА ТРЕНИРОВКАХ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ."
+
+msgid "THE OFFICE PARKING LOT."
+msgstr "ОФИСНАЯ ПАРКОВКА."
+
+msgid "THE UNIFORM COMMONLY WORN BY FACTORY WORKERS."
+msgstr "ОБЫЧНАЯ РОБА ЗАВОДСКИХ РАБОЧИХ."
+
+msgid "THE ZELENOMASH GANG IS NAMED AFTER THE ZELENOMASH MANUFACTURING PLANT, WHICH EMPLOYED OVER 400 WORKERS AND WAS OPERATED BY KMZ (KAMA MACHINE WORKS). CRIMINAL OPERATIONS STARTED IN THE LATE 1980S, WHEN RUSLAN BESTUZHEV WAS ASSIGNED DEPUTY CHAIRMAN OF THE PLANT. BESTUZHEV CREATED A RACKETEERING OPERATION WITHIN ZELENOMASH, BASED ON TRAFFICKING RARE METALS. THIS ATTRACTED THE ATTENTION OF LOCAL GANGS, WHO BANDED TOGETHER TO RUN THE LARGE UNDERGROUND RACKET AND PROVIDE SECURITY. THE LEGAL OPERATIONS OF THE PLANT WERE HALTED, AND WORKERS LEFT OR JOINED THE GANG THEMSELVES.\n\nAS THE TRANSITION TO THE FREE ECONOMY BEGAN, THE THIEVES OF ZELENOMASH SEARCHED FOR MORE LUCRATIVE, HIGH-RISK METHODS OF WEALTH EXTRACTION. GANG MEMBERS FORCED BUSINESS OWNERS INTO PROTECTION RACKETS, AND PARTICIPATED IN THE LOCAL BLACK MARKET. ARMED CONFLICTS WITH LOCAL POLICE BECAME COMMON, BUT THE GANG OVERPOWERED THEM IF THEY HAD NOT ALREADY BEEN BRIBED. MORE RECENTLY, RISING ATTENTION TO ORGANIZED CRIME FROM THE INTERNAL MINISTRY LED TO THE CREATION OF A SPECIAL POLICE UNIT, SMOG, TO WHOM GANGS LIKE ZELENOMASH ARE THE EXACT TARGET.\n\nNOTABLE PEOPLE:\n\nRUSLAN MAKAREVICH BESTUZHEV, CHAIRMAN / ALLEGED BOSS"
+msgstr "ОПГ «ЗЕЛЕНОМАШ» ПОЛУЧИЛА НАЗВАНИЕ ОТ ОДНОИМЁННОГО ПРОИЗВОДСТВЕННОГО ЗАВОДА, НА КОТОРОМ ТРУДИЛОСЬ БОЛЕЕ 400 РАБОЧИХ И КОТОРЫЙ ВХОДИЛ В СОСТАВ КМЗ (КАМСКОГО МАШИНОСТРОИТЕЛЬНОГО ЗАВОДА). КРИМИНАЛЬНАЯ ДЕЯТЕЛЬНОСТЬ НАЧАЛАСЬ В КОНЦЕ 1980-Х, КОГДА РУСЛАН БЕСТУЖЕВ БЫЛ НАЗНАЧЕН ЗАМЕСТИТЕЛЕМ ДИРЕКТОРА ПРЕДПРИЯТИЯ. БЕСТУЖЕВ НАЛАДИЛ НА «ЗЕЛЕНОМАШЕ» НЕЛЕГАЛЬНУЮ СХЕМУ ПО СБЫТУ РЕДКИХ МЕТАЛЛОВ. ЭТО ПРИВЛЕКЛО ВНИМАНИЕ МЕСТНЫХ ГРУППИРОВОК, ОБЪЕДИНИВШИХСЯ ДЛЯ УПРАВЛЕНИЯ КРУПНЫМ ПОДПОЛЬНЫМ БИЗНЕСОМ И ЕГО СИЛОВОЙ ЗАЩИТЫ. ЗАКОННОЕ ПРОИЗВОДСТВО НА ЗАВОДЕ ОСТАНОВИЛОСЬ, А РАБОЧИЕ ЛИБО УШЛИ, ЛИБО САМИ ВСТУПИЛИ В БАНДУ.\n\nС НАЧАЛОМ ПЕРЕХОДА К РЫНОЧНОЙ ЭКОНОМИКЕ ВОРЫ ИЗ «ЗЕЛЕНОМАША» ПЕРЕШЛИ К БОЛЕЕ ПРИБЫЛЬНЫМ И РИСКОВАННЫМ СПОСОБАМ НАЖИВЫ. ЧЛЕНЫ ОПГ СТАВИЛИ КОММЕРСАНТОВ НА «КРЫШУ» И АКТИВНО ДЕЙСТВОВАЛИ НА МЕСТНОМ ЧЁРНОМ РЫНКЕ. ВООРУЖЁННЫЕ СТЫЧКИ С МЕСТНОЙ МИЛИЦИЕЙ СТАЛИ ОБЫЧНЫМ ДЕЛОМ, НО БАНДИТЫ ЛЕГКО БРАЛИ ВЕРХ НАД ТЕМИ, КОГО ЕЩЁ НЕ УСПЕЛИ ПОДКУПИТЬ. В ПОСЛЕДНЕЕ ВРЕМЯ РОСТ ВНИМАНИЯ МВД К ОРГАНИЗОВАННОЙ ПРЕСТУПНОСТИ ПРИВЁЛ К СОЗДАНИЮ СПЕЦПОДРАЗДЕЛЕНИЯ МИЛИЦИИ СМОГ, ДЛЯ КОТОРОГО ГРУППИРОВКИ ВРОДЕ «ЗЕЛЕНОМАША» — ГЛАВНАЯ ЦЕЛЬ.\n\nИЗВЕСТНЫЕ ЛИЦА:\n\nРУСЛАН МАКАРЕВИЧ БЕСТУЖЕВ, ПРЕДСЕДАТЕЛЬ / ПРЕДПОЛАГАЕМЫЙ ГЛАВАРЬ"
+
+msgid "THEFT"
+msgstr "КРАЖА"
+
+msgid "THERE'S NOTHING."
+msgstr "ТУТ ПУСТО."
+
+msgid "THIEF"
+msgstr "ВОР"
+
+msgid "THIS IS ALL YOU COULD AFFORD TO BRING. AT LEAST YOU HAVE TWO."
+msgstr "ВСЁ, НА ЧТО ХВАТИЛО ДЕНЕГ. ЗАТО ИХ ДВА."
+
+msgid "THIS IS HAS BEEN GOING ON FOR LONG ENOUGH. JUST KILL THEM ALL."
+msgstr "ХВАТИТ УЖЕ ТЯНУТЬ. ПРОСТО УБЕЙТЕ ИХ ВСЕХ."
+
+msgid "TIMOFEY"
+msgstr "ТИМОФЕЙ"
+
+msgid "TIMUR"
+msgstr "ТИМУР"
+
+msgid "TIP: It's my birthday!"
+msgstr "СОВЕТ: У меня день рождения!"
+
+msgid "TIP: there is nothing."
+msgstr "СОВЕТ: здесь ничего нет."
+
+msgid "TNT charge with remotely activated fuze."
+msgstr "Тротиловый заряд с дистанционным взрывателем."
+
+msgid "TOGGLE MANUAL CONTROL"
+msgstr "РУЧНОЕ УПРАВЛЕНИЕ"
+
+msgid "TOGGLE WEAPON\n"
+msgstr "ПОКАЗАТЬ ОРУЖИЕ\n"
+
+msgid "TOMA"
+msgstr "ТОМА"
+
+msgid "TOMEK"
+msgstr "ТОМЕК"
+
+msgid "TOMSK OBL."
+msgstr "ТОМСКАЯ ОБЛ."
+
+msgid "TOPILIN"
+msgstr "ТОПИЛИН"
+
+msgid "TOTAL"
+msgstr "ИТОГО"
+
+msgid "TOTAL EARNINGS"
+msgstr "ОБЩИЙ ДОХОД"
+
+msgid "TOURISM"
+msgstr "ТУРИЗМ"
+
+msgid "TOZ-66"
+msgstr "ТОЗ-66"
+
+msgid "TRACK JACKET (A)"
+msgstr "ОЛИМПИЙКА (А)"
+
+msgid "TRACK JACKET (B)"
+msgstr "ОЛИМПИЙКА (Б)"
+
+msgid "TRACK PANTS"
+msgstr "СПОРТИВКИ"
+
+msgid "TRACK PANTS (A)"
+msgstr "СПОРТИВКИ (А)"
+
+msgid "TRACK PANTS (B)"
+msgstr "СПОРТИВКИ (Б)"
+
+msgid "TRACKSUIT JACKET"
+msgstr "ОЛИМПИЙКА"
+
+msgid "TRADE UNION CARD"
+msgstr "ПРОФСОЮЗНЫЙ БИЛЕТ"
+
+msgid "TRAINER"
+msgstr "ТРЕНЕР"
+
+msgid "TRANSLATOR"
+msgstr "ПЕРЕВОДЧИК"
+
+msgid "TREFILOV"
+msgstr "ТРЕФИЛОВ"
+
+msgid "TREFNY"
+msgstr "ТРЕФНЫ"
+
+msgid "TRIPWIRE"
+msgstr "РАСТЯЖКА"
+
+msgid "TROOPER"
+msgstr "СОЛДАТ"
+
+msgid "TSOI"
+msgstr "ЦОЙ"
+
+msgid "TT-33"
+msgstr "ТТ-33"
+
+msgid "TT-33 AMMO"
+msgstr "МАГАЗИН ТТ-33"
+
+msgid "TULA"
+msgstr "ТУЛА"
+
+msgid "TULA OBL."
+msgstr "ТУЛЬСКАЯ ОБЛ."
+
+msgid "TUMENKO"
+msgstr "ТУМЕНКО"
+
+msgid "TVER OBL."
+msgstr "ТВЕРСКАЯ ОБЛ."
+
+msgid "TYUMEN"
+msgstr "ТЮМЕНЬ"
+
+msgid "Tailor"
+msgstr "Портной"
+
+msgid "Taking wallet..."
+msgstr "Забираем кошелёк..."
+
+msgid "Tarasov"
+msgstr "Тарасов"
+
+msgid "Target earnings:"
+msgstr "Цель дохода:"
+
+msgid "Tatarstan"
+msgstr "Татарстан"
+
+msgid "Team"
+msgstr "Команда"
+
+msgid "Team Differences"
+msgstr "Различия команд"
+
+msgid "Teamkilling"
+msgstr "Огонь по своим"
+
+msgid "Terekhov"
+msgstr "Терехов"
+
+msgid "Tertiary"
+msgstr "Высшее"
+
+msgid "Tertiary Item Action"
+msgstr "Третичное действие"
+
+msgid "The \"BZh-SN 61\" armored vest was designed for special police units. It's supposed to be concealable."
+msgstr "Бронежилет «БЖ-СН 61» разработан для спецподразделений милиции. Предполагается, что его можно носить скрытно."
+
+msgid "The \"Kaskad-0\" equipment vest was designed for law enforcement use. It features several layered pouches and a utilitarian design."
+msgstr "Разгрузочный жилет «Каскад-0» создан для сотрудников правоохранительных органов. Отличается многослойными подсумками и практичным кроем."
+
+msgid "The \"Kora-1M\" armored vest was designed for law enforcement use. The design is fairly ergonomic."
+msgstr "Бронежилет «Кора-1М» создан для органов правопорядка. Отличается довольно удобной конструкцией."
+
+msgid "The \"Ten'\" equipment vest was designed for riot duty and law enforcement use. It has shoulder and neck guards to protect the wearer."
+msgstr "Разгрузочный жилет «Тень» разработан для органов правопорядка и подавления беспорядков. Оснащён защитой плеч и шеи."
+
+msgid "The \"Vera-M\" equipment vest was created with the needs of law enforcement in mind. It has several pouches for different items."
+msgstr "Разгрузочный жилет «Вера-М» разработан с учётом нужд правоохранительных органов. Имеет несколько подсумков под разное снаряжение."
+
+msgid "The VIP is your boss."
+msgstr "VIP — ваш босс."
+
+msgid "The VOG-25 40mm rifle grenade."
+msgstr "40-мм подствольная граната ВОГ-25."
+
+msgid "The Zelenomash gang is named after the Zelenomash manufacturing plant, which employed over 400 workers and was operated by KMZ (Kama Machine Works). Criminal operations started in the late 1980s, when Ruslan Bestuzhev was assigned deputy chairman of the plant. Bestuzhev created a racketeering operation within Zelenomash, based on trafficking rare metals. This attracted the attention of local gangs, who banded together to run the large underground racket and provide security. The legal operations of the plant were halted, and workers left or joined the gang themselves.\n\nAs the transition to the free economy began, the thieves of Zelenomash searched for more lucrative, high-risk methods of wealth extraction. Gang members forced business owners into protection rackets, and participated in the local black market. Armed conflicts with local police became common, but the gang overpowered them if they had not already been bribed. More recently, rising attention to organized crime from the internal ministry led to the creation of a special police unit, SMOG, to whom gangs like Zelenomash are the exact target.\n\nNotable people:\n\nRuslan Makarevich Bestuzhev, chairman / alleged boss"
+msgstr "ОПГ «Зеленомаш» получила название от одноимённого производственного завода, на котором трудилось более 400 рабочих и который входил в состав КМЗ (Камского машиностроительного завода). Криминальная деятельность началась в конце 1980-х, когда Руслан Бестужев был назначен заместителем директора предприятия. Бестужев наладил на «Зеленомаше» нелегальную схему по сбыту редких металлов. Это привлекло внимание местных группировок, объединившихся для управления крупным подпольным бизнесом и его силовой защиты. Законное производство на заводе остановилось, а рабочие либо ушли, либо сами вступили в банду.\n\nС началом перехода к рыночной экономике воры из «Зеленомаша» перешли к более прибыльным и рискованным способам наживы. Члены ОПГ ставили коммерсантов на «крышу» и активно действовали на местном чёрном рынке. Вооружённые стычки с местной милицией стали обычным делом, но бандиты легко брали верх над теми, кого ещё не успели подкупить. В последнее время рост внимания МВД к организованной преступности привёл к созданию спецподразделения милиции СМОГ, для которого группировки вроде «Зеленомаша» — главная цель.\n\nИзвестные лица:\n\nРуслан Макаревич Бестужев, председатель / предполагаемый главарь"
+
+msgid "The derelict grain structures."
+msgstr "Заброшенные зернохранилища."
+
+msgid "The detonator only works a third of the time."
+msgstr "Детонатор срабатывает лишь в трети случаев."
+
+msgid "The future for our natural wonders"
+msgstr "Будущее наших природных богатств"
+
+msgid "The hostage is really sad about all this."
+msgstr "Заложнику от всего этого очень грустно."
+
+msgid "The hostage you just killed was worth %sP. \t\tDo you think you could have figured that out? \t\tGo up to the door again to spawn another one."
+msgstr "Заложник, которого вы только что убили, стоил %sР. \t\tКак думаете, вы бы смогли это определить? \t\tПодойдите к двери снова, чтобы появился следующий."
+
+msgid "The hostage, like all humans, can be pickpocketed. \tGrab him with %s and/or %s and shake him down by repeatedly pressing %s. \tIn the actual game, you can steal wallets from other people like this for extra points. Wallets will also drop on death."
+msgstr "Заложника, как и любого человека, можно обчистить. \tСхватите его (%s и/или %s) и трясите, быстро нажимая %s. \tВ настоящем матче так можно воровать чужие кошельки ради лишних очков. Кошельки также выпадают после смерти."
+
+msgid "The hostage’s documentation looks forged."
+msgstr "Документы заложника выглядят поддельными."
+
+msgid "The hostage’s identity corresponds with our information."
+msgstr "Личность заложника соответствует нашим данным."
+
+msgid "The life vest designed for vehicle crewmen has found usage in training for special police units."
+msgstr "Спасательный жилет, разработанный для экипажей техники, нашёл применение на тренировках спецподразделений милиции."
+
+msgid "The lobby is now full."
+msgstr "Лобби уже заполнено."
+
+msgid "The office parking lot."
+msgstr "Офисная парковка."
+
+msgid "The screen resolution is non-negotiable."
+msgstr "Разрешение экрана обсуждению не подлежит."
+
+msgid "The strangest issues of our day"
+msgstr "Самые странные проблемы нашего времени"
+
+msgid "The super Makarov."
+msgstr "Супер-Макаров."
+
+msgid "The uniform commonly worn by factory workers."
+msgstr "Обычная роба заводских рабочих."
+
+msgid "The weapons you got from your kit are automatically put into your hotbar slots. Press %s, %s, %s, or %s to bring an item from your hotbar to your hands and vice versa. Hold %s to view your inventory, here you can put any item in any slot, try clicking and dragging them around."
+msgstr "Оружие из набора сразу попадает на панель быстрого доступа. Нажимайте %s, %s, %s или %s, чтобы доставать и убирать предметы. Удерживайте %s для открытия инвентаря — там можно перетаскивать предметы в любые слоты."
+
+msgid "There are discrepancies between the hostage’s documentation and what we were given."
+msgstr "В документах заложника есть расхождения с нашими данными."
+
+msgid "There's nothing."
+msgstr "Тут пусто."
+
+msgid "This game contains flashing and sudden bursts of light. \nIf you are prone to epileptic seizure or are otherwise photosensitive please be advised.\n"
+msgstr "Эта игра содержит мигающие и резкие вспышки света. \nЕсли вы склонны к приступам эпилепсии или страдаете фотосенситивностью, соблюдайте осторожность.\n"
+
+msgid "This game features online connectivity with strangers. We are not responsible for any bad actors you may encounter."
+msgstr "В игре есть сетевой режим с незнакомцами. Мы не несём ответственности за недобросовестных игроков, которые могут вам встретиться."
+
+msgid "This game has a lot of moving parts. We strongly recommend PRACTICE mode before joining a real lobby."
+msgstr "В этой игре много тонкостей. Настоятельно советуем пройти ТРЕНИРОВКУ, прежде чем заходить в реальное лобби."
+
+msgid "This is a hostage. Command him around by holding %s (middle mouse button by default). \tThe “FOLLOW ME” signal will make him follow you, and the “STOP” signal will stop him in place. \tThe other hand signals are cosmetic."
+msgstr "Это заложник. Отдавайте ему приказы, удерживая %s (по умолчанию средняя кнопка мыши). \tЖест «ЗА МНОЙ» заставит его идти за вами, а «СТОЙ» — остановиться на месте. \tОстальные жесты — косметические."
+
+msgid "This is a test description. Thank you for understanding."
+msgstr "Это тестовое описание. Спасибо за понимание."
+
+msgid "This is all you could afford to bring. At least you have two."
+msgstr "Всё, на что хватило денег. Зато их два."
+
+msgid "This is definitely not the guy."
+msgstr "Это точно не тот человек."
+
+msgid "This is has been going on for long enough. Just kill them all."
+msgstr "Хватит уже тянуть. Просто убейте их всех."
+
+msgid "This is the briefing menu. Read the brief, pick a kit, and buy some equipment.\t\t You can close and reopen this menu with %s. In a real game, you’ll only be able to access this menu during setup time."
+msgstr "Это меню инструктажа. Изучите сводку, выберите набор и докупите снаряжение.\t\t Закрыть и открыть это меню можно клавишей %s. В обычной игре оно доступно только во время подготовки."
+
+msgid "This is your wallet. Make a deposit or withdrawl with %s. How much cash you currently have can be seen in the upper left corner while holding %s. Don't lose it."
+msgstr "Это ваш кошелёк. Вносите или снимайте деньги клавишей %s. Текущий баланс виден в левом верхнем углу при удержании %s. Не потеряйте его."
+
+msgid "This is your wallet. Make a deposit or withdrawl with %s. How much cash you currently have can be seen in the upper left corner while holding %s. Don't lose it. Put some extra cash in the duffel bag if you're feeling generous."
+msgstr "Это ваш кошелёк. Вносите или снимайте деньги клавишей %s. Текущий баланс виден в левом верхнем углу при удержании %s. Не потеряйте его. Можете подкинуть лишних наличных в сумку, если расщедритесь."
+
+msgid "This isn't your wallet, but keep it in your inventory for safekeeping."
+msgstr "Это не ваш кошелёк, но придержите его в инвентаре на всякий случай."
+
+msgid "This lobby is community locked."
+msgstr "Это лобби заблокировано сообществом."
+
+msgid "This lobby is locked or disabled."
+msgstr "Это лобби закрыто или отключено."
+
+msgid "This lobby is password protected."
+msgstr "Это лобби защищено паролем."
+
+msgid "This lobby no longer exists."
+msgstr "Это лобби больше не существует."
+
+msgid "This looks like the guy, let's get him out of here."
+msgstr "Похоже, это он. Вытаскиваем его отсюда."
+
+msgid "Timed out!"
+msgstr "Время ожидания истекло!"
+
+msgid "Timofey"
+msgstr "Тимофей"
+
+msgid "Timur"
+msgstr "Тимур"
+
+msgid "Titanium ballistic shield for breaching teams."
+msgstr "Титановый штурмовой щит для групп захвата."
+
+msgid "Toggle Admin Menu"
+msgstr "Админ-меню"
+
+msgid "Toggle Buy Menu"
+msgstr "Меню покупок"
+
+msgid "Tokarev's powerful pistol, common among bandits."
+msgstr "Мощный пистолет Токарева, популярный у бандитов."
+
+msgid "Toma"
+msgstr "Тома"
+
+msgid "Tomek"
+msgstr "Томек"
+
+msgid "Tomsk obl."
+msgstr "Томская обл."
+
+msgid "Took %s captives (arrests)."
+msgstr "Взято пленных (аресты): %s."
+
+msgid "Took a captive (arrested)."
+msgstr "Взят пленный (арест)."
+
+msgid "Top"
+msgstr "Верх"
+
+msgid "Topilin"
+msgstr "Топилин"
+
+msgid "Track Jacket (A)"
+msgstr "Олимпийка (А)"
+
+msgid "Track Jacket (B)"
+msgstr "Олимпийка (Б)"
+
+msgid "Track Pants"
+msgstr "Спортивки"
+
+msgid "Track Pants (A)"
+msgstr "Спортивки (А)"
+
+msgid "Track Pants (B)"
+msgstr "Спортивки (Б)"
+
+msgid "Track and field: from athletes to soldiers"
+msgstr "Лёгкая атлетика: из спортсменов — в солдаты"
+
+msgid "Tracksuit Jacket"
+msgstr "Олимпийка"
+
+msgid "Trainer"
+msgstr "Тренер"
+
+msgid "Training grenade that simulates an explosion."
+msgstr "Учебная граната, имитирующая взрыв."
+
+msgid "Translator"
+msgstr "Переводчик"
+
+msgid "Trefilov"
+msgstr "Трефилов"
+
+msgid "Trefny"
+msgstr "Трефны"
+
+msgid "True"
+msgstr "Вкл."
+
+msgid "Tsoi"
+msgstr "Цой"
+
+msgid "Tula"
+msgstr "Тула"
+
+msgid "Tula obl."
+msgstr "Тульская обл."
+
+msgid "Tumenko"
+msgstr "Туменко"
+
+msgid "Tver obl."
+msgstr "Тверская обл."
+
+msgid "Type here"
+msgstr "Введите текст"
+
+msgid "Tyumen"
+msgstr "Тюмень"
+
+msgid "UDMURTIA"
+msgstr "УДМУРТИЯ"
+
+msgid "UFIMTSEV"
+msgstr "УФИМЦЕВ"
+
+msgid "UGRYUMOV"
+msgstr "УГРЮМОВ"
+
+msgid "UHL"
+msgstr "УЛЬ"
+
+msgid "UNDERCOVER"
+msgstr "ПОД ПРИКРЫТИЕМ"
+
+msgid "UNDERCOVER COPS HIDE AMONG ZELENOMASH, AIMING TO KILL."
+msgstr "СРЕДИ «ЗЕЛЕНОМАША» СКРЫВАЮТСЯ МЕНТЫ ПОД ПРИКРЫТИЕМ С ПРИКАЗОМ УБИВАТЬ."
+
+msgid "UNIFORM JACKET (BZH-SN 61) (A)"
+msgstr "КИТЕЛЬ (БЖ-СН 61) (А)"
+
+msgid "UNIFORM JACKET (BZH-SN 61) (B)"
+msgstr "КИТЕЛЬ (БЖ-СН 61) (Б)"
+
+msgid "UNIFORM JACKET (KASKAD-0) (A)"
+msgstr "КИТЕЛЬ (КАСКАД-0) (А)"
+
+msgid "UNIFORM JACKET (KASKAD-0) (B)"
+msgstr "КИТЕЛЬ (КАСКАД-0) (Б)"
+
+msgid "UNIFORM JACKET (KORA-1M) (A)"
+msgstr "КИТЕЛЬ (КОРА-1М) (А)"
+
+msgid "UNIFORM JACKET (KORA-1M) (B)"
+msgstr "КИТЕЛЬ (КОРА-1М) (Б)"
+
+msgid "UNIFORM JACKET (LIFE VEST) (A)"
+msgstr "КИТЕЛЬ (СПАСЖИЛЕТ) (А)"
+
+msgid "UNIFORM JACKET (LIFE VEST) (B)"
+msgstr "КИТЕЛЬ (СПАСЖИЛЕТ) (Б)"
+
+msgid "UNIFORM JACKET (PATROL VEST) (A)"
+msgstr "КИТЕЛЬ (ПАТРУЛЬНЫЙ ЖИЛЕТ) (А)"
+
+msgid "UNIFORM JACKET (PATROL VEST) (B)"
+msgstr "КИТЕЛЬ (ПАТРУЛЬНЫЙ ЖИЛЕТ) (Б)"
+
+msgid "UNIFORM JACKET (TEN') (A)"
+msgstr "КИТЕЛЬ (ТЕНЬ) (А)"
+
+msgid "UNIFORM JACKET (TEN') (B)"
+msgstr "КИТЕЛЬ (ТЕНЬ) (Б)"
+
+msgid "UNIFORM JACKET (VERA-M) (A)"
+msgstr "КИТЕЛЬ (ВЕРА-М) (А)"
+
+msgid "UNIFORM JACKET (VERA-M) (B)"
+msgstr "КИТЕЛЬ (ВЕРА-М) (Б)"
+
+msgid "UNIFORM PANTS (A)"
+msgstr "ФОРМЕННЫЕ БРЮКИ (А)"
+
+msgid "UNIFORM PANTS (B)"
+msgstr "ФОРМЕННЫЕ БРЮКИ (Б)"
+
+msgid "URSS"
+msgstr "СССР"
+
+msgid "USKOV"
+msgstr "УСКОВ"
+
+msgid "UVD-123"
+msgstr "УВД-123"
+
+msgid "Udmurtia"
+msgstr "Удмуртия"
+
+msgid "Ufimtsev"
+msgstr "Уфимцев"
+
+msgid "Ugryumov"
+msgstr "Угрюмов"
+
+msgid "Uhl"
+msgstr "Уль"
+
+msgid "Undercover Cops Dismantle Zelenomash Gang"
+msgstr "Агенты под прикрытием разгромили ОПГ Зеленомаш"
+
+msgid "Undercover cops hide among Zelenomash, aiming to kill."
+msgstr "Среди «Зеленомаша» скрываются менты под прикрытием с приказом убивать."
+
+msgid "Uniform Jacket (BZh-SN 61) (A)"
+msgstr "Китель (БЖ-СН 61) (А)"
+
+msgid "Uniform Jacket (BZh-SN 61) (B)"
+msgstr "Китель (БЖ-СН 61) (Б)"
+
+msgid "Uniform Jacket (Kaskad-0) (A)"
+msgstr "Китель (Каскад-0) (А)"
+
+msgid "Uniform Jacket (Kaskad-0) (B)"
+msgstr "Китель (Каскад-0) (Б)"
+
+msgid "Uniform Jacket (Kora-1M) (A)"
+msgstr "Китель (Кора-1М) (А)"
+
+msgid "Uniform Jacket (Kora-1M) (B)"
+msgstr "Китель (Кора-1М) (Б)"
+
+msgid "Uniform Jacket (Life Vest) (A)"
+msgstr "Китель (спасжилет) (А)"
+
+msgid "Uniform Jacket (Life Vest) (B)"
+msgstr "Китель (спасжилет) (Б)"
+
+msgid "Uniform Jacket (Patrol Vest) (A)"
+msgstr "Китель (патрульный жилет) (А)"
+
+msgid "Uniform Jacket (Patrol Vest) (B)"
+msgstr "Китель (патрульный жилет) (Б)"
+
+msgid "Uniform Jacket (Ten') (A)"
+msgstr "Китель (Тень) (А)"
+
+msgid "Uniform Jacket (Ten') (B)"
+msgstr "Китель (Тень) (Б)"
+
+msgid "Uniform Jacket (Vera-M) (A)"
+msgstr "Китель (Вера-М) (А)"
+
+msgid "Uniform Jacket (Vera-M) (B)"
+msgstr "Китель (Вера-М) (Б)"
+
+msgid "Uniform Pants (A)"
+msgstr "Форменные брюки (А)"
+
+msgid "Uniform Pants (B)"
+msgstr "Форменные брюки (Б)"
+
+msgid "University opens new shooting range for students"
+msgstr "В университете открыли новый тир для студентов"
+
+msgid "Unknown"
+msgstr "Неизвестный"
+
+msgid "Unknown?"
+msgstr "Неизвестно?"
+
+msgid "Use Text Chat"
+msgstr "Текстовый чат"
+
+msgid "Use Voice Chat"
+msgstr "Голосовой чат"
+
+msgid "Use item"
+msgstr "Использовать"
+
+msgid "Using the admin menu will disable achievements.\n\nContinue?"
+msgstr "Использование админ-меню отключит достижения.\n\nПродолжить?"
+
+msgid "Uskov"
+msgstr "Усков"
+
+msgid "V-Sync: Adaptive"
+msgstr "Верт. синхр.: Адапт."
+
+msgid "V-Sync: Disabled"
+msgstr "Верт. синхр.: Выкл."
+
+msgid "V-Sync: Enabled"
+msgstr "Верт. синхр.: Вкл."
+
+msgid "V-Sync: Mailbox"
+msgstr "Верт. синхр.: Mailbox"
+
+msgid "VALENTIN"
+msgstr "ВАЛЕНТИН"
+
+msgid "VALERY"
+msgstr "ВАЛЕРИЙ"
+
+msgid "VALTER"
+msgstr "ВАЛЬТЕР"
+
+msgid "VALUYEV"
+msgstr "ВАЛУЕВ"
+
+msgid "VASILYEVICH"
+msgstr "ВАСИЛЬЕВИЧ"
+
+msgid "VELDMAN"
+msgstr "ВЕЛЬДМАН"
+
+msgid "VELEBA"
+msgstr "ВЕЛЕБА"
+
+msgid "VENIAMINOVICH"
+msgstr "ВЕНИАМИНОВИЧ"
+
+msgid "VERSHININ"
+msgstr "ВЕРШИНИН"
+
+msgid "VESELY"
+msgstr "ВЕСЕЛЫ"
+
+msgid "VIDEO"
+msgstr "ВИДЕО"
+
+msgid "VIKTOR"
+msgstr "ВИКТОР"
+
+msgid "VIP"
+msgstr "VIP"
+
+msgid "VIP Phone SFX"
+msgstr "Звуки телефона VIP"
+
+msgid "VIP ran out of time. VIP detained."
+msgstr "Время VIP истекло. VIP задержан."
+
+msgid "VIP took himself out."
+msgstr "VIP покончил с собой."
+
+msgid "VITALY"
+msgstr "ВИТАЛИЙ"
+
+msgid "VITEK"
+msgstr "ВИТЕК"
+
+msgid "VITYAZ-S"
+msgstr "ВИТЯЗЬ-С"
+
+msgid "VITYAZ-S (NO VISOR)"
+msgstr "ВИТЯЗЬ-С (БЕЗ ЗАБРАЛА)"
+
+msgid "VLADIMIR"
+msgstr "ВЛАДИМИР"
+
+msgid "VLADIMIROVICH"
+msgstr "ВЛАДИМИРОВИЧ"
+
+msgid "VOG-25"
+msgstr "ВОГ-25"
+
+msgid "VOICE"
+msgstr "ГОЛОС"
+
+msgid "VOLCHOK"
+msgstr "ВОЛЧОК"
+
+msgid "VOLGIN"
+msgstr "ВОЛГИН"
+
+msgid "VOLGOGRAD"
+msgstr "ВОЛГОГРАД"
+
+msgid "VOLK"
+msgstr "ФОЛЬК"
+
+msgid "VOLODARSKY"
+msgstr "ВОЛОДАРСКИЙ"
+
+msgid "VOLUME - 100%"
+msgstr "ЗВУК - 100%"
+
+msgid "VOLUME - MUTED"
+msgstr "ГРОМКОСТЬ - ВЫКЛ"
+
+msgid "VORONEZH"
+msgstr "ВОРОНЕЖ"
+
+msgid "VSK-94"
+msgstr "ВСК-94"
+
+msgid "VSK-94 AMMO"
+msgstr "ПАТРОНЫ ВСК-94"
+
+msgid "VSRKMZ"
+msgstr "ВСРКМЗ"
+
+msgid "VYACHESLAV"
+msgstr "ВЯЧЕСЛАВ"
+
+msgid "Valentin"
+msgstr "Валентин"
+
+msgid "Valery"
+msgstr "Валерий"
+
+msgid "Valter"
+msgstr "Вальтер"
+
+msgid "Valuyev"
+msgstr "Валуев"
+
+msgid "Vasilyevich"
+msgstr "Васильевич"
+
+msgid "Veldman"
+msgstr "Вельдман"
+
+msgid "Veleba"
+msgstr "Велеба"
+
+msgid "Veniaminovich"
+msgstr "Вениаминович"
+
+msgid "Vershinin"
+msgstr "Вершинин"
+
+msgid "Vesely"
+msgstr "Веселы"
+
+msgid "Victorious."
+msgstr "Победа."
+
+msgid "Viktor"
+msgstr "Виктор"
+
+msgid "Vitaly"
+msgstr "Виталий"
+
+msgid "Vitek"
+msgstr "Витек"
+
+msgid "Vityaz-S"
+msgstr "Витязь-С"
+
+msgid "Vityaz-S (No Visor)"
+msgstr "Витязь-С (без забрала)"
+
+msgid "Vladimir"
+msgstr "Владимир"
+
+msgid "Vladimirovich"
+msgstr "Владимирович"
+
+msgid "Voice Activation"
+msgstr "Активация голосом"
+
+msgid "Volchok"
+msgstr "Волчок"
+
+msgid "Volgin"
+msgstr "Волгин"
+
+msgid "Volgograd"
+msgstr "Волгоград"
+
+msgid "Volk"
+msgstr "Фольк"
+
+msgid "Volodarsky"
+msgstr "Володарский"
+
+msgid "Voronezh"
+msgstr "Воронеж"
+
+msgid "Vyacheslav"
+msgstr "Вячеслав"
+
+msgid "WAITING ROOM"
+msgstr "ЗАЛ ОЖИДАНИЯ"
+
+msgid "WAITINGROOM"
+msgstr "ОЖИДАНИЕ"
+
+msgid "WALDMEYER"
+msgstr "ВАЛЬДМАЙЕР"
+
+msgid "WALLET"
+msgstr "КОШЕЛЁК"
+
+msgid "WAVE"
+msgstr "ПОМАХАТЬ"
+
+msgid "WEAPONNAME"
+msgstr "ОРУЖИЕ"
+
+msgid "WELDER"
+msgstr "СВАРЩИК"
+
+msgid "WHAT?"
+msgstr "ЧЕГО?"
+
+msgid "WITHDRAWAL"
+msgstr "СНЯТИЕ"
+
+msgid "WORDS"
+msgstr "СЛОВА"
+
+msgid "WORK"
+msgstr "РАБОТА"
+
+msgid "WORK IN PROGRESS LOGO... OKAY"
+msgstr "ВРЕМЕННЫЙ ЛОГОТИП... ЛАДНО"
+
+msgid "WORKER JACKET"
+msgstr "РАБОЧАЯ КУРТКА"
+
+msgid "Wad of money."
+msgstr "Пачка денег."
+
+msgid "Waldmeyer"
+msgstr "Вальдмайер"
+
+msgid "Wallets can be stolen from unconscious or dead enemies for bonus cash."
+msgstr "У оглушённых или мёртвых врагов можно забрать кошелёк ради доп. денег."
+
+msgid "Wallets will despawn after 30 seconds when on the floor."
+msgstr "Кошельки, лежащие на полу, исчезают через 30 секунд."
+
+msgid "Wasn't able to create lobby: %s\n\n\t\tYou may be offline on Steam."
+msgstr "Не удалось создать лобби: %s\n\n\t\tВозможно, вы не в сети в Steam."
+
+msgid "Weaponry has appeared around the level."
+msgstr "На уровне появилось оружие."
+
+msgid "Welcome %s!\n"
+msgstr "Добро пожаловать, %s!\n"
+
+msgid "Welder"
+msgstr "Сварщик"
+
+msgid "What?"
+msgstr "Что?"
+
+msgid "When dying, your voice/text communication range is reduced."
+msgstr "Когда вы при смерти, дальность вашего голосового и текстового чата снижается."
+
+msgid "When holding a weapon, press %s to take out/put away a compatible magazine. Then press %s to load/unload the magazine, and %s to rack the gun. \t\tCheck the help menu on the right for more information- not all weapons work the same."
+msgstr "Держа оружие в руках, нажмите %s, чтобы достать или убрать подходящий магазин. Затем нажмите %s, чтобы зарядить/разрядить магазин, и %s — чтобы передёрнуть затвор. \t\tЗагляните в справку справа — не всё оружие работает одинаково."
+
+msgid "When hosting, players you ban will show up here. This list is saved between sessions."
+msgstr "Если вы хост, забаненные вами игроки появятся здесь. Список сохраняется между сессиями."
+
+msgid "When you fall, your body enters a ragdoll-like state. You can hold %s to get back up or, if you want to crawl, use %s and %s to grab the ground with both hands and pull yourself forward. Press %s to forcibly ragdoll."
+msgstr "При падении тело переходит в режим тряпичной куклы. Зажмите %s, чтобы подняться, или используйте %s и %s, чтобы хвататься за пол обеими руками и ползти вперёд. Нажмите %s, чтобы упасть принудительно."
+
+msgid "Worker Jacket"
+msgstr "Рабочая куртка"
+
+msgid "YACHMENEV"
+msgstr "ЯЧМЕНЁВ"
+
+msgid "YAKUNIN"
+msgstr "ЯКУНИН"
+
+msgid "YARMAK"
+msgstr "ЯРМАК"
+
+msgid "YAROSLAV"
+msgstr "ЯРОСЛАВ"
+
+msgid "YAROSLAVL"
+msgstr "ЯРОСЛАВЛЬ"
+
+msgid "YEAH I'LL DO THAT"
+msgstr "ДА, ТАК И СДЕЛАЮ"
+
+msgid "YEGOR"
+msgstr "ЕГОР"
+
+msgid "YELCHIN"
+msgstr "ЕЛЬЧИН"
+
+msgid "YES"
+msgstr "ДА"
+
+msgid "YEVGENY"
+msgstr "ЕВГЕНИЙ"
+
+msgid "YOU ARE UNDERCOVER. KILL ALL THESE THUGS BEFORE THEY FIND YOU OUT."
+msgstr "ВЫ ПОД ПРИКРЫТИЕМ. УБЕЙТЕ ВСЕХ БАНДИТОВ, ПОКА ОНИ ВАС НЕ РАСКРЫЛИ."
+
+msgid "YOU HAVE AN AUTOMATIC WEAPON, BUT IT'S NOT VERY GOOD."
+msgstr "У ТЕБЯ ЕСТЬ АВТОМАТИЧЕСКОЕ ОРУЖИЕ, НО ТАК СЕБЕ."
+
+msgid "YOU WERE LUCKY ENOUGH TO GET A SHOTGUN, BUT THAT'S IT."
+msgstr "ТЕБЕ ПОВЕЗЛО РАЗДОБЫТЬ ДРОБОВИК, НО И ТОЛЬКО."
+
+msgid "YOU'RE DRESSED TO IMPRESS."
+msgstr "ОДЕТ С ИГОЛОЧКИ."
+
+msgid "YOUR CUT"
+msgstr "ВАША ДОЛЯ"
+
+msgid "YOUR CUT (5%)"
+msgstr "ВАША ДОЛЯ (5%)"
+
+msgid "YUZHIN"
+msgstr "ЮЖИН"
+
+msgid "Yachmenev"
+msgstr "Ячменёв"
+
+msgid "Yakunin"
+msgstr "Якунин"
+
+msgid "Yarmak"
+msgstr "Ярмак"
+
+msgid "Yaroslav"
+msgstr "Ярослав"
+
+msgid "Yaroslavl"
+msgstr "Ярославль"
+
+msgid "Yegor"
+msgstr "Егор"
+
+msgid "Yelchin"
+msgstr "Ельчин"
+
+msgid "Yes!"
+msgstr "Да!"
+
+msgid "Yevgeny"
+msgstr "Евгений"
+
+msgid "You are already Cinecam."
+msgstr "Вы уже в режиме кинокамеры."
+
+msgid "You are banned from this lobby."
+msgstr "Вы заблокированы в этом лобби."
+
+msgid "You are in Zheltogorod, Russia."
+msgstr "Вы находитесь в Желтогороде, Россия."
+
+msgid "You are loved."
+msgstr "Вас любят."
+
+msgid "You are now spectating through a security camera. Use your movement inputs to take manual control and click on other cameras to swap to them. To return to the team select menu, hold %s and press “SKIP TIMER”."
+msgstr "Вы наблюдаете через камеру наблюдения. Кнопки движения включают ручное управление, а клик по другим камерам переключает обзор. Чтобы вернуться к выбору команды, зажмите %s и нажмите «ПРОПУСТИТЬ ТАЙМЕР»."
+
+msgid "You are playing\n"
+msgstr "Вы играете в\n"
+
+msgid "You are the VIP! You have a lot more health. Get to the 'ESCORT VIP' objective markers and make a call using the phone in your inventory when you get there. Make 3 calls to win."
+msgstr "Вы — VIP! У вас гораздо больше здоровья. Доберитесь до меток цели «СОПРОВОДИТЬ VIP» и позвоните по телефону из инвентаря. Сделайте 3 звонка для победы."
+
+msgid "You are the VIP. Stay safe!"
+msgstr "Вы — VIP. Берегите себя!"
+
+msgid "You are undercover. Kill all these thugs before they find you out."
+msgstr "Вы под прикрытием. Убейте всех бандитов, пока они вас не раскрыли."
+
+msgid "You can place explosive charges on people, but they have to be ragdolled."
+msgstr "Взрывчатку можно лепить на людей, но только если они лежат без сил."
+
+msgid "You can't put live grenades in your inventory."
+msgstr "Гранату без чеки нельзя убрать в инвентарь."
+
+msgid "You cannot join due to having a limited account."
+msgstr "Нельзя присоединиться с ограниченным аккаунтом."
+
+msgid "You can’t verify the identity of the hostage. The information was never supplied."
+msgstr "Невозможно подтвердить личность заложника — данные не были предоставлены."
+
+msgid "You don't have permission to join this lobby."
+msgstr "У вас нет прав для входа в это лобби."
+
+msgid "You have an automatic weapon, but it's not very good."
+msgstr "У тебя есть автоматическое оружие, но так себе."
+
+msgid "You have no avatar."
+msgstr "У вас нет аватара."
+
+msgid "You just hid the hud with F2, by the way. Press F2 again to show the hud."
+msgstr "Кстати, вы скрыли интерфейс клавишей F2. Нажмите F2 снова, чтобы вернуть его."
+
+msgid "You should have paid your taxes."
+msgstr "Налоги надо было платить."
+
+msgid "You shouldn't have these..."
+msgstr "У тебя этого быть не должно..."
+
+msgid "You were lucky enough to get a shotgun, but that's it."
+msgstr "Тебе повезло раздобыть дробовик, но и только."
+
+msgid "You will only lose reputation if you shoot first."
+msgstr "Вы теряете репутацию, только если открыли огонь первым."
+
+msgid "You're dressed to impress."
+msgstr "Одет с иголочки."
+
+msgid "Your computer can be turned on and off with the power button."
+msgstr "Ваш компьютер можно включать и выключать кнопкой питания."
+
+msgid "Your wallet.\nWithdraw and deposit funds."
+msgstr "Ваш кошелёк.\nСнять и положить деньги."
+
+msgid "Yuzhin"
+msgstr "Южин"
+
+msgid "ZAGAR"
+msgstr "ЖАГАР"
+
+msgid "ZAICHIK"
+msgstr "ЗАЙЧИК"
+
+msgid "ZAIKIN"
+msgstr "ЗАИКИН"
+
+msgid "ZARUBIN"
+msgstr "ЗАРУБИН"
+
+msgid "ZATSEPIN"
+msgstr "ЗАЦЕПИН"
+
+msgid "ZAZDRAVNYKH"
+msgstr "ЗАЗДРАВНЫХ"
+
+msgid "ZEDNIK"
+msgstr "ЗЕДНИК"
+
+msgid "ZELENOMASH"
+msgstr "ЗЕЛЕНОМАШ"
+
+msgid "ZELENOMASH - %s"
+msgstr "ЗЕЛЕНОМАШ - %s"
+
+msgid "ZELENOMASH - ?"
+msgstr "ЗЕЛЕНОМАШ - ?"
+
+msgid "ZELENOMASH AND SMOG FIGHT TO THE DEATH WITH ONLY MELEE WEAPONS."
+msgstr "«ЗЕЛЕНОМАШ» И СМОГ СРАЖАЮТСЯ НАСМЕРТЬ ТОЛЬКО В БЛИЖНЕМ БОЮ."
+
+msgid "ZELENOMASH AND SMOG FIGHT TO THE DEATH."
+msgstr "«ЗЕЛЕНОМАШ» И СМОГ СРАЖАЮТСЯ НАСМЕРТЬ."
+
+msgid "ZELENOMASH FIGHTS AMONG THEMSELVES."
+msgstr "«ЗЕЛЕНОМАШ» РАЗБИРАЕТСЯ МЕЖДУ СОБОЙ."
+
+msgid "ZELENOMASH HAS A HOSTAGE THAT SMOG MUST RESCUE."
+msgstr "«ЗЕЛЕНОМАШ» УДЕРЖИВАЕТ ЗАЛОЖНИКА, КОТОРОГО ДОЛЖЕН СПАСТИ СМОГ."
+
+msgid "ZELENOMASH MUST ESCORT THEIR BOSS TO VARIOUS CAPTURE POINTS. "
+msgstr "«ЗЕЛЕНОМАШ» ДОЛЖЕН СОПРОВОДИТЬ БОССА К КОНТРОЛЬНЫМ ТОЧКАМ. "
+
+msgid "ZELENOMASH WINS!"
+msgstr "ПОБЕДА ЗЕЛЕНОМАША!"
+
+msgid "ZELENOMASH WON THE ROUND"
+msgstr "ЗЕЛЕНОМАШ ВЫИГРАЛ РАУНД"
+
+msgid "ZHAROV"
+msgstr "ЖАРОВ"
+
+msgid "ZHELTOGOROD"
+msgstr "ЖЕЛТОГОРОД"
+
+msgid "ZIER"
+msgstr "ЦИР"
+
+msgid "ZIMERMAN"
+msgstr "ЦИМЕРМАН"
+
+msgid "ZVEREV"
+msgstr "ЗВЕРЕВ"
+
+msgid "Zagar"
+msgstr "Жагар"
+
+msgid "Zaichik"
+msgstr "Зайчик"
+
+msgid "Zaikin"
+msgstr "Заикин"
+
+msgid "Zarubin"
+msgstr "Зарубин"
+
+msgid "Zatsepin"
+msgstr "Зацепин"
+
+msgid "Zazdravnykh"
+msgstr "Заздравных"
+
+msgid "Zednik"
+msgstr "Зедник"
+
+msgid "Zelenomash"
+msgstr "Зеленомаш"
+
+msgid "Zelenomash Boss Arrested, SMOG Officers Killed"
+msgstr "Босс Зеленомаша арестован, погибли сотрудники СМОГ"
+
+msgid "Zelenomash Boss Faces Trial After Violent Arrest"
+msgstr "Главарь Зеленомаша пойдёт под суд после жёсткого задержания"
+
+msgid "Zelenomash Boss Killed By Police"
+msgstr "Главарь Зеленомаша убит милицией"
+
+msgid "Zelenomash Boss Shot Dead Before Trial"
+msgstr "Босс Зеленомаша застрелен до суда"
+
+msgid "Zelenomash Boss Slips From SMOG's Grasp"
+msgstr "Главарь Зеленомаша ускользнул из рук СМОГ"
+
+msgid "Zelenomash Concedes To SMOG After Suffering Casualties"
+msgstr "Понеся потери, Зеленомаш пошёл на уступки СМОГ"
+
+msgid "Zelenomash Executes Hostage, Later Identified As %s"
+msgstr "Зеленомаш казнил заложника; личность установлена — %s"
+
+msgid "Zelenomash Gang Resists Mutiny"
+msgstr "ОПГ Зеленомаш подавила бунт"
+
+msgid "Zelenomash Gang Takes Losses In Violent Skirmish"
+msgstr "ОПГ Зеленомаш понесла потери в жестокой стычке"
+
+msgid "Zelenomash Leaves One SMOG Officer Alive After Violent Massacre"
+msgstr "Зеленомаш оставил в живых лишь одного бойца СМОГ после бойни"
+
+msgid "Zelenomash Peacefully Yields To SMOG; Hostage Returns To Family"
+msgstr "Зеленомаш мирно уступил СМОГ; заложник вернулся к семье"
+
+msgid "Zelenomash Receive Payment From SMOG In Exchange For Hostage"
+msgstr "Зеленомаш получил выкуп от СМОГ в обмен на заложника"
+
+msgid "Zelenomash Releases Hostage After Negotiations Get Bloody"
+msgstr "Зеленомаш отпустил заложника после кровопролитных переговоров"
+
+msgid "Zelenomash Releases Hostage; Should SMOG Negotiate With Bandits?"
+msgstr "Зеленомаш отпустил заложника; стоит ли СМОГ торговаться с бандитами?"
+
+msgid "Zelenomash Sabotages Negotiations, SMOG Officers Killed"
+msgstr "Зеленомаш сорвал переговоры, сотрудники СМОГ убиты"
+
+msgid "Zelenomash and SMOG fight to the death with only melee weapons."
+msgstr "«Зеленомаш» и СМОГ сражаются насмерть только в ближнем бою."
+
+msgid "Zelenomash and SMOG fight to the death."
+msgstr "«Зеленомаш» и СМОГ сражаются насмерть."
+
+msgid "Zelenomash fights among themselves."
+msgstr "«Зеленомаш» разбирается между собой."
+
+msgid "Zelenomash gang targets drug dealers in bid for public support"
+msgstr "ОПГ Зеленомаш бьёт по наркоторговцам ради народной любви"
+
+msgid "Zelenomash has a hostage that SMOG must rescue."
+msgstr "«Зеленомаш» удерживает заложника, которого должен спасти СМОГ."
+
+msgid "Zelenomash must escort their boss to various capture points. "
+msgstr "«Зеленомаш» должен сопроводить босса к контрольным точкам. "
+
+msgid "Zharov"
+msgstr "Жаров"
+
+msgid "Zheltogorod"
+msgstr "Желтогород"
+
+msgid "Zier"
+msgstr "Цир"
+
+msgid "Zimerman"
+msgstr "Цимерман"
+
+msgid "Zverev"
+msgstr "Зверев"
+
+msgid "[ %s + %s ] - Launch grenade"
+msgstr "[ %s + %s ] - Выстрелить гранатой"
+
+msgid "[ %s ] - %s (left hand)"
+msgstr "[ %s ] - %s (левая рука)"
+
+msgid "[ %s ] - %s (right hand)"
+msgstr "[ %s ] - %s (правая рука)"
+
+msgid "[ %s ] - Access inventory"
+msgstr "[ %s ] - Инвентарь"
+
+msgid "[ %s ] - Crouch/get up"
+msgstr "[ %s ] - Присесть / встать"
+
+msgid "[ %s ] - Cycle pitch mode"
+msgstr "[ %s ] - Сменить тон голоса"
+
+msgid "[ %s ] - Cycle simulation speed"
+msgstr "[ %s ] - Скорость симуляции"
+
+msgid "[ %s ] - Dial phone number"
+msgstr "[ %s ] - Набрать номер"
+
+msgid "[ %s ] - Focus on object"
+msgstr "[ %s ] - Фокус на объекте"
+
+msgid "[ %s ] - Inspect wallet contents"
+msgstr "[ %s ] - Осмотреть кошелёк"
+
+msgid "[ %s ] - Interact"
+msgstr "[ %s ] - Взаимодействие"
+
+msgid "[ %s ] - Kick"
+msgstr "[ %s ] - Удар ногой"
+
+msgid "[ %s ] - Load/unload magazine"
+msgstr "[ %s ] - Зарядить/разрядить магазин"
+
+msgid "[ %s ] - Open barrel"
+msgstr "[ %s ] - Переломить ствол"
+
+msgid "[ %s ] - Open cylinder"
+msgstr "[ %s ] - Откинуть барабан"
+
+msgid "[ %s ] - Open/close top (with empty hand)"
+msgstr "[ %s ] - Откр./закр. крышку (пуст. рукой)"
+
+msgid "[ %s ] - Pick up"
+msgstr "[ %s ] - Подобрать"
+
+msgid "[ %s ] - Place path point"
+msgstr "[ %s ] - Поставить точку пути"
+
+msgid "[ %s ] - Play path animation"
+msgstr "[ %s ] - Запуск пролёта"
+
+msgid "[ %s ] - Pull pin"
+msgstr "[ %s ] - Выдернуть чеку"
+
+msgid "[ %s ] - Push\n[ %s + %s ] - Pull"
+msgstr "[ %s ] - Толкнуть\n[ %s + %s ] - Потянуть"
+
+msgid "[ %s ] - Rack weapon"
+msgstr "[ %s ] - Передёрнуть затвор"
+
+msgid "[ %s ] - Reset path points"
+msgstr "[ %s ] - Сбросить точки пути"
+
+msgid "[ %s ] - Reset placement"
+msgstr "[ %s ] - Сбросить установку"
+
+msgid "[ %s ] - Return to avatar (quit)"
+msgstr "[ %s ] - Вернуться к аватару (выход)"
+
+msgid "[ %s ] - Rev/turn off"
+msgstr "[ %s ] - Завести/заглушить"
+
+msgid "[ %s ] - Save photo to gallery"
+msgstr "[ %s ] - Сохранить фото в галерею"
+
+msgid "[ %s ] - Shake/rotate object"
+msgstr "[ %s ] - Встряхнуть/повернуть"
+
+msgid "[ %s ] - Spin cylinder/load ammo"
+msgstr "[ %s ] - Крутить барабан/зарядить"
+
+msgid "[ %s ] - Swap items in hands"
+msgstr "[ %s ] - Поменять руки"
+
+msgid "[ %s ] - Take out object"
+msgstr "[ %s ] - Достать предмет"
+
+msgid "[ %s ] - Toggle"
+msgstr "[ %s ] - Переключить"
+
+msgid "[ %s ] - Toggle smooth camera"
+msgstr "[ %s ] - Плавная камера"
+
+msgid "[ %s ] - Uncap"
+msgstr "[ %s ] - Снять крышку"
+
+msgid "[ %s ] - Use text chat"
+msgstr "[ %s ] - Текстовый чат"
+
+msgid "[ %s ] - Withdrawl/deposit money"
+msgstr "[ %s ] - Снять/внести деньги"
+
+msgid "[ %s ] PUT AWAY"
+msgstr "[ %s ] УБРАТЬ"
+
+msgid "[ %s, %s, %s, %s ] - Access inventory slots"
+msgstr "[ %s, %s, %s, %s ] - Слоты инвентаря"
+
+msgid "[ %s/%s ] - Aim/run"
+msgstr "[ %s/%s ] - Прицел / бег"
+
+msgid "[ %s/%s/%s/%s ] - Move Around"
+msgstr "[ %s/%s/%s/%s ] - Передвижение"
+
+msgid "[ E ] - Knock"
+msgstr "[ E ] - Постучать"
+
+msgid "[ E ] - Shake/rotate object"
+msgstr "[ E ] - Встряхнуть / повернуть"
+
+msgid "[ E ] - Toggle"
+msgstr "[ E ] - Вкл./выкл."
+
+msgid "[ End ] - Toggle avatar control"
+msgstr "[ End ] - Управление аватаром"
+
+msgid "[ F ] - Open barrel"
+msgstr "[ F ] - Переломить ствол"
+
+msgid "[ F ] - Open cylinder"
+msgstr "[ F ] - Открыть барабан"
+
+msgid "[ F ] - Rack weapon"
+msgstr "[ F ] - Передёрнуть затвор"
+
+msgid "[ F1 ] - Dismiss"
+msgstr "[ F1 ] - Закрыть"
+
+msgid "[ F1 ] - Next tip"
+msgstr "[ F1 ] - След. совет"
+
+msgid "[ F2 ] - Hide hud/path points"
+msgstr "[ F2 ] - Скрыть HUD и точки"
+
+msgid "[ Hold %s ] - Blindfire"
+msgstr "[ Удерж. %s ] - Стрельба вслепую"
+
+msgid "[ Hold %s ] - Change Z axis"
+msgstr "[ Удерж. %s ] - Ось Z"
+
+msgid "[ Hold %s ] - Change angle"
+msgstr "[ Удерж. %s ] - Сменить ракурс"
+
+msgid "[ Hold %s ] - Swap arm priority"
+msgstr "[ Удерж. %s ] - Сменить ведущую руку"
+
+msgid "[ Hold %s ] - Unlock camera"
+msgstr "[ Удерж. %s ] - Свободный обзор"
+
+msgid "[ Hold %s ] - Use hand signals"
+msgstr "[ Удерж. %s ] - Жесты"
+
+msgid "[ Hold %s ] - Use voice chat"
+msgstr "[ Удерж. %s ] - Голосовой чат"
+
+msgid "[ Hold %s ] - Zoom"
+msgstr "[ Удерж. %s ] - Зум"
+
+msgid "[ Hold Shift ] - Unlock camera"
+msgstr "[ Удерж. Shift ] - Свободная камера"
+
+msgid "[ Hold/Release %s ] - Jump"
+msgstr "[ Удерж./отп. %s ] - Прыжок"
+
+msgid "[ LMB ] - Drag things around\n[ RMB ] - Inspect closer\n[ LMB x2 ] - Steal (if applicable)\n[ R ] - Close"
+msgstr "[ ЛКМ ] - Перетаскивать вещи\n[ ПКМ ] - Осмотреть ближе\n[ ЛКМ x2 ] - Украсть (если можно)\n[ R ] - Закрыть"
+
+msgid "[ LMB ] - Use primary item"
+msgstr "[ ЛКМ ] - Основной предмет"
+
+msgid "[ MANUAL CONTROL DISABLED ]"
+msgstr "[ РУЧНОЕ УПРАВЛЕНИЕ ВЫКЛ. ]"
+
+msgid "[ MANUAL CONTROL ENABLED ]"
+msgstr "[ РУЧНОЕ УПРАВЛЕНИЕ ВКЛ. ]"
+
+msgid "[ PgUp/PgDn ] - Change path animation speed"
+msgstr "[ PgUp/PgDn ] - Скорость пролёта"
+
+msgid "[ Press/hold %s ] - Drop/throw item"
+msgstr "[ Наж./удерж. %s ] - Бросить/метнуть"
+
+msgid "[ R ] - Cycle pitch mode"
+msgstr "[ R ] - Сменить тон"
+
+msgid "[ R ] - Dial phone number"
+msgstr "[ R ] - Набрать номер"
+
+msgid "[ R ] - Inspect wallet contents"
+msgstr "[ R ] - Осмотреть кошелёк"
+
+msgid "[ R ] - Load/unload magazine"
+msgstr "[ R ] - Зарядить / разрядить"
+
+msgid "[ R ] - Open/close top (with empty hand)"
+msgstr "[ R ] - Открыть/закрыть крышку (пустой рукой)"
+
+msgid "[ R ] - Pull pin"
+msgstr "[ R ] - Выдернуть чеку"
+
+msgid "[ R ] - Reset placement"
+msgstr "[ R ] - Сбросить установку"
+
+msgid "[ R ] - Rev/turn off"
+msgstr "[ R ] - Завести / заглушить"
+
+msgid "[ R ] - Save photo to gallery"
+msgstr "[ R ] - Сохранить фото в галерею"
+
+msgid "[ R ] - Spin cylinder/load ammo"
+msgstr "[ R ] - Крутить барабан / зарядить"
+
+msgid "[ R ] - Take out object"
+msgstr "[ R ] - Достать предмет"
+
+msgid "[ R ] - Uncap"
+msgstr "[ R ] - Снять колпачок"
+
+msgid "[ R ] - Withdrawl/deposit money"
+msgstr "[ R ] - Снять / положить деньги"
+
+msgid "[ RMB ] - Use offhand item"
+msgstr "[ ПКМ ] - Доп. предмет"
+
+msgid "[ Shift + LMB ] - Launch grenade"
+msgstr "[ Shift + ЛКМ ] - Выстрел гранатой"
+
+msgid "[ Shift + RMB ] - Launch grenade"
+msgstr "[ Shift + ПКМ ] - Выстрел гранатой"
+
+msgid "[E] - Pick up"
+msgstr "[E] - Взять"
+
+msgid "[E] - Push\n[Shift + E] - Pull"
+msgstr "[E] - Толкнуть\n[Shift + E] - Потянуть"
+
+msgid "[E] - Toggle"
+msgstr "[E] - Переключить"
+
+msgid "[JOINED]"
+msgstr "[В КОМАНДЕ]"
+
+msgid "baking soda"
+msgstr "сода пищев."
+
+msgid "cameranamehere"
+msgstr "названиекамеры"
+
+msgid "check preloads"
+msgstr "проверить предзагрузки"
+
+msgid "chicken (whl)"
+msgstr "курица (цел.)"
+
+msgid "cnd beef"
+msgstr "тушёнка гов."
+
+msgid "cnd fish"
+msgstr "рыб. конс."
+
+msgid "cnd soup"
+msgstr "суп конс."
+
+msgid "comb pck"
+msgstr "набор расч."
+
+msgid "d. filatov"
+msgstr "д. филатов"
+
+msgid "displayname"
+msgstr "имяигрока"
+
+msgid "false"
+msgstr "выкл."
+
+msgid "frzn pizza"
+msgstr "пицца замор."
+
+msgid "gloop"
+msgstr "тест"
+
+msgid "ground beef"
+msgstr "фарш говяж."
+
+msgid "ham (whole)"
+msgstr "ветчина (цел.)"
+
+msgid "head"
+msgstr "голова"
+
+msgid "ice bag"
+msgstr "пакет льда"
+
+msgid "ice cream"
+msgstr "мороженое"
+
+msgid "important p.\nc to reset"
+msgstr "важный чел.\nC - сброс"
+
+msgid "item description"
+msgstr "описание предмета"
+
+msgid "laundry dtg"
+msgstr "стир. порошок"
+
+msgid "left foot"
+msgstr "левая стопа"
+
+msgid "left forearm"
+msgstr "левое предплечье"
+
+msgid "left hand"
+msgstr "левая кисть"
+
+msgid "left shin"
+msgstr "левая голень"
+
+msgid "left thigh"
+msgstr "левое бедро"
+
+msgid "left upper arm"
+msgstr "левое плечо"
+
+msgid "lottery tix"
+msgstr "лотер. билет"
+
+msgid "midsection"
+msgstr "торс"
+
+msgid "no avatar"
+msgstr "нет аватара"
+
+msgid "no comms device"
+msgstr "нет связи"
+
+msgid "no player"
+msgstr "нет игрока"
+
+msgid "o. %s"
+msgstr "каб. %s"
+
+msgid "o. 34"
+msgstr "о. 34"
+
+msgid "red sauce"
+msgstr "томат. соус"
+
+msgid "red wine"
+msgstr "красное вино"
+
+msgid "ribeye stk."
+msgstr "стейк рибай"
+
+msgid "right foot"
+msgstr "правая стопа"
+
+msgid "right forearm"
+msgstr "правое предплечье"
+
+msgid "right hand"
+msgstr "правая кисть"
+
+msgid "right shin"
+msgstr "правая голень"
+
+msgid "right thigh"
+msgstr "правое бедро"
+
+msgid "right upper arm"
+msgstr "правое плечо"
+
+msgid "sample"
+msgstr "пример"
+
+msgid "second(s)"
+msgstr "сек."
+
+msgid "shoulders"
+msgstr "плечи"
+
+msgid "show dev prints"
+msgstr "показать логи"
+
+msgid "slcd salami"
+msgstr "салями нар."
+
+msgid "slcd turkey"
+msgstr "индейка нар."
+
+msgid "stomach"
+msgstr "живот"
+
+msgid "subtotal"
+msgstr "подытог"
+
+msgid "this is a text description"
+msgstr "это текстовое описание"
+
+msgid "true"
+msgstr "вкл."
+
+msgid "tuna salad"
+msgstr "салат с тунц."
+
+msgid "Гражданство / Nationality"
+msgstr "Гражданство"
+
+msgid "Дата выдачи / Date of issue"
+msgstr "Дата выдачи"
+
+msgid "Дата окончания срона дейсвия / Date of expiry"
+msgstr "Дата окончания срока действия"
+
+msgid "Дата рождения / Date of birth"
+msgstr "Дата рождения"
+
+msgid "Имя / Given names"
+msgstr "Имя"
+
+msgid "Место рождения / Place of birth"
+msgstr "Место рождения"
+
+msgid "Нод государства / Code of\nвыдачи SUN issuing State"
+msgstr "Код государства\nвыдачи СССР"
+
+msgid "Орган, выдавший документ / Authority"
+msgstr "Орган, выдавший документ"
+
+msgid "ПАСПОРТ\nPASSPORT"
+msgstr "ПАСПОРТ"
+
+msgid "Подпись / Holder's signature\nбладельца"
+msgstr "Подпись\nвладельца"
+
+msgid "Пол / Sex"
+msgstr "Пол"
+
+msgid "Трудовая книжка\nRecord of work"
+msgstr "Трудовая книжка\nСведения о работе"
+
+msgid "Фамилия / Surname"
+msgstr "Фамилия"
+
+msgid "“NEGOTIATE IF YOU CAN, BUT PRIORITIZE ARRESTING THESE HOOLIGANS.”"
+msgstr "«ДОГОВОРИТЕСЬ, ЕСЛИ СМОЖЕТЕ, НО ГЛАВНОЕ — СКРУТИТЕ ЭТИХ ХУЛИГАНОВ»."
+
+msgid "“Negotiate if you can, but prioritize arresting these hooligans.”"
+msgstr "«Договоритесь, если сможете, но главное — скрутите этих хулиганов»."
+
+msgid "“THE WHOLE COUNTRY IS WATCHING US, MAKE SURE THIS GOES SMOOTHLY.”"
+msgstr "«НА НАС СМОТРИТ ВСЯ СТРАНА — СДЕЛАЙТЕ ТАК, ЧТОБЫ ВСЁ ПРОШЛО ГЛАДКО»."
+
+msgid "“THIS BRANCH OF SMOG IS OVERFUNDED. WORKING THIS OUT IS SECONDARY TO LOOTING THEIR SUPPLIES.”"
+msgstr "«ЭТО ОТДЕЛЕНИЕ СМОГ КУПАЕТСЯ В ДЕНЬГАХ. ДОГОВАРИВАТЬСЯ НЕОБЯЗАТЕЛЬНО — ГЛАВНОЕ ОБЧИСТИТЬ ИХ ДОБРО»."
+
+msgid "“The whole country is watching us, make sure this goes smoothly.”"
+msgstr "«На нас смотрит вся страна — сделайте так, чтобы всё прошло гладко»."
+
+msgid "“This branch of SMOG is overfunded. Working this out is secondary to looting their supplies.”"
+msgstr "«Это отделение СМОГ купается в деньгах. Договариваться необязательно — главное обчистить их добро»."
+
+msgid "• August 12th, 1996"
+msgstr "• 12 августа 1996"
+
+msgid "• August 21st, 1996"
+msgstr "• 21 августа 1996"
+
+msgid "• August 8th, 1996"
+msgstr "• 8 августа 1996"
+
+msgid "• September 10th, 1996"
+msgstr "• 10 сентября 1996 г."
+
+msgid "• September 15th, 1996"
+msgstr "• 15 сентября 1996 г."
+
+msgid "• September 22nd, 1996"
+msgstr "• 22 сентября 1996 г."
+
+msgid "• September 9th, 1996"
+msgstr "• 9 сентября 1996 г."
+
+msgid "№ паспорта / Passport No."
+msgstr "№ паспорта"

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# Vanilla game binaries & local build staging
+*.pck
+*.pck.bak
+*.exe
+*.dll
+release_*/
+dist/
+work/
+*.zip
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

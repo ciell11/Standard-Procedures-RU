@@ -1,0 +1,1430 @@
+extends Node
+
+# ==============================================================================
+#  STANDARD PROCEDURES — РУСИФИКАТОР 1.1.2 Stable (by ciell11)
+#  100% Drag-and-Drop Zero-Touch Mod (leaves Standard_Procedures.pck untouched!)
+#  • Ultra-lightweight zero-overhead architecture (~0.02 ms/frame, 0 ping-pong)
+#  • Native C++ runtime Translation registration (zero text flicker / relayout)
+#  • O(1) dynamic translator (ASCII pre-filter + dict buckets + bounded cache)
+#  • Fixed in-game Pause Menu Settings (voice panel wrap fix + full clickability)
+#  • Native primary_theme.tres corner splash & "by ciell11" watermarks
+#  • Zero multiplayer/RPC/Steam-lobby modification (never triggers Modded Lobby)
+# ==============================================================================
+
+const MOD_VERSION := "1.1.2"
+const MOD_AUTHOR := "ciell11"
+const MOD_RES_DIR := "res://rus_ciell11"
+const CFG_PATH := "user://ru_mod_settings.cfg"
+
+const SWEEP_BUDGET_PER_FRAME := 40
+const MAX_DYN_CACHE := 2048
+const MAX_RUNTIME_TR := 4096
+
+const KIND_LABEL := 0
+const KIND_BUTTON := 1
+const KIND_RICHTEXT := 2
+const KIND_OPTION := 3
+const KIND_LINEEDIT := 4
+const KIND_SPINBOX := 5
+const KIND_LABEL3D := 6
+
+var current_lang: String = "ru"
+var show_splash: bool = true
+var show_watermark: bool = true
+var show_fps: bool = false
+var show_clock: bool = false
+
+# Loaded translation data from res://rus_ciell11/dynamic_rules.json
+var exact_map: Dictionary = {}
+var keybind_map: Dictionary = {}
+var name_map: Dictionary = {}
+var bracket_simple_map: Dictionary = {}
+var bracket_hold_map: Dictionary = {}
+var prefix_rules: Array = []
+var suffix_rules: Array = []
+var regex_bracket_rules: Array = []
+var regex_other_rules: Array = []
+
+# Runtime C++ Translation object + bounded memoization cache
+var _runtime_tr: Translation
+var _runtime_registered: Dictionary = {}
+var _dyn_cache: Dictionary = {}
+
+# Minimal compiled regexes (strictly guarded by cheap prefix/suffix/contains checks)
+var _money_re: RegEx
+var _money_dot_re: RegEx
+var _kg_re: RegEx
+var _profit_line_re: RegEx
+var _kit_ammo_re: RegEx
+var _mapmode_re: RegEx
+var _healed_re: RegEx
+var _inv_preview_re: RegEx
+
+# Zero-allocation parallel arrays for amortized chunked sweeping (no WeakRef, no ID leak)
+var _tracked_nodes: Array = []
+var _tracked_seen: Array[String] = []
+var _tracked_kind: PackedByteArray = PackedByteArray()
+var _sweep_cursor: int = 0
+var _fallback_nodes: Array = [] # Rare nodes with can_auto_translate() == false
+var _spinbox_nodes: Array = [] # SpinBox prefix/suffix do not auto-translate in Godot 4
+var _kb_fix_queued: bool = false
+
+var _build_label: Label = null
+var _settings_panels: Array = []
+var _watermark_labels: Array = []
+var _hud_accum: float = 0.0
+var _lvl_spawner: Node = null
+var _last_in_match: bool = false
+
+# Overlays
+var _primary_theme: Theme
+var _hud_layer: CanvasLayer
+var _wm_hud_layer: CanvasLayer
+var _hud_label: Label
+var _server_wm_label: Label
+var _toast_label: Label
+var _toast_tween: Tween
+var _splash_shown: bool = false
+var _splash_layer: CanvasLayer
+
+func _init() -> void:
+	# 1. Mount Cyrillic font pack BEFORE main.tscn and UI scenes load!
+	var exe_dir := OS.get_executable_path().get_base_dir()
+	var font_pck := exe_dir.path_join("rus_ciell11").path_join("ru_fonts.pck")
+	if FileAccess.file_exists(font_pck):
+		ProjectSettings.load_resource_pack(font_pck, true)
+
+	# 2. Load ru_full.po ONLY if override.cfg didn't already register a "ru" locale (avoid duplicate lookups!)
+	if not TranslationServer.get_loaded_locales().has("ru"):
+		var po_res := ResourceLoader.load(MOD_RES_DIR + "/ru_full.po")
+		if po_res is Translation:
+			TranslationServer.add_translation(po_res)
+
+	# 3. Register runtime C++ Translation table for dynamic strings (eliminates text ping-pong & flicker!)
+	_runtime_tr = Translation.new()
+	_runtime_tr.locale = "ru"
+	TranslationServer.add_translation(_runtime_tr)
+
+func _ready() -> void:
+	process_mode = Node.PROCESS_MODE_ALWAYS
+	_primary_theme = ResourceLoader.load("res://assets/theme/primary_theme.tres")
+	_load_config()
+	_load_rules()
+	_apply_locale(false)
+	_setup_hud_overlay()
+	_setup_russian_layout_fix()
+
+	get_tree().node_added.connect(_on_node_added)
+	_register_subtree(get_tree().root)
+
+# ==============================================================================
+#  RUSSIAN KEYBOARD LAYOUT FIX (PHYSICAL KEYCODE MIRROR FOR ALL GAME KEYBINDS)
+#  Vanilla SaveSystem.update_inputmap() only sets InputEventKey.keycode (not
+#  physical_keycode), so pressing R/F/Z/WASD while Windows is on RU layout
+#  does nothing. Appending a physical_keycode mirror as event [1] keeps
+#  InputRemapButton ([0]) and saves 100% vanilla while fixing RU layout!
+# ==============================================================================
+
+func _setup_russian_layout_fix() -> void:
+	var ss := get_tree().root.get_node_or_null("SaveSystem")
+	if ss != null and ss.has_signal("keybinds_updated"):
+		ss.connect("keybinds_updated", _queue_mirror_physical_keybinds)
+	_queue_mirror_physical_keybinds()
+
+func _queue_mirror_physical_keybinds() -> void:
+	if _kb_fix_queued:
+		return
+	_kb_fix_queued = true
+	call_deferred("_mirror_physical_keybinds")
+
+func _mirror_physical_keybinds() -> void:
+	_kb_fix_queued = false
+	for action in InputMap.get_actions():
+		var aname := str(action)
+		if aname.begins_with("ui_"):
+			continue
+		var evs := InputMap.action_get_events(action)
+		if evs.is_empty():
+			continue
+		var has_phys := false
+		var primary_key := 0
+		for ev in evs:
+			if ev is InputEventKey:
+				var kev := ev as InputEventKey
+				if kev.physical_keycode != KEY_NONE:
+					has_phys = true
+					break
+				if primary_key == 0 and kev.keycode != KEY_NONE:
+					primary_key = kev.keycode
+		if has_phys or primary_key == 0:
+			continue
+		if (primary_key >= KEY_A and primary_key <= KEY_Z) or primary_key in [
+			KEY_QUOTELEFT, KEY_BRACKETLEFT, KEY_BRACKETRIGHT,
+			KEY_SEMICOLON, KEY_APOSTROPHE, KEY_COMMA, KEY_PERIOD,
+			KEY_SLASH, KEY_MINUS, KEY_EQUAL
+		]:
+			var phys_ev := InputEventKey.new()
+			phys_ev.physical_keycode = primary_key
+			InputMap.action_add_event(action, phys_ev)
+
+# ==============================================================================
+#  CONFIG PERSISTENCE (user://ru_mod_settings.cfg — never touches vanilla saves)
+# ==============================================================================
+
+func _load_config() -> void:
+	var cfg := ConfigFile.new()
+	if cfg.load(CFG_PATH) == OK:
+		current_lang = str(cfg.get_value("general", "lang", "ru"))
+		if current_lang != "ru" and current_lang != "en":
+			current_lang = "ru"
+		show_splash = bool(cfg.get_value("general", "show_splash", true))
+		show_watermark = bool(cfg.get_value("general", "show_watermark", true))
+		show_fps = bool(cfg.get_value("qol", "show_fps", false))
+		show_clock = bool(cfg.get_value("qol", "show_clock", false))
+
+func _save_config() -> void:
+	var cfg := ConfigFile.new()
+	cfg.set_value("general", "lang", current_lang)
+	cfg.set_value("general", "show_splash", show_splash)
+	cfg.set_value("general", "show_watermark", show_watermark)
+	cfg.set_value("qol", "show_fps", show_fps)
+	cfg.set_value("qol", "show_clock", show_clock)
+	cfg.save(CFG_PATH)
+
+# ==============================================================================
+#  RULE LOADING & PRE-CLASSIFICATION
+# ==============================================================================
+
+func _load_rules() -> void:
+	_money_re = _compile_re("^([+-]?\\d+(?:[.,]\\d+)?)P$")
+	_money_dot_re = _compile_re("^(\\d+)\\.(\\d+)P$")
+	_kg_re = _compile_re("^([0-9.]+)kg$")
+	_profit_line_re = _compile_re("^([+-]?)(\\d+)P - (.+)$")
+	_kit_ammo_re = _compile_re("^(.+?) - x(\\d+) AMMO$")
+	_mapmode_re = _compile_re("^([A-Z_][A-Z_ /]{1,22}) - ([A-Za-z0-9 ()]+)$")
+	_healed_re = _compile_re("^Healed (.+?)'s (.+)$")
+	_inv_preview_re = _compile_re("^\\[ ([^\\]]+) \\] (.+)$")
+
+	var f := FileAccess.open(MOD_RES_DIR + "/dynamic_rules.json", FileAccess.READ)
+	if f == null:
+		var fs_path := OS.get_executable_path().get_base_dir().path_join("rus_ciell11").path_join("dynamic_rules.json")
+		f = FileAccess.open(fs_path, FileAccess.READ)
+	if f == null:
+		push_warning("RuMod: dynamic_rules.json not found")
+		return
+	var parsed = JSON.parse_string(f.get_as_text())
+	f.close()
+	if typeof(parsed) != TYPE_DICTIONARY:
+		return
+
+	if parsed.has("exact") and typeof(parsed["exact"]) == TYPE_DICTIONARY:
+		exact_map = parsed["exact"]
+	if parsed.has("keybinds") and typeof(parsed["keybinds"]) == TYPE_DICTIONARY:
+		keybind_map = parsed["keybinds"]
+	if parsed.has("names") and typeof(parsed["names"]) == TYPE_DICTIONARY:
+		name_map = parsed["names"]
+	if parsed.has("bracket_simple") and typeof(parsed["bracket_simple"]) == TYPE_DICTIONARY:
+		bracket_simple_map = parsed["bracket_simple"]
+	if parsed.has("bracket_hold") and typeof(parsed["bracket_hold"]) == TYPE_DICTIONARY:
+		bracket_hold_map = parsed["bracket_hold"]
+	if parsed.has("prefixes") and typeof(parsed["prefixes"]) == TYPE_ARRAY:
+		prefix_rules = parsed["prefixes"]
+	if parsed.has("suffixes") and typeof(parsed["suffixes"]) == TYPE_ARRAY:
+		suffix_rules = parsed["suffixes"]
+	if parsed.has("regexes") and typeof(parsed["regexes"]) == TYPE_ARRAY:
+		for entry in parsed["regexes"]:
+			var pat := str(entry["pattern"])
+			var re := _compile_re(pat)
+			if re != null:
+				var rec := {
+					"re": re,
+					"tpl": str(entry["replace"]),
+					"tr_groups": bool(entry.get("tr_groups", true)),
+					"anchor": str(entry.get("anchor", "")),
+					"min_len": int(entry.get("min_len", 0)),
+				}
+				if pat.begins_with("^\\["):
+					regex_bracket_rules.append(rec)
+				else:
+					regex_other_rules.append(rec)
+
+func _compile_re(pat: String) -> RegEx:
+	var re := RegEx.new()
+	if re.compile(pat) == OK:
+		return re
+	return null
+
+# ==============================================================================
+#  LANGUAGE SWITCHING (LIVE, ZERO-RESTART, 100% NATIVE C++ REVERSIBLE)
+# ==============================================================================
+
+func set_language(lang: String, notify: bool = true) -> void:
+	if lang != "ru" and lang != "en":
+		return
+	if lang == current_lang:
+		return
+	current_lang = lang
+	_save_config()
+	_apply_locale(notify)
+
+func toggle_language() -> void:
+	set_language("en" if current_lang == "ru" else "ru", true)
+
+func _apply_locale(notify: bool) -> void:
+	TranslationServer.set_locale(current_lang)
+	_update_build_label()
+	_refresh_fallback_nodes()
+	_refresh_spinbox_nodes()
+	if current_lang == "ru":
+		# Reset seen strings so visible nodes immediately re-check any dynamic text
+		for i in range(_tracked_seen.size()):
+			_tracked_seen[i] = ""
+		_refresh_visible_tracked_now()
+	_refresh_settings_panels()
+	_refresh_watermarks()
+	if notify:
+		if current_lang == "ru":
+			_show_toast("[ ЯЗЫК: РУССКИЙ  •  РУС %s by %s ]" % [MOD_VERSION, MOD_AUTHOR])
+		else:
+			_show_toast("[ LANGUAGE: ENGLISH (ORIGINAL) ]")
+
+func _unhandled_key_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.keycode == KEY_F9:
+			toggle_language()
+
+# ==============================================================================
+#  ULTRA-FAST O(1) TRANSLATION ENGINE (CACHE + ASCII GATE + DICT BUCKETS)
+# ==============================================================================
+
+func _has_ascii_letter(s: String) -> bool:
+	var n := s.length()
+	for i in range(n):
+		var c := s.unicode_at(i)
+		if (c >= 65 and c <= 90) or (c >= 97 and c <= 122):
+			return true
+	return false
+
+func _tr_atom(s: String) -> String:
+	if s.is_empty():
+		return s
+	if keybind_map.has(s):
+		return str(keybind_map[s])
+	if exact_map.has(s):
+		return str(exact_map[s])
+	if name_map.has(s):
+		return str(name_map[s])
+	var tr_s := str(TranslationServer.translate(s))
+	if tr_s != s:
+		return tr_s
+	return _try_translate_person_name(s)
+
+func _try_translate_person_name(s: String) -> String:
+	var sp := s.find(" ")
+	if sp == -1:
+		return s
+	var parts := s.split(" ", false)
+	var psz := parts.size()
+	if psz < 2 or psz > 3:
+		return s
+	var hit_count := 0
+	var out: PackedStringArray = []
+	for p in parts:
+		var clean := p
+		var suffix := ""
+		if clean.ends_with("."):
+			clean = clean.substr(0, clean.length() - 1)
+			suffix = "."
+		if name_map.has(clean):
+			out.append(str(name_map[clean]) + suffix)
+			hit_count += 1
+		else:
+			out.append(p)
+	if hit_count >= 2:
+		return " ".join(out)
+	return s
+
+func translate_dynamic(text: String) -> String:
+	if text.is_empty():
+		return text
+	if _dyn_cache.has(text):
+		var cached: String = _dyn_cache[text]
+		return text if cached.is_empty() else cached
+
+	var res := _compute_dynamic(text)
+	if _dyn_cache.size() >= MAX_DYN_CACHE:
+		_dyn_cache.clear()
+	_dyn_cache[text] = "" if res == text else res
+	return res
+
+func _compute_dynamic(text: String) -> String:
+	var tlen := text.length()
+	if tlen == 0:
+		return text
+
+	# 0. Zero-regex BBCode [color=...][HH:MM:SS] ...[/color] wrapper
+	if text.begins_with("[color=") and text.ends_with("[/color]"):
+		var close_open := text.find("]")
+		if close_open > 7:
+			var prefix_end := close_open + 1
+			var suffix_start := tlen - 8 # len("[/color]")
+			# Preserve optional timestamp prefix like "[14:22:01] "
+			if prefix_end < suffix_start and text.unicode_at(prefix_end) == 91: # '['
+				var ts_end := text.find("]", prefix_end)
+				if ts_end > prefix_end and ts_end - prefix_end <= 10:
+					prefix_end = ts_end + 1
+					while prefix_end < suffix_start and text.unicode_at(prefix_end) == 32:
+						prefix_end += 1
+			# Preserve optional [b]...[/b]
+			if text.substr(prefix_end, 3) == "[b]":
+				prefix_end += 3
+				if suffix_start >= 4 and text.substr(suffix_start - 4, 4) == "[/b]":
+					suffix_start -= 4
+			if prefix_end < suffix_start:
+				var inner := text.substr(prefix_end, suffix_start - prefix_end)
+				if not _has_ascii_letter(inner):
+					return text
+				var inner_ru := translate_dynamic(inner)
+				if inner_ru == inner:
+					inner_ru = _tr_atom(inner)
+				if inner_ru != inner:
+					return text.substr(0, prefix_end) + inner_ru + text.substr(suffix_start)
+		return text
+
+	# 1. Instant ASCII Latin pre-filter (skips timers "4:32", ammo "12/30", pure Cyrillic text!)
+	if not _has_ascii_letter(text):
+		return text
+
+	# 2. O(1) exact lookups
+	if exact_map.has(text):
+		return str(exact_map[text])
+	if keybind_map.has(text):
+		return str(keybind_map[text])
+	if name_map.has(text):
+		return str(name_map[text])
+
+	# 3. O(1) Bracket prompt dispatch ("[ KEY ] - Action" / "[ Hold KEY ] - Action")
+	if text.unicode_at(0) == 91: # '['
+		var sep_idx := text.find(" ] - ")
+		if sep_idx > 2 and text.begins_with("[ "):
+			var action_part := text.substr(sep_idx + 5)
+			if text.begins_with("[ Hold ") and bracket_hold_map.has(action_part):
+				var key_part := text.substr(7, sep_idx - 7)
+				return "[ Удерж. %s ] - %s" % [_tr_atom(key_part), str(bracket_hold_map[action_part])]
+			if bracket_simple_map.has(action_part):
+				var key_part2 := text.substr(2, sep_idx - 2)
+				return "[ %s ] - %s" % [_tr_atom(key_part2), str(bracket_simple_map[action_part])]
+
+	# 4. Fast suffix/prefix/specialized checks (zero regex unless cheap guard matches!)
+	var m: RegExMatch = null
+	var last_ch := text.unicode_at(tlen - 1)
+
+	if last_ch == 80: # 'P'
+		var col_idx := text.find(": ")
+		if col_idx > 0 and col_idx + 2 < tlen:
+			var r_raw := text.substr(0, col_idx)
+			var r_clean := r_raw.strip_edges()
+			var lead_sp := " " if r_raw.begins_with(" ") else ""
+			var m_part := text.substr(col_idx + 2)
+			m = _money_re.search(m_part)
+			if m != null:
+				return "%s%s: %sР" % [lead_sp, _tr_atom(r_clean), m.get_string(1)]
+		m = _money_dot_re.search(text)
+		if m != null:
+			return "%s.%sР" % [m.get_string(1), m.get_string(2)]
+		m = _money_re.search(text)
+		if m != null:
+			return "%sР" % m.get_string(1)
+
+	if last_ch == 103 and text.ends_with("kg"): # 'g'
+		m = _kg_re.search(text)
+		if m != null:
+			return "%sкг" % m.get_string(1)
+
+	if text.contains("P - "):
+		m = _profit_line_re.search(text)
+		if m != null:
+			return "%s%sР - %s" % [m.get_string(1), m.get_string(2), translate_dynamic(m.get_string(3))]
+
+	if last_ch == 79 and text.ends_with(" AMMO"): # 'O'
+		m = _kit_ammo_re.search(text)
+		if m != null:
+			return "%s - x%s ПАТР." % [_tr_atom(m.get_string(1)), m.get_string(2)]
+
+	if last_ch == 71 and text.ends_with(" + MAG"): # 'G'
+		return "%s + МАГ." % _tr_atom(text.substr(0, tlen - 6))
+
+	if last_ch == 121 and (text.ends_with("'s Lobby") or text.ends_with("'s lobby")): # 'y'
+		return "%s — лобби" % text.substr(0, tlen - 8)
+
+	if text.begins_with("Healed "):
+		m = _healed_re.search(text)
+		if m != null:
+			return "Вылечил(а) %s: %s" % [_tr_atom(m.get_string(1)), _tr_atom(m.get_string(2))]
+
+	if text.contains("'s wallet."):
+		const W1 := "'s wallet. Turns into money when the round ends."
+		const W2 := "'s wallet. Inspect to determine value."
+		if text.ends_with(W1):
+			return "Кошелёк (%s). Превратится в деньги в конце раунда." % _tr_atom(text.substr(0, tlen - W1.length()))
+		if text.ends_with(W2):
+			return "Кошелёк (%s). Осмотрите, чтобы оценить выкуп." % _tr_atom(text.substr(0, tlen - W2.length()))
+
+	if text.contains(" - ") and tlen <= 64:
+		m = _mapmode_re.search(text)
+		if m != null:
+			var g1 := m.get_string(1)
+			var g2 := m.get_string(2)
+			var t1 := _tr_atom(g1)
+			var t2 := _tr_atom(g2)
+			if t1 != g1 or t2 != g2:
+				return "%s - %s" % [t1, t2]
+
+	# 5. Fast O(1) prefix & suffix rules
+	for pr in prefix_rules:
+		var en_p: String = pr[0]
+		if text.begins_with(en_p):
+			var rest := text.substr(en_p.length())
+			if pr[2]:
+				var rest_tr := translate_dynamic(rest)
+				if rest_tr == rest:
+					rest_tr = _tr_atom(rest)
+				rest = rest_tr
+			return str(pr[1]) + rest
+
+	for sr in suffix_rules:
+		var en_s: String = sr[0]
+		if text.ends_with(en_s):
+			var head := text.substr(0, tlen - en_s.length())
+			if sr[2]:
+				var head_tr := _tr_atom(head)
+				head = head_tr
+			return head + str(sr[1])
+
+	# 6. Remaining complex multi-placeholder regexes (length-gated + anchor-gated)
+	var bucket: Array = regex_bracket_rules if text.unicode_at(0) == 91 else regex_other_rules
+	for rec in bucket:
+		if tlen < int(rec["min_len"]):
+			continue
+		var anc: String = rec["anchor"]
+		if not anc.is_empty() and not text.contains(anc):
+			continue
+		var rm: RegExMatch = rec["re"].search(text)
+		if rm != null:
+			var out_str: String = rec["tpl"]
+			var tr_g: bool = rec["tr_groups"]
+			var gcount := rm.get_group_count()
+			for gi in range(1, gcount + 1):
+				var val := rm.get_string(gi)
+				if tr_g:
+					val = _tr_atom(val)
+				out_str = out_str.replace("{%d}" % gi, val)
+			return out_str
+
+	# 7. Inventory item preview "[ KEY ] Item Name"
+	if text.begins_with("[ "):
+		m = _inv_preview_re.search(text)
+		if m != null:
+			var k1 := m.get_string(1)
+			var v2 := m.get_string(2)
+			var tk1 := _tr_atom(k1)
+			var tv2 := _tr_atom(v2)
+			if tk1 != k1 or tv2 != v2:
+				return "[ %s ] %s" % [tk1, tv2]
+
+	# 8. Multi-word person name
+	return _try_translate_person_name(text)
+
+func _register_runtime_tr(en_txt: String, ru_txt: String) -> void:
+	if _runtime_tr == null or _runtime_registered.has(en_txt):
+		return
+	if _runtime_registered.size() >= MAX_RUNTIME_TR:
+		# Reset runtime table cleanly if an ultra-long session exceeds 4096 unique dynamic strings
+		TranslationServer.remove_translation(_runtime_tr)
+		_runtime_tr = Translation.new()
+		_runtime_tr.locale = "ru"
+		TranslationServer.add_translation(_runtime_tr)
+		_runtime_registered.clear()
+		_dyn_cache.clear()
+		for i in range(_tracked_seen.size()):
+			_tracked_seen[i] = ""
+	_runtime_tr.add_message(en_txt, ru_txt)
+	_runtime_registered[en_txt] = true
+
+# ==============================================================================
+#  ULTRA-FAST SCENE TREE TRACKING & AMORTIZED CHUNKED SWEEPING
+# ==============================================================================
+
+func _mark_owned(root_node: Node) -> void:
+	root_node.set_meta("_ru_mod_owned", true)
+	for ch in root_node.get_children():
+		_mark_owned(ch)
+
+func _register_subtree(root_node: Node) -> void:
+	if root_node == null:
+		return
+	_on_node_added(root_node)
+	for child in root_node.get_children():
+		_register_subtree(child)
+
+func _on_node_added(node: Node) -> void:
+	# Instant O(1) rejection for 99% of match nodes (meshes, bullets, bones, physics, particles, audio)!
+	if not (node is Control):
+		if node is Label3D and not node.has_meta("_ru_mod_owned"):
+			_track_node(node, KIND_LABEL3D)
+		return
+
+	if node.has_meta("_ru_mod_owned"):
+		return
+	var par := node.get_parent()
+	if par != null and par.has_meta("_ru_mod_owned"):
+		node.set_meta("_ru_mod_owned", true)
+		return
+
+	var nname: StringName = node.name
+
+	# 1. Settings panel injection (O(1) StringName match — zero NodePath parsing!)
+	if nname == &"vbox" and par != null and par.name == &"video":
+		var hbox := par.get_parent()
+		if hbox != null and hbox.name == &"HBoxContainer2":
+			var bp := hbox.get_parent()
+			if bp != null:
+				var settings_root := bp.get_parent()
+				if settings_root is Control:
+					call_deferred("_inject_settings_panel", settings_root)
+		return
+
+	# 2. Native "by ciell11" watermarks inside key game screens (Pause, Lobby, Match/Scoreboard; not Inventory)
+	if nname == &"pause_menu":
+		call_deferred("_inject_screen_watermark", node, "pause")
+		return
+	elif nname == &"lobby_menu":
+		call_deferred("_inject_screen_watermark", node, "lobby")
+		return
+	elif nname == &"team_select_screen" or nname == &"win_screen" or nname == &"finalwin_screen":
+		call_deferred("_inject_screen_watermark", node, "match_screen")
+		return
+	elif nname == &"build_number" and node is Label:
+		_build_label = node as Label
+		call_deferred("_update_build_label")
+		return
+
+	# 3. Track ONLY text-bearing UI controls (note: OptionButton & CheckButton inherit Button)
+	if node is Label:
+		_track_node(node, KIND_LABEL)
+	elif node is OptionButton:
+		_track_node(node, KIND_OPTION)
+	elif node is Button:
+		if not (node is CheckButton and node.has_meta("other_setting")):
+			_track_node(node, KIND_BUTTON)
+	elif node is RichTextLabel:
+		_track_node(node, KIND_RICHTEXT)
+	elif node is LineEdit:
+		_track_node(node, KIND_LINEEDIT)
+	elif node is SpinBox:
+		_track_node(node, KIND_SPINBOX)
+
+func _track_node(node: Node, kind: int) -> void:
+	if node.has_meta("_ru_tr"):
+		return
+	node.set_meta("_ru_tr", true)
+	var idx := _tracked_nodes.size()
+	_tracked_nodes.append(node)
+	_tracked_seen.append("")
+	_tracked_kind.append(kind)
+	if current_lang == "ru":
+		_check_tracked_index(idx)
+
+func _update_build_label() -> void:
+	if _build_label == null or not is_instance_valid(_build_label):
+		return
+	var cur_b: String = _build_label.text
+	if cur_b.is_empty():
+		return
+	if not cur_b.contains("РУС "):
+		_build_label.set_meta("_ru_build_orig", cur_b)
+	if _build_label.has_meta("_ru_build_orig"):
+		var orig_b := str(_build_label.get_meta("_ru_build_orig"))
+		var desired := ("%s  •  РУС %s by %s" % [orig_b, MOD_VERSION, MOD_AUTHOR]) if current_lang == "ru" else orig_b
+		if _build_label.text != desired:
+			_build_label.text = desired
+
+func _process(delta: float) -> void:
+	# 1. Guaranteed reliable splash trigger (completely skipped once shown or disabled!)
+	if not _splash_shown and show_splash:
+		if not DisplayServer.get_name().to_lower().contains("headless"):
+			var main_node := get_tree().root.get_node_or_null("main")
+			if main_node != null:
+				var boot_c := main_node.get_node_or_null("boot_canvas")
+				var menu_c := main_node.get_node_or_null("main_menu")
+				var boot_done: bool = (boot_c == null) or (boot_c is CanvasLayer and not (boot_c as CanvasLayer).visible)
+				var menu_vis: bool = (menu_c is CanvasItem and (menu_c as CanvasItem).is_visible_in_tree())
+				if boot_done and menu_vis:
+					_splash_shown = true
+					_show_native_corner_splash()
+		else:
+			_splash_shown = true
+
+	# 2. Amortized zero-spike chunked sweep (~15-20 us/frame, paused in EN mode!)
+	var total := _tracked_nodes.size()
+	if total > 0:
+		if current_lang == "ru":
+			var steps := mini(SWEEP_BUDGET_PER_FRAME, total)
+			for _s in range(steps):
+				var cur_sz := _tracked_nodes.size()
+				if cur_sz == 0:
+					break
+				if _sweep_cursor >= cur_sz:
+					_sweep_cursor = 0
+				var obj: Variant = _tracked_nodes[_sweep_cursor]
+				if obj == null or not is_instance_valid(obj):
+					_swap_remove_tracked(_sweep_cursor)
+					continue
+				var kind := _tracked_kind[_sweep_cursor]
+				var is_vis := false
+				if kind == KIND_LABEL3D:
+					is_vis = (obj as Node3D).is_visible_in_tree()
+				else:
+					is_vis = (obj as CanvasItem).is_visible_in_tree()
+				if is_vis:
+					_check_tracked_index(_sweep_cursor)
+				_sweep_cursor += 1
+		else:
+			# EN mode: 0 translation work; only prune up to 4 freed nodes per frame
+			var prune_steps := mini(4, total)
+			for _p in range(prune_steps):
+				var cur_sz := _tracked_nodes.size()
+				if cur_sz == 0:
+					break
+				if _sweep_cursor >= cur_sz:
+					_sweep_cursor = 0
+				var obj: Variant = _tracked_nodes[_sweep_cursor]
+				if obj == null or not is_instance_valid(obj):
+					_swap_remove_tracked(_sweep_cursor)
+				else:
+					_sweep_cursor += 1
+
+	# 3. QoL HUD + Server Watermark update (2Hz)
+	_hud_accum += delta
+	if _hud_accum >= 0.5:
+		_hud_accum = 0.0
+		if show_fps or show_clock:
+			_update_hud_text()
+		if show_watermark:
+			_update_server_watermark_visibility()
+
+func _swap_remove_tracked(idx: int) -> void:
+	var last := _tracked_nodes.size() - 1
+	if idx != last:
+		_tracked_nodes[idx] = _tracked_nodes[last]
+		_tracked_seen[idx] = _tracked_seen[last]
+		_tracked_kind[idx] = _tracked_kind[last]
+	_tracked_nodes.pop_back()
+	_tracked_seen.pop_back()
+	_tracked_kind.resize(last)
+
+func _refresh_visible_tracked_now() -> void:
+	var i := 0
+	while i < _tracked_nodes.size():
+		var obj: Variant = _tracked_nodes[i]
+		if obj == null or not is_instance_valid(obj):
+			_swap_remove_tracked(i)
+			continue
+		var kind := _tracked_kind[i]
+		var is_vis := (obj as Node3D).is_visible_in_tree() if kind == KIND_LABEL3D else (obj as CanvasItem).is_visible_in_tree()
+		if is_vis:
+			_check_tracked_index(i)
+		i += 1
+
+func _check_tracked_index(idx: int) -> void:
+	var node: Node = _tracked_nodes[idx]
+	var kind := _tracked_kind[idx]
+
+	if kind == KIND_LABEL:
+		var lbl := node as Label
+		var txt := lbl.text
+		if txt == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = txt
+		_ensure_translated_text(lbl, txt)
+		return
+
+	if kind == KIND_BUTTON:
+		var btn := node as Button
+		if btn is CheckButton and btn.has_meta("other_setting"):
+			return
+		var txt := btn.text
+		if txt == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = txt
+		_ensure_translated_text(btn, txt)
+		return
+
+	if kind == KIND_RICHTEXT:
+		var rtl := node as RichTextLabel
+		var txt := rtl.text
+		if txt == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = txt
+		_ensure_translated_text(rtl, txt)
+		return
+
+	if kind == KIND_LABEL3D:
+		var l3 := node as Label3D
+		var txt := l3.text
+		if txt == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = txt
+		_ensure_translated_text(l3, txt)
+		return
+
+	if kind == KIND_LINEEDIT:
+		var le := node as LineEdit
+		var ph := le.placeholder_text
+		if ph == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = ph
+		_ensure_translated_prop(le, "placeholder_text", ph)
+		return
+
+	if kind == KIND_SPINBOX:
+		var sb := node as SpinBox
+		var key := sb.prefix + "\u001f" + sb.suffix
+		if key == _tracked_seen[idx]:
+			return
+		_translate_spinbox_prop(sb, "prefix")
+		_translate_spinbox_prop(sb, "suffix")
+		_tracked_seen[idx] = sb.prefix + "\u001f" + sb.suffix
+		return
+
+	if kind == KIND_OPTION:
+		var ob := node as OptionButton
+		var cnt := ob.item_count
+		var sig := str(cnt) + ":" + ob.text
+		if sig == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = sig
+		var changed := false
+		for oi in range(cnt):
+			var it := ob.get_item_text(oi)
+			if _ensure_message_registered(it):
+				changed = true
+		if changed:
+			ob.notification(Node.NOTIFICATION_TRANSLATION_CHANGED)
+		return
+
+func _ensure_message_registered(en_txt: String) -> bool:
+	if en_txt.is_empty():
+		return false
+	if _dyn_cache.has(en_txt):
+		var cached: String = _dyn_cache[en_txt]
+		if cached.is_empty():
+			return false
+		if not _runtime_registered.has(en_txt):
+			_register_runtime_tr(en_txt, cached)
+		return true
+	if str(TranslationServer.translate(en_txt)) != en_txt:
+		if _dyn_cache.size() >= MAX_DYN_CACHE:
+			_dyn_cache.clear()
+		_dyn_cache[en_txt] = ""
+		return false
+	var ru_txt := translate_dynamic(en_txt)
+	if ru_txt != en_txt:
+		_register_runtime_tr(en_txt, ru_txt)
+		return true
+	return false
+
+func _ensure_translated_text(node: Node, cur: String) -> void:
+	if cur.is_empty():
+		return
+	if node.can_auto_translate():
+		if _ensure_message_registered(cur):
+			node.notification(Node.NOTIFICATION_TRANSLATION_CHANGED)
+		return
+
+	# Fallback ONLY for rare nodes where auto_translate_mode == DISABLED
+	var ru_txt := str(TranslationServer.translate(cur))
+	if ru_txt == cur:
+		ru_txt = translate_dynamic(cur)
+	if ru_txt != cur:
+		if not node.has_meta("_ru_en"):
+			node.set_meta("_ru_en", cur)
+			_fallback_nodes.append(node)
+		node.set("text", ru_txt)
+
+func _ensure_translated_prop(node: Node, prop: String, cur: String) -> void:
+	if cur.is_empty():
+		return
+	if node.can_auto_translate():
+		if _ensure_message_registered(cur):
+			node.notification(Node.NOTIFICATION_TRANSLATION_CHANGED)
+		return
+	var ru_txt := str(TranslationServer.translate(cur))
+	if ru_txt == cur:
+		ru_txt = translate_dynamic(cur)
+	if ru_txt != cur:
+		node.set(prop, ru_txt)
+
+func _translate_spinbox_prop(sb: SpinBox, prop: String) -> void:
+	# Godot 4 SpinBox.prefix / SpinBox.suffix do NOT call atr(), so apply reversible direct translation!
+	var cur := str(sb.get(prop))
+	if cur.is_empty():
+		return
+	var mk := "_ru_en_" + prop
+	var ak := "_ru_ap_" + prop
+	if sb.has_meta(ak) and cur == str(sb.get_meta(ak)):
+		return
+	if not sb.has_meta(mk):
+		sb.set_meta(mk, cur)
+		if not sb.has_meta("_ru_sb_reg"):
+			sb.set_meta("_ru_sb_reg", true)
+			_spinbox_nodes.append(sb)
+	var en_s := str(sb.get_meta(mk))
+	var ru_s := str(TranslationServer.translate(en_s))
+	if ru_s == en_s:
+		ru_s = translate_dynamic(en_s)
+	if ru_s != en_s:
+		sb.set(prop, ru_s)
+		sb.set_meta(ak, ru_s)
+
+func _refresh_spinbox_nodes() -> void:
+	var kept: Array = []
+	for obj in _spinbox_nodes:
+		if obj == null or not is_instance_valid(obj):
+			continue
+		kept.append(obj)
+		var sb := obj as SpinBox
+		for prop_v in ["prefix", "suffix"]:
+			var prop: String = str(prop_v)
+			var mk: String = "_ru_en_" + prop
+			if not sb.has_meta(mk):
+				continue
+			var en_s := str(sb.get_meta(mk))
+			if current_lang == "en":
+				if str(sb.get(prop)) != en_s:
+					sb.set(prop, en_s)
+			else:
+				var ru_s := str(TranslationServer.translate(en_s))
+				if ru_s == en_s:
+					ru_s = translate_dynamic(en_s)
+				if str(sb.get(prop)) != ru_s:
+					sb.set(prop, ru_s)
+					sb.set_meta("_ru_ap_" + prop, ru_s)
+	_spinbox_nodes = kept
+
+func _refresh_fallback_nodes() -> void:
+	var kept: Array = []
+	for obj in _fallback_nodes:
+		if obj == null or not is_instance_valid(obj):
+			continue
+		kept.append(obj)
+		var node: Node = obj
+		if node.has_meta("_ru_en"):
+			var en_s := str(node.get_meta("_ru_en"))
+			if current_lang == "en":
+				node.set("text", en_s)
+			else:
+				var ru_s := str(TranslationServer.translate(en_s))
+				if ru_s == en_s:
+					ru_s = translate_dynamic(en_s)
+				node.set("text", ru_s)
+	_fallback_nodes = kept
+
+# ==============================================================================
+#  NATIVE-STYLED "by ciell11" WATERMARKS (INVENTORY, PAUSE, LOBBY, SCOREBOARD, SERVER HUD)
+# ==============================================================================
+
+func _make_native_label(text_val: String, font_size: int = 16, col: Color = Color(0.88, 0.88, 0.88, 0.88)) -> Label:
+	var lbl := Label.new()
+	if _primary_theme != null:
+		lbl.theme = _primary_theme
+	lbl.text = text_val
+	lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	lbl.add_theme_font_size_override("font_size", font_size)
+	lbl.add_theme_color_override("font_color", col)
+	lbl.add_theme_color_override("font_outline_color", Color(0.0, 0.0, 0.0, 0.95))
+	lbl.add_theme_constant_override("outline_size", 6)
+	return lbl
+
+func _inject_screen_watermark(parent_ctrl: Control, kind: String) -> void:
+	if not is_instance_valid(parent_ctrl) or parent_ctrl.has_node("ru_ciell11_wm"):
+		return
+	var lbl := _make_native_label(
+		"",
+		14,
+		Color(0.90, 0.90, 0.90, 0.56)
+	)
+	lbl.add_theme_color_override("font_outline_color", Color(0.0, 0.0, 0.0, 0.55))
+	lbl.add_theme_constant_override("outline_size", 3)
+	lbl.name = "ru_ciell11_wm"
+	lbl.set_meta("_ru_mod_owned", true)
+	lbl.set_meta("_ru_wm_kind", kind)
+	lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+
+	if kind == "pause":
+		# Framed neatly in the bottom-right of the left PAUSE sidebar (opposite v1.0.2), zero border overlap!
+		lbl.set_anchors_preset(Control.PRESET_BOTTOM_LEFT)
+		lbl.offset_left = 104
+		lbl.offset_right = 300
+		lbl.offset_top = -44
+		lbl.offset_bottom = -22
+		lbl.add_theme_font_size_override("font_size", 14)
+	else:
+		lbl.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
+		lbl.offset_left = -360
+		lbl.offset_right = -20
+		lbl.offset_top = -36
+		lbl.offset_bottom = -10
+
+	parent_ctrl.add_child(lbl)
+	_watermark_labels.append(lbl)
+	_refresh_watermarks()
+
+func _refresh_watermarks() -> void:
+	var is_ru := (current_lang == "ru")
+	var kept: Array = []
+	for obj in _watermark_labels:
+		if obj == null or not is_instance_valid(obj):
+			continue
+		kept.append(obj)
+		var lbl := obj as Label
+		var kind := str(lbl.get_meta("_ru_wm_kind", ""))
+		lbl.visible = show_watermark
+		if kind == "pause":
+			lbl.text = ("РУС %s • by %s" % [MOD_VERSION, MOD_AUTHOR]) if is_ru else ("RUS %s • by %s" % [MOD_VERSION, MOD_AUTHOR])
+		else:
+			lbl.text = ("РУСИФИКАТОР %s  •  by %s" % [MOD_VERSION, MOD_AUTHOR]) if is_ru else ("RUS %s  •  by %s" % [MOD_VERSION, MOD_AUTHOR])
+	_watermark_labels = kept
+	_update_server_watermark_visibility()
+
+func _update_server_watermark_visibility() -> void:
+	if _server_wm_label == null:
+		return
+	if _lvl_spawner == null or not is_instance_valid(_lvl_spawner):
+		_lvl_spawner = get_tree().root.get_node_or_null("main/world/level_spawner")
+	var in_match: bool = (_lvl_spawner != null and _lvl_spawner.get_child_count() > 0)
+	var vis := show_watermark and in_match
+	if _server_wm_label.visible != vis or (vis and _last_in_match != in_match):
+		_server_wm_label.visible = vis
+	_last_in_match = in_match
+	if vis:
+		var want := ("РУС %s by %s" % [MOD_VERSION, MOD_AUTHOR]) if current_lang == "ru" else ("RUS %s by %s" % [MOD_VERSION, MOD_AUTHOR])
+		if _server_wm_label.text != want:
+			_server_wm_label.text = want
+	_sync_hud_layer_visibility()
+
+# ==============================================================================
+#  NATIVE SETTINGS UI INJECTION + PAUSE MENU OVERFLOW FIX
+# ==============================================================================
+
+func _inject_settings_panel(settings_root: Control) -> void:
+	if not is_instance_valid(settings_root):
+		return
+
+	# FIX: Prevent right-hand Voice panel text from overflowing horizontally over Video / Mod Settings
+	# in the narrower 936px in-game Pause Menu Settings panel!
+	var voice_panel := settings_root.get_node_or_null("base_panel/HBoxContainer2/audio/voice") as Control
+	if voice_panel != null:
+		voice_panel.clip_contents = true
+		var voice_vbox := voice_panel.get_node_or_null("vbox") as Control
+		if voice_vbox != null:
+			voice_vbox.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+			for vch in voice_vbox.get_children():
+				if vch is Label:
+					var vlbl := vch as Label
+					vlbl.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+					vlbl.custom_minimum_size.x = 0.0
+
+	var target_vbox: Node = settings_root.get_node_or_null("base_panel/HBoxContainer2/video/vbox")
+	if target_vbox == null:
+		target_vbox = settings_root.get_node_or_null("base_panel/HBoxContainer2/gameplay/vbox")
+	if target_vbox == null or target_vbox.has_node("ru_mod_section"):
+		return
+
+	var sec := VBoxContainer.new()
+	sec.name = "ru_mod_section"
+	sec.process_mode = Node.PROCESS_MODE_ALWAYS
+	sec.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	sec.add_theme_constant_override("separation", 4)
+
+	var spacer := Control.new()
+	spacer.custom_minimum_size = Vector2(0, 8)
+	spacer.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	sec.add_child(spacer)
+
+	var sep := HSeparator.new()
+	sep.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	sec.add_child(sep)
+
+	var hdr := Label.new()
+	hdr.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	hdr.add_theme_font_size_override("font_size", 19)
+	sec.add_child(hdr)
+
+	var lang_opt := OptionButton.new()
+	lang_opt.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	lang_opt.clip_text = true
+	lang_opt.add_item("Язык: Русский", 0)
+	lang_opt.add_item("Language: English", 1)
+	lang_opt.selected = 0 if current_lang == "ru" else 1
+	# Opaque native dark dropdown panel so text beneath never bleeds through
+	var pop_sb := StyleBoxFlat.new()
+	pop_sb.bg_color = Color(0.04, 0.04, 0.05, 0.98)
+	pop_sb.border_color = Color(0.92, 0.92, 0.92, 1.0)
+	pop_sb.border_width_left = 2
+	pop_sb.border_width_top = 2
+	pop_sb.border_width_right = 2
+	pop_sb.border_width_bottom = 2
+	pop_sb.content_margin_left = 6
+	pop_sb.content_margin_right = 6
+	pop_sb.content_margin_top = 4
+	pop_sb.content_margin_bottom = 4
+	lang_opt.get_popup().add_theme_stylebox_override("panel", pop_sb)
+	lang_opt.item_selected.connect(func(idx: int):
+		set_language("ru" if idx == 0 else "en", true)
+	)
+	sec.add_child(lang_opt)
+
+	var splash_chk := CheckButton.new()
+	splash_chk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	splash_chk.clip_text = true
+	splash_chk.button_pressed = show_splash
+	splash_chk.toggled.connect(func(pressed: bool):
+		show_splash = pressed
+		_save_config()
+		_refresh_settings_panels()
+	)
+	sec.add_child(splash_chk)
+
+	var wm_chk := CheckButton.new()
+	wm_chk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	wm_chk.clip_text = true
+	wm_chk.button_pressed = show_watermark
+	wm_chk.toggled.connect(func(pressed: bool):
+		show_watermark = pressed
+		_save_config()
+		_refresh_watermarks()
+		_refresh_settings_panels()
+	)
+	sec.add_child(wm_chk)
+
+	var fps_chk := CheckButton.new()
+	fps_chk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	fps_chk.clip_text = true
+	fps_chk.button_pressed = show_fps
+	fps_chk.toggled.connect(func(pressed: bool):
+		show_fps = pressed
+		_save_config()
+		_update_hud_visibility()
+		_refresh_settings_panels()
+	)
+	sec.add_child(fps_chk)
+
+	var clock_chk := CheckButton.new()
+	clock_chk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	clock_chk.clip_text = true
+	clock_chk.button_pressed = show_clock
+	clock_chk.toggled.connect(func(pressed: bool):
+		show_clock = pressed
+		_save_config()
+		_update_hud_visibility()
+		_refresh_settings_panels()
+	)
+	sec.add_child(clock_chk)
+
+	var credit := Label.new()
+	credit.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	credit.add_theme_font_size_override("font_size", 14)
+	credit.modulate = Color(0.76, 0.78, 0.80, 0.92)
+	sec.add_child(credit)
+
+	# Tag entire section BEFORE add_child so _on_node_added skips every child in O(1)!
+	_mark_owned(sec)
+	target_vbox.add_child(sec)
+
+	_settings_panels.append({
+		"sec": sec,
+		"hdr": hdr,
+		"lang_opt": lang_opt,
+		"splash_chk": splash_chk,
+		"wm_chk": wm_chk,
+		"fps_chk": fps_chk,
+		"clock_chk": clock_chk,
+		"credit": credit,
+	})
+	_refresh_settings_panels()
+
+func _refresh_settings_panels() -> void:
+	var is_ru := (current_lang == "ru")
+	var kept: Array = []
+	for entry in _settings_panels:
+		var sec = entry["sec"]
+		if sec == null or not is_instance_valid(sec):
+			continue
+		kept.append(entry)
+		var hdr: Label = entry["hdr"]
+		var lang_opt: OptionButton = entry["lang_opt"]
+		var splash_chk: CheckButton = entry["splash_chk"]
+		var wm_chk: CheckButton = entry["wm_chk"]
+		var fps_chk: CheckButton = entry["fps_chk"]
+		var clock_chk: CheckButton = entry["clock_chk"]
+		var credit: Label = entry["credit"]
+
+		hdr.text = ("РУСИФИКАТОР %s" % MOD_VERSION) if is_ru else ("LOCALIZATION %s" % MOD_VERSION)
+		lang_opt.selected = 0 if is_ru else 1
+		splash_chk.set_pressed_no_signal(show_splash)
+		splash_chk.text = "Заставка при запуске" if is_ru else "Intro Corner Splash"
+		wm_chk.set_pressed_no_signal(show_watermark)
+		wm_chk.text = "Водяной знак в игре" if is_ru else "In-Game Watermark"
+		fps_chk.set_pressed_no_signal(show_fps)
+		fps_chk.text = "Счётчик FPS" if is_ru else "FPS Counter"
+		clock_chk.set_pressed_no_signal(show_clock)
+		clock_chk.text = "Часы на экране" if is_ru else "HUD Clock"
+		credit.text = ("by %s  •  [F9] сменить язык" % MOD_AUTHOR) if is_ru else ("by %s  •  [F9] switch language" % MOD_AUTHOR)
+	_settings_panels = kept
+
+# ==============================================================================
+#  QoL OVERLAY (FPS + CLOCK + SERVER HUD WATERMARK + LANGUAGE TOAST)
+# ==============================================================================
+
+func _setup_hud_overlay() -> void:
+	# Layer 125: FPS/Clock/Toast stay visible above Pause Menu (120) and below NTSC shader (1026)
+	_hud_layer = CanvasLayer.new()
+	_hud_layer.name = "RuModHudLayer"
+	_hud_layer.layer = 125
+
+	# Top-left optional FPS / Clock
+	_hud_label = _make_native_label("", 17, Color(0.95, 0.95, 0.95, 0.9))
+	_hud_label.position = Vector2(14, 10)
+	_hud_layer.add_child(_hud_label)
+
+	# Top-center language switch toast with crisp opaque native dark pill box
+	_toast_label = _make_native_label("", 18, Color(1.0, 1.0, 1.0, 1.0))
+	_toast_label.set_anchors_preset(Control.PRESET_CENTER_TOP)
+	_toast_label.offset_left = -250
+	_toast_label.offset_right = 250
+	_toast_label.offset_top = 8
+	_toast_label.offset_bottom = 38
+	_toast_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_toast_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	var toast_sb := StyleBoxFlat.new()
+	toast_sb.bg_color = Color(0.04, 0.04, 0.05, 0.94)
+	toast_sb.border_color = Color(0.90, 0.90, 0.90, 0.95)
+	toast_sb.border_width_left = 2
+	toast_sb.border_width_top = 2
+	toast_sb.border_width_right = 2
+	toast_sb.border_width_bottom = 2
+	toast_sb.content_margin_left = 10
+	toast_sb.content_margin_right = 10
+	toast_sb.content_margin_top = 2
+	toast_sb.content_margin_bottom = 2
+	_toast_label.add_theme_stylebox_override("normal", toast_sb)
+	_toast_label.modulate.a = 0.0
+	_toast_label.visible = false
+	_hud_layer.add_child(_toast_label)
+
+	_mark_owned(_hud_layer)
+	add_child(_hud_layer)
+
+	# Layer 98: In-match server HUD watermark sits beneath Pause Menu (120) so it never overlaps Pause borders!
+	_wm_hud_layer = CanvasLayer.new()
+	_wm_hud_layer.name = "RuModServerWmLayer"
+	_wm_hud_layer.layer = 98
+
+	# Subtle, sleek, zero-overlap bottom-center in-match watermark ("РУС 1.1.2 by ciell11")
+	_server_wm_label = _make_native_label("", 12, Color(0.86, 0.86, 0.86, 0.32))
+	_server_wm_label.add_theme_color_override("font_outline_color", Color(0.0, 0.0, 0.0, 0.30))
+	_server_wm_label.add_theme_constant_override("outline_size", 2)
+	_server_wm_label.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	_server_wm_label.offset_left = -160
+	_server_wm_label.offset_right = 160
+	_server_wm_label.offset_top = -19
+	_server_wm_label.offset_bottom = -3
+	_server_wm_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_server_wm_label.visible = false
+	_wm_hud_layer.add_child(_server_wm_label)
+
+	_mark_owned(_wm_hud_layer)
+	add_child(_wm_hud_layer)
+	_update_hud_visibility()
+
+func _sync_hud_layer_visibility() -> void:
+	if _hud_layer != null:
+		_hud_layer.visible = (_hud_label != null and _hud_label.visible) \
+			or (_toast_label != null and _toast_label.visible)
+	if _wm_hud_layer != null:
+		_wm_hud_layer.visible = (_server_wm_label != null and _server_wm_label.visible)
+
+func _update_hud_visibility() -> void:
+	if _hud_label != null:
+		_hud_label.visible = show_fps or show_clock
+		if _hud_label.visible:
+			_update_hud_text()
+	_sync_hud_layer_visibility()
+
+func _update_hud_text() -> void:
+	if _hud_label == null or not _hud_label.visible:
+		return
+	if show_fps and show_clock:
+		var dt := Time.get_time_dict_from_system()
+		_hud_label.text = "%d FPS  |  %02d:%02d" % [Engine.get_frames_per_second(), dt["hour"], dt["minute"]]
+	elif show_fps:
+		_hud_label.text = "%d FPS" % Engine.get_frames_per_second()
+	elif show_clock:
+		var dt := Time.get_time_dict_from_system()
+		_hud_label.text = "%02d:%02d" % [dt["hour"], dt["minute"]]
+
+func _show_toast(msg: String) -> void:
+	if _toast_label == null:
+		return
+	_toast_label.text = msg
+	_toast_label.visible = true
+	_toast_label.modulate.a = 1.0
+	_sync_hud_layer_visibility()
+	if _toast_tween != null and _toast_tween.is_valid():
+		_toast_tween.kill()
+	_toast_tween = create_tween()
+	_toast_tween.tween_interval(1.8)
+	_toast_tween.tween_property(_toast_label, "modulate:a", 0.0, 0.5)
+	_toast_tween.tween_callback(func():
+		if is_instance_valid(_toast_label):
+			_toast_label.visible = false
+			_sync_hud_layer_visibility()
+	)
+
+# ==============================================================================
+#  NATIVE-STYLED BOTTOM-RIGHT CORNER SPLASH (100% STANDARD PROCEDURES AESTHETIC)
+# ==============================================================================
+
+func _show_native_corner_splash() -> void:
+	if _splash_layer != null and is_instance_valid(_splash_layer):
+		return
+
+	_splash_layer = CanvasLayer.new()
+	_splash_layer.name = "RuModCornerSplash"
+	_splash_layer.layer = 110
+
+	var root := Control.new()
+	root.set_anchors_preset(Control.PRESET_FULL_RECT)
+	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	if _primary_theme != null:
+		root.theme = _primary_theme
+	_splash_layer.add_child(root)
+
+	var card_w := 356.0
+	var card_h := 136.0
+	var card := Panel.new()
+	card.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	card.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
+	card.offset_left = 40.0
+	card.offset_right = 40.0 + card_w
+	card.offset_top = -(card_h + 22.0)
+	card.offset_bottom = -22.0
+
+	var sb := StyleBoxFlat.new()
+	sb.bg_color = Color(0.05, 0.05, 0.06, 0.90)
+	sb.border_color = Color(0.88, 0.88, 0.90, 0.92)
+	sb.border_width_left = 2
+	sb.border_width_top = 2
+	sb.border_width_right = 2
+	sb.border_width_bottom = 2
+	sb.corner_detail = 1
+	card.add_theme_stylebox_override("panel", sb)
+	root.add_child(card)
+
+	var red_bar := ColorRect.new()
+	red_bar.color = Color(0.84, 0.11, 0.11, 1.0)
+	red_bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	red_bar.set_anchors_preset(Control.PRESET_LEFT_WIDE)
+	red_bar.offset_left = 2
+	red_bar.offset_top = 2
+	red_bar.offset_right = 8
+	red_bar.offset_bottom = -2
+	card.add_child(red_bar)
+
+	var timer_bar := ColorRect.new()
+	timer_bar.color = Color(0.84, 0.11, 0.11, 1.0)
+	timer_bar.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	timer_bar.set_anchors_preset(Control.PRESET_BOTTOM_WIDE)
+	timer_bar.offset_left = 8
+	timer_bar.offset_top = -5
+	timer_bar.offset_right = -2
+	timer_bar.offset_bottom = -2
+	card.add_child(timer_bar)
+
+	var m := MarginContainer.new()
+	m.set_anchors_preset(Control.PRESET_FULL_RECT)
+	m.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	m.add_theme_constant_override("margin_left", 20)
+	m.add_theme_constant_override("margin_right", 14)
+	m.add_theme_constant_override("margin_top", 10)
+	m.add_theme_constant_override("margin_bottom", 10)
+	card.add_child(m)
+
+	var vb := VBoxContainer.new()
+	vb.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	vb.add_theme_constant_override("separation", 4)
+	m.add_child(vb)
+
+	var top_hb := HBoxContainer.new()
+	top_hb.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	vb.add_child(top_hb)
+
+	var title_lbl := _make_native_label("[ РУСИФИКАТОР %s ]" % MOD_VERSION, 24, Color(1.0, 1.0, 1.0, 1.0))
+	title_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	top_hb.add_child(title_lbl)
+
+	var gver := str(ProjectSettings.get_setting("application/config/version", "1.0.2"))
+	var ver_lbl := _make_native_label("v%s" % gver, 16, Color(0.68, 0.68, 0.72, 1.0))
+	ver_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	top_hb.add_child(ver_lbl)
+
+	var sep1 := HSeparator.new()
+	sep1.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	vb.add_child(sep1)
+
+	var line1 := _make_native_label("ПЕРЕВОД АКТИВЕН  •  МУЛЬТИПЛЕЕР OK", 16, Color(0.92, 0.92, 0.94, 1.0))
+	vb.add_child(line1)
+
+	var line2 := _make_native_label("СМЕНА ЯЗЫКА: НАСТРОЙКИ ИЛИ [ F9 ]", 15, Color(0.72, 0.72, 0.76, 1.0))
+	vb.add_child(line2)
+
+	var sep2 := HSeparator.new()
+	sep2.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	vb.add_child(sep2)
+
+	var bot_hb := HBoxContainer.new()
+	bot_hb.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	vb.add_child(bot_hb)
+
+	var game_lbl := _make_native_label("STANDARD PROCEDURES", 14, Color(0.60, 0.60, 0.64, 1.0))
+	game_lbl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	bot_hb.add_child(game_lbl)
+
+	var author_lbl := _make_native_label("by %s" % MOD_AUTHOR, 17, Color(1.0, 1.0, 1.0, 1.0))
+	author_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+	bot_hb.add_child(author_lbl)
+
+	_mark_owned(_splash_layer)
+	add_child(_splash_layer)
+
+	card.modulate.a = 0.0
+	var tw := create_tween()
+	tw.set_parallel(true)
+	tw.set_trans(Tween.TRANS_EXPO).set_ease(Tween.EASE_OUT)
+	tw.tween_property(card, "offset_left", -(card_w + 22.0), 0.45)
+	tw.tween_property(card, "offset_right", -22.0, 0.45)
+	tw.tween_property(card, "modulate:a", 1.0, 0.30)
+
+	var tw2 := create_tween()
+	tw2.tween_interval(0.45)
+	tw2.tween_property(timer_bar, "anchor_right", 0.02, 5.0)
+	tw2.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_IN)
+	tw2.tween_property(card, "offset_left", 40.0, 0.38)
+	tw2.parallel().tween_property(card, "offset_right", 40.0 + card_w, 0.38)
+	tw2.parallel().tween_property(card, "modulate:a", 0.0, 0.32)
+	tw2.tween_callback(func():
+		if is_instance_valid(_splash_layer):
+			_splash_layer.queue_free()
+			_splash_layer = null
+	)
