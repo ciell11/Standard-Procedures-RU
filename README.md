@@ -1,205 +1,222 @@
-<p align="center">
-  <img src="assets/banner.png" alt="Standard Procedures — Полный русификатор v1.1.2 Stable by ciell11" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest"><img src="https://img.shields.io/badge/ВЕРСИЯ-1.1.2%20STABLE-D81C1C?style=for-the-badge" alt="Version 1.1.2 Stable"></a>
-  <img src="https://img.shields.io/badge/ИГРА-v1.0.2%20%2F%20v1.0.3-141418?style=for-the-badge" alt="Game v1.0.2 / v1.0.3">
-  <img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-100%25%20ЧИСТЫЙ-1B8A3A?style=for-the-badge" alt="Multiplayer Safe">
-  <img src="https://img.shields.io/badge/НАГРУЗКА-0.013%20МС%2FКАДР-141418?style=for-the-badge" alt="0.013 ms/frame">
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest"><img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%99&color=D81C1C" alt="Downloads"></a>
-  <a href="https://github.com/ciell11"><img src="https://img.shields.io/badge/АВТОР-ciell11-0D0D10?style=for-the-badge" alt="by ciell11"></a>
-</p>
+<a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
+  <img src="assets/banner.png" alt="Standard Procedures — Полный русификатор v1.1.2 Stable by ciell11" width="100%" />
+</a>
 
-<p align="center">
-  <b>Полный, оптимизированный и 100% безопасный для мультиплеера русификатор для <i>Standard Procedures</i> (Godot 4.8).</b><br>
-  Оригинальный <code>Standard_Procedures.pck</code> не изменяется • Установка за 1 шаг • Мгновенное переключение <code>RU ↔ EN</code> по <code>F9</code>
-</p>
+<br/><br/>
 
-<p align="center">
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip">
-    <img src="https://img.shields.io/badge/%E2%AC%87%20%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC%20v1.1.2%20STABLE%20(ZIP%2C%201.18%20MB)-D81C1C?style=for-the-badge" alt="Скачать v1.1.2 Stable">
+<p>
+  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
+    <img src="https://img.shields.io/badge/РЕЛИЗ-v1.1.2%20STABLE-DC1C22?style=for-the-badge&labelColor=0D0E12" alt="Version 1.1.2 Stable" />
+  </a>
+  <img src="https://img.shields.io/badge/ИГРА-v1.0.2%20%2F%20v1.0.3-1A1D26?style=for-the-badge&labelColor=0D0E12" alt="Game v1.0.2 / v1.0.3" />
+  <img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-100%25%20ЧИСТЫЙ-16A34A?style=for-the-badge&labelColor=0D0E12" alt="Multiplayer Safe" />
+  <img src="https://img.shields.io/badge/НАГРУЗКА-0.013%20МС%2FКАДР-0284C7?style=for-the-badge&labelColor=0D0E12" alt="0.013 ms/frame" />
+  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases">
+    <img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=DC1C22&labelColor=0D0E12" alt="Downloads" />
+  </a>
+  <a href="https://github.com/ciell11">
+    <img src="https://img.shields.io/badge/АВТОР-ciell11-111318?style=for-the-badge&labelColor=0D0E12" alt="Author ciell11" />
   </a>
 </p>
 
-<p align="center">
-  <a href="#установка">Установка</a> &nbsp;•&nbsp;
-  <a href="#скриншоты">Скриншоты</a> &nbsp;•&nbsp;
-  <a href="#возможности">Возможности</a> &nbsp;•&nbsp;
-  <a href="#производительность">FPS-тест</a> &nbsp;•&nbsp;
-  <a href="#совместимость-с-другими-модами">Другие моды</a> &nbsp;•&nbsp;
-  <a href="#исходный-код-и-сборка">Исходники</a>
+<p>
+  <a href="#установка"><b>Установка</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#скриншоты"><b>Скриншоты</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#возможности"><b>Возможности</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#производительность"><b>FPS-тест</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#совместимость"><b>Другие моды</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#исходники"><b>Исходники</b></a>
 </p>
 
----
+<br/>
 
-## Установка
+<a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip">
+  <img src="assets/design/download_cta.png" alt="Скачать Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip" width="100%" />
+</a>
 
-> [!IMPORTANT]
-> **Скачайте архив [`Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip`](https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip)** со страницы **[Releases](https://github.com/ciell11/Standard-Procedures-RU/releases/latest)**.
+<sub>
+  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">Страница релиза v1.1.2 Stable</a>
+  &nbsp;·&nbsp;
+  <a href="docs/CHANGELOG.md">История изменений</a>
+  &nbsp;·&nbsp;
+  <a href="docs/OFL_FONTS.md">Лицензии шрифтов (SIL OFL 1.1)</a>
+</sub>
 
-1. Распакуйте файл **`override.cfg`** и папку **`rus_ciell11`** прямо в корневую папку с игрой (рядом с `Standard_Procedures.exe`):
+</div>
+
+<br/>
+
+<a id="установка"></a>
+<img src="assets/design/sec_install.png" alt="01 — Установка за 1 шаг" width="100%" />
+
+<br/>
+
+<img src="assets/design/install_flow.png" alt="Схема установки за 3 шага" width="100%" />
 
 ```text
 Standard Procedures/
 ├── Standard_Procedures.exe
-├── Standard_Procedures.pck      ← остаётся на 100% оригинальным
-├── override.cfg                 ← [из архива]
-└── rus_ciell11/                 ← [из архива]
-    ├── ru_mod.gd
-    ├── ru_full.po
-    ├── dynamic_rules.json
-    └── ru_fonts.pck
+├── Standard_Procedures.pck   ← оригинал игры (остаётся 100% нетронутым)
+├── override.cfg              ← из архива
+└── rus_ciell11/              ← из архива
 ```
 
-2. Запустите игру — русификатор подключится автоматически (поддерживаются **`v1.0.2`** и **`v1.0.3`**).
-
-> **Удаление:** просто удалите `override.cfg` и папку `rus_ciell11` — игра мгновенно вернётся в исходное состояние.
-
-<a id="совместимость-с-другими-модами"></a>
+<a id="совместимость"></a>
 <details>
-<summary><b>У вас уже стоят другие моды (в папке уже есть <code>override.cfg</code>)? Нажмите сюда</b></summary>
-<br>
+<summary><b>У меня уже стоят другие моды (например <code>AutoReloadMod</code>) — окно замены <code>override.cfg</code></b></summary>
 
-Если при копировании Windows пишет, что `override.cfg` уже существует (например, у вас установлен `AutoReloadMod` или другой drag-and-drop мод):
+<br/>
 
-1. Нажмите **«Пропустить этот файл»** (папка `rus_ciell11` скопируется отдельно).
-2. Откройте ваш `override.cfg` в Блокноте и просто **допишите** строки русификатора, не удаляя чужой мод:
+Если Windows спрашивает о замене `override.cfg`, нажмите **«Пропустить»** (чтобы не стереть уже установленный мод), а затем откройте ваш `override.cfg` в Блокноте и просто допишите строку `RuMod` в секцию `[autoload]`:
 
 ```ini
 [autoload]
-
-AutoReloadMod="*res://auto_reload_mod/auto_reload_mod.gd"
+AutoReloadMod="*res://AutoReloadMod/auto_reload.gd"
 RuMod="*res://rus_ciell11/ru_mod.gd"
-
-[internationalization]
-
-locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 ```
 
-Оба мода будут работать одновременно без конфликтов.
+Оба мода работают одновременно без конфликтов.
 
 </details>
 
----
+<details>
+<summary><b>Как полностью удалить русификатор</b></summary>
 
-## Скриншоты
+<br/>
+
+Удалите папку `rus_ciell11` и уберите строку `RuMod=...` из `override.cfg` (или удалите `override.cfg`, если других модов нет). Оригинальные файлы игры не изменяются.
+
+</details>
+
+<br/>
+
+<a id="скриншоты"></a>
+<img src="assets/design/sec_gallery.png" alt="02 — Скриншоты из игры" width="100%" />
+
+<br/>
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="assets/screenshots/01_main_menu_splash.png" alt="Главное меню v1.0.3 и угловая заставка"><br>
-      <sub><b>Главное меню (v1.0.3) + фирменная угловая заставка в стиле игры</b></sub>
+    <td width="50%" align="center">
+      <a href="assets/design/frame_01_main.png">
+        <img src="assets/design/frame_01_main.png" alt="Главное меню v1.0.3 и угловая заставка" width="100%" />
+      </a>
     </td>
-    <td align="center" width="50%">
-      <img src="assets/screenshots/04_server_browser.png" alt="Поиск серверов и фильтры"><br>
-      <sub><b>Поиск серверов, режимы, карты и фильтры (SpinBox + лобби)</b></sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="assets/screenshots/02_pause_settings_ru.png" alt="Настройки в меню паузы (RU)"><br>
-      <sub><b>Настройки мода прямо в матче (Меню паузы → Настройки)</b></sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="assets/screenshots/03_pause_settings_en.png" alt="Мгновенное переключение на EN"><br>
-      <sub><b>Мгновенный возврат на оригинальный English по F9 или из Настроек</b></sub>
+    <td width="50%" align="center">
+      <a href="assets/design/frame_02_servers.png">
+        <img src="assets/design/frame_02_servers.png" alt="Поиск серверов и фильтры" width="100%" />
+      </a>
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
-      <img src="assets/screenshots/05_ingame_hud.png" alt="Интерфейс в матче и инвентарь" width="90%"><br>
-      <sub><b>В матче: HUD, подсказки клавиш, вес инвентаря (0.7кг / 20.0кг) — без мерцания и просадок FPS</b></sub>
+    <td width="50%" align="center">
+      <a href="assets/design/frame_03_pause_ru.png">
+        <img src="assets/design/frame_03_pause_ru.png" alt="Настройки в паузе (RU)" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="assets/design/frame_04_pause_en.png">
+        <img src="assets/design/frame_04_pause_en.png" alt="Переключение на English по F9" width="100%" />
+      </a>
     </td>
   </tr>
 </table>
 
----
+<div align="center">
+  <a href="assets/design/frame_05_hud.png">
+    <img src="assets/design/frame_05_hud.png" alt="Матч: HUD, подсказки и инвентарь" width="84%" />
+  </a>
+</div>
 
-## Возможности
+<br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Полная локализация (2 500+ строк)</b><br><br>
-      Переведены все меню, лобби, кастомизация, режимы, карты, оружие, снаряжение, брифинги, газета, советы, системные сообщения, попапы <code>v1.0.3</code> и 688 славянских имён/фамилий. Все 9 недостающих шрифтов заменены на <a href="docs/OFL_FONTS.md">SIL OFL-аналоги</a> с точной подгонкой пропорций.
-    </td>
-    <td width="50%" valign="top">
-      <b>100% чистый мультиплеер (Zero-Touch)</b><br><br>
-      Оригинальный <code>Standard_Procedures.pck</code> (все 1 798 сцен, 1 034 ресурса и 291 скрипт) остаётся полностью нетронутым. Не появляется метка <i>«Лобби с модами»</i>, <code>0</code> ошибок RPC, полная совместимость с игроками без мода.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <b>Нулевая нагрузка на FPS (0.013 мс/кадр)</b><br><br>
-      Динамический перевод работает через нативный C++ <code>TranslationServer</code> — никакого мерцания HUD и лишних пересчётов layout. O(1)-словари, ASCII-фильтр и кэш ускоряют перевод в <b>43 раза</b>, а 3D-объекты в бою отсекаются мгновенно.
-    </td>
-    <td width="50%" valign="top">
-      <b>Фикс русской раскладки (RU) + QoL</b><br><br>
-      Автоматическое дублирование клавиш через <code>physical_keycode</code> — управление (<code>WASD</code>, <code>R</code>, <code>F</code>, <code>Z</code>, <code>E</code>, <code>Q</code>) работает даже при активной русской раскладке. В Настройках доступны: смена языка (<b>F9</b>), Заставка, Водяной знак, Счётчик FPS и Часы.
-    </td>
-  </tr>
-</table>
+<a id="возможности"></a>
+<img src="assets/design/sec_features.png" alt="03 — Ключевые возможности" width="100%" />
 
----
+<br/>
 
-## Производительность
+<img src="assets/design/features_grid.png" alt="Сетка возможностей русификатора" width="100%" />
 
-Живой замер на карте `Firm (Practice)` со спавном игрока (`Human`), активным HUD, инвентарём и подсказками управления (`1280×720`, `Vulkan Forward+`):
+<br/>
 
-| Метрика | Ванилла (без мода) | `v1.1.1` (до оптимизации) | **`v1.1.2 Stable`** |
-| :--- | :---: | :---: | :---: |
-| **Нагрузка `RuMod._process()`** | `0.000 мс` | `~0.53 мс` спайки (10Hz) | **`0.013 мс` / кадр** |
-| **Пинг-понг перезаписи HUD (4 сек)** | `0` | `56×` на 5 элементов | **`0` (C++ `TranslationServer`)** |
-| **600 вызовов динамического перевода** | — | `8 954 мкс` (`15.0 мкс`) | **`207 мкс` (`0.34 мкс`, ×43)** |
-| **Средний FPS в матче** | `150–230 FPS` | просадки на пинг-понге | **`226 FPS` (= ванилла)** |
-| **Ошибки / предупреждения в логе** | `0` | `0` | **`0`** |
+| Элемент управления | Действие |
+| :--- | :--- |
+| <kbd>F9</kbd> | Мгновенное переключение **Русский / English** прямо во время игры или в меню (с сохранением в `user://ru_mod_settings.cfg`) |
+| **Настройки → РУСИФИКАТОР 1.1.2** | Выбор языка, **Заставка при запуске**, **Водяной знак**, **Счётчик FPS**, **Часы на экране** (работает и в паузе) |
+| **Фикс RU-раскладки** | Клавиши <kbd>R</kbd>, <kbd>F</kbd>, <kbd>Z</kbd>, <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, <kbd>E</kbd>, <kbd>Q</kbd> срабатывают автоматически, даже если осталась включена русская раскладка |
 
----
+<br/>
 
-## Исходный код и сборка
+<a id="производительность"></a>
+<img src="assets/design/sec_bench.png" alt="04 — Производительность" width="100%" />
+
+<br/>
+
+<img src="assets/design/benchmark_card.png" alt="Бенчмарк производительности v1.1.1 vs v1.1.2 Stable" width="100%" />
 
 <details>
-<summary><b>Структура репозитория и локальная сборка (для разработчиков)</b></summary>
-<br>
+<summary><b>Подробная таблица замеров (стенд Firm / Practice, Vulkan Forward+)</b></summary>
 
-Репозиторий содержит **только оригинальный код мода, переводы и инструментарий** (без файлов игры):
+<br/>
+
+| Метрика | `v1.1.1` (до патча) | `v1.1.2 Stable` | Результат |
+| :--- | :---: | :---: | :---: |
+| 600 вызовов динамического переводчика | `8 954 мкс` (`15.0 мкс/вызов`) | **`207 мкс`** (`0.34 мкс/вызов`) | **×43 быстрее** |
+| Нагрузка `RuMod._process()` | `~0.1–0.3 мс/кадр` | **`0.013 мс/кадр`** | **< 0.08% кадра 60 FPS** |
+| Пинг-понг / мерцание HUD | `56×` за 4 секунды | **`0×`** (нативный C++ `TranslationServer`) | **Полностью устранён** |
+| FPS в живом матче | просадки в бою | **1 в 1 с оригиналом (`226 FPS`)** | **0% потери FPS** |
+| Ошибки движка (`stderr` / RPC) | `0` | **`0`** | **Идеально чисто** |
+
+</details>
+
+<br/>
+
+<a id="исходники"></a>
+<img src="assets/design/sec_dev.png" alt="05 — Исходный код и сборка" width="100%" />
+
+<br/>
+
+<details>
+<summary><b>Структура репозитория и сборка ZIP из исходников</b></summary>
+
+<br/>
 
 ```text
-├── assets/                   # Баннер и живые скриншоты (v1.0.3)
-├── docs/
-│   ├── CHANGELOG.md          # Полная история версий (v1.0 → v1.1.2 Stable)
-│   └── OFL_FONTS.md          # Таблица 9 шрифтов SIL OFL 1.1 и их метрик
-├── mod/                      # Исходники Drag-and-Drop мода
-│   ├── override.cfg          # Хук Godot 4 (autoload + .po)
-│   └── rus_ciell11/
-│       ├── ru_mod.gd         # Движок локализации, UI, фикс RU-раскладки (GDScript)
-│       ├── ru_full.po        # 2 500+ статических переводов (UTF-8 gettext)
-│       └── dynamic_rules.json# O(1)-словари, префиксы, суффиксы, имена, RegEx
-├── tools/                    # Python-инструментарий для бинарников Godot 4.8
-│   ├── pck_lib.py            # Lossless парсер/сборщик Godot PCK v4
-│   ├── rsrc_lib.py           # Lossless парсер/сборщик Godot RSRC/RSCC v6
-│   ├── gdc_lib.py            # Парсер байткода GDSC v101
-│   ├── ecfg_lib.py           # Парсер project.binary (ECFG)
-│   ├── build_ru_mod_v1.py    # Генератор .po, dynamic_rules.json и .fontdata
-│   └── build_dragdrop_v112.py# Сборщик финального ZIP-релиза
-└── translations/             # Валидированные пакеты перевода (batch1..5_ru.json)
+Standard-Procedures-RU/
+├── mod/
+│   ├── override.cfg                # Конфиг автозагрузки Godot 4
+│   └── rus_ciell11/                # Автозагружаемый скрипт ru_mod.gd, перевод и 9 шрифтов SIL OFL
+├── translations/                   # Исходные JSON-словари локализации (batch1..batch5)
+├── tools/
+│   ├── build_ru_mod_v1.py          # Сборка и валидация словаря / шрифтов
+│   └── build_dragdrop_v112.py      # Упаковщик релизного ZIP-архива
+├── assets/                         # Графика досье и скриншоты игры
+└── docs/
+    ├── CHANGELOG.md                # Полная история версий
+    └── OFL_FONTS.md                # Лицензии шрифтов
 ```
 
-**Сборка из исходников** (требуется Python 3.12+, оригинальный `Standard_Procedures.pck` и 9 шрифтов SIL OFL в `work/cyr_fonts/`):
+Требуется Python 3.10+:
 
 ```bash
 python tools/build_dragdrop_v112.py
 ```
 
+Скрипт соберёт актуальный `Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip` из исходников `mod/`.
+
 </details>
 
-- **История изменений:** [docs/CHANGELOG.md](docs/CHANGELOG.md)
-- **Шрифты и лицензии:** [docs/OFL_FONTS.md](docs/OFL_FONTS.md) • [MIT License](LICENSE)
+<br/>
 
----
-
-<p align="center">
-  <sub><b>STANDARD PROCEDURES — РУСИФИКАТОР v1.1.2 STABLE</b> &nbsp;•&nbsp; Created by <a href="https://github.com/ciell11"><b>ciell11</b></a> &nbsp;•&nbsp; Желтогород, 1996</sub><br>
-  <sub><i>Standard Procedures © Hipton / Autoslug Systems. Независимая фанатская локализация; оригинальные файлы игры не распространяются.</i></sub>
-</p>
+<div align="center">
+  <a href="https://github.com/ciell11">
+    <img src="assets/design/footer_banner.png" alt="Standard Procedures — Русификатор v1.1.2 Stable by ciell11" width="100%" />
+  </a>
+</div>
