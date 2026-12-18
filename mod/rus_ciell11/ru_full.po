@@ -652,6 +652,9 @@ msgstr "Реактивный противотанковый гранатомёт
 msgid "A round is in progress. You will automatically join when the round is over. Please wait..."
 msgstr "Идёт раунд. Вы войдёте автоматически после его окончания. Подождите..."
 
+msgid "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left: %s (or sooner)"
+msgstr "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось: %s (или раньше)"
+
 msgid "A set of large gold rings. They probably aren't made of gold."
 msgstr "Набор крупных золотых перстней. Скорее всего, вовсе не из золота."
 
@@ -2545,6 +2548,9 @@ msgstr "Галовых"
 msgid "Game Mechanic Tips"
 msgstr "Подсказки по механикам"
 
+msgid "Game version mismatch.\nLobby version: %s\nYour version: %s"
+msgstr "Несовпадение версий игры.\nВерсия лобби: %s\nВаша версия: %s"
+
 msgid "Gamemode Settings -"
 msgstr "Настройки режима -"
 
@@ -3135,6 +3141,9 @@ msgstr "Джинсы (Б)"
 
 msgid "Join SMOG or Zelenomash and click “START ROUND”."
 msgstr "Выберите СМОГ или Зеленомаш и нажмите «НАЧАТЬ РАУНД»."
+
+msgid "Joining %s's lobby..."
+msgstr "Подключение к лобби %s..."
 
 msgid "Josef"
 msgstr "Йозеф"

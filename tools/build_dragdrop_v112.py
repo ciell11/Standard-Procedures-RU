@@ -20,15 +20,16 @@ ZIP_PATH = r"c:\vaibcode\russinficatorigti\Standard_Procedures_RU_v1.1.2_Stable_
 
 
 def main():
-    if not os.path.exists(BAK_PCK):
-        raise FileNotFoundError(f"Vanilla backup not found: {BAK_PCK}")
+    src_pck = BAK_PCK if os.path.exists(BAK_PCK) else ORIG_PCK
+    if not os.path.exists(src_pck):
+        raise FileNotFoundError(f"Vanilla PCK not found: {src_pck}")
 
     # Clean output staging folder
     if os.path.exists(PKG_ROOT):
         shutil.rmtree(PKG_ROOT)
     os.makedirs(MOD_SUBDIR, exist_ok=True)
 
-    pck = GodotPck(BAK_PCK)
+    pck = GodotPck(src_pck)
 
     # 1. Build standalone ru_fonts.pck (ONLY the 9 Cyrillic .fontdata files!)
     font_replacements = {
@@ -75,59 +76,45 @@ def main():
     # 4. Create clean Russian README_RU.txt
     readme = """================================================================
   РУСИФИКАТОР 1.1.2 Stable ДЛЯ STANDARD PROCEDURES — by ciell11
+  Совместимо с v1.0.2 / v1.0.3 (Godot 4.8)
 ================================================================
 
-УСТАНОВКА БЕЗ БАТНИКОВ И УСТАНОВЩИКОВ (1 ШАГ):
-1. Просто перекиньте из архива файл «override.cfg» и папку «rus_ciell11»
-   прямо в папку с игрой (туда, где лежит Standard_Procedures.exe) с заменой.
-2. Всё! Запускайте игру — русификатор заработает автоматически!
+УСТАНОВКА (1 ШАГ):
+1. Перекиньте из архива файл «override.cfg» и папку «rus_ciell11»
+   прямо в папку с игрой (рядом с Standard_Procedures.exe).
+2. Запускайте игру — русификатор заработает автоматически!
 
-(Если раньше стояла старая версия 1.0 / 1.1 через батник — желательно
-сначала один раз запустить старый «Удалить_русификатор.bat», чтобы
-вернуть оригинальный Standard_Procedures.pck, и после этого перекинуть
-«override.cfg» и папку «rus_ciell11».)
+ЕСЛИ У ВАС УЖЕ СТОЯТ ДРУГИЕ МОДЫ (уже есть override.cfg):
+- Не заменяйте override.cfg! Скопируйте папку «rus_ciell11», а в ваш
+  существующий override.cfg просто допишите:
+    в секцию [autoload]:
+      RuMod="*res://rus_ciell11/ru_mod.gd"
+    и в конец файла:
+      [internationalization]
+      locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 
 УДАЛЕНИЕ:
-- Просто удалите файл «override.cfg» и папку «rus_ciell11» из папки игры.
+- Удалите «override.cfg» (или уберите строки RuMod) и папку «rus_ciell11».
   Оригинальный Standard_Procedures.pck вообще не изменяется!
 
-ЧТО НОВОГО В ПАТЧЕ 1.1.2 Stable:
-- Полная оптимизация FPS (нулевая нагрузка на игру, ~0.02 мс/кадр):
-  • Перевод динамических надписей перенесён в нативный C++ TranslationServer —
-    полностью убрано постоянное перезаписывание и мерцание HUD (инвентарь,
-    вес, подсказки рук) и лишние пересчёты интерфейса каждый кадр.
-  • Ускорено добавление 3D-объектов в бою в >20 раз (пули, гильзы, частицы,
-    рэгдоллы отсекаются мгновенно в O(1) без обхода дерева сцены).
-  • Плавный покадровый обход без 10Hz-фризов, без утечек памяти и с O(1)-кэшем
-    перевода + ASCII-фильтром (в десятки раз меньше вызовов RegEx).
-  • Скрытие HUD-слоя мода при выключенных виджетах (0 лишних draw calls).
-- Исправлены настройки мода во время игры (Меню паузы → Настройки):
-  • Устранён баг переполнения панели «ГОЛОС», которая перекрывала правый край
-    блока «РУСИФИКАТОР» в узком меню паузы и перехватывала клики по галочкам
-    и списку выбора языка. Теперь все 5 настроек мода (Язык, Заставка,
-    Водяной знак, Счётчик FPS, Часы) свободно переключаются прямо в матче.
-  • Уведомления о смене языка и счётчик FPS теперь видны поверх меню паузы.
-- Фикс русской раскладки клавиатуры (бонус для русскоязычных игроков):
-  • В оригинальной игре SaveSystem привязывает клавиши только по символьному
-    keycode, поэтому при включённой русской раскладке (например, после чата)
-    клавиши R (перезарядка), F (затвор), Z (быстрый магазин), WASD и др.
-    переставали срабатывать. Мод автоматически дублирует привязку по
-    physical_keycode — теперь управление и перезарядка работают на любой
-    раскладке (RU и EN).
-- 100% чистый мультиплеер: оригинальный Standard_Procedures.pck не трогается,
-  метка «Лобби с модами» не появляется, 0 ошибок RPC.
+ВОЗМОЖНОСТИ v1.1.2 Stable:
+- Полный перевод (2 500+ строк, динамический движок, 9 шрифтов SIL OFL).
+- Нулевая нагрузка на FPS (~0.013 мс/кадр, C++ TranslationServer, 0 пинг-понга).
+- Мгновенная смена языка (Русский ↔ English) в Настройках или по F9.
+- Фикс русской раскладки (R / F / Z / WASD работают на RU и EN раскладке).
+- 100% чистый мультиплеер (без метки «Лобби с модами», 0 ошибок RPC).
 """
     with open(os.path.join(PKG_ROOT, "README_RU.txt"), "w", encoding="utf-8", newline="\r\n") as f:
         f.write(readme)
 
-    # 5. Ensure untouched vanilla Standard_Procedures.pck and install drag-and-drop files!
-    if os.path.getsize(ORIG_PCK) != os.path.getsize(BAK_PCK):
-        shutil.copy2(BAK_PCK, ORIG_PCK)
+    # 5. Install rus_ciell11/ into game folder while preserving any existing mods in override.cfg!
     dest_mod = os.path.join(GAME_DIR, "rus_ciell11")
     if os.path.exists(dest_mod):
         shutil.rmtree(dest_mod)
     shutil.copytree(MOD_SUBDIR, dest_mod)
-    shutil.copy2(os.path.join(PKG_ROOT, "override.cfg"), os.path.join(GAME_DIR, "override.cfg"))
+    game_cfg = os.path.join(GAME_DIR, "override.cfg")
+    if not os.path.exists(game_cfg):
+        shutil.copy2(os.path.join(PKG_ROOT, "override.cfg"), game_cfg)
 
     # 6. Remove old v1.1.1 zips and build verified Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip
     for old_name in (

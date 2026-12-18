@@ -284,6 +284,27 @@ def build_translation_assets():
     po_messages["FIRM (PRACTICE)"] = "ФИРМА (ТРЕНИР.)"
     exact_map["FIRM (PRACTICE)"] = "ФИРМА (ТРЕНИР.)"
 
+    # Extra v1.0.3 network / waitlist popup templates
+    v103_templates = [
+        (
+            "Game version mismatch.\nLobby version: %s\nYour version: %s",
+            "Несовпадение версий игры.\nВерсия лобби: %s\nВаша версия: %s",
+        ),
+        (
+            "Joining %s's lobby...",
+            "Подключение к лобби %s...",
+        ),
+        (
+            "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left: %s (or sooner)",
+            "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось: %s (или раньше)",
+        ),
+    ]
+    for en_t, ru_t in v103_templates:
+        po_messages.setdefault(en_t, ru_t)
+        rule = template_to_regex(en_t, ru_t)
+        if rule and en_t not in regex_map:
+            regex_map[en_t] = rule
+
     # Sort prefix/suffix/regex rules longest-first so specific rules always match before short ones
     prefix_rules.sort(key=lambda r: -len(r[0]))
     suffix_rules.sort(key=lambda r: -len(r[0]))
