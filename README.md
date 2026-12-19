@@ -35,13 +35,21 @@
   <a href="#исходники"><b>Исходники</b></a>
 </p>
 
+<h1>Русификатор Standard Procedures — полный перевод на русский язык</h1>
+
+<p>
+  Полная русская локализация для игры <b>Standard Procedures</b> (Godot 4) с адаптированными кириллическими шрифтами, 100% безопасным мультиплеером без метки модифицированного лобби, нулевой потерей FPS и мгновенным переключением языка по <code>F9</code>.
+</p>
+
 <br/>
 
 <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip">
-  <img src="assets/design/download_cta.png" alt="Скачать Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip" width="100%" />
+  <img src="assets/design/download_cta.png" alt="Скачать русификатор Standard Procedures v1.1.2 Stable by ciell11 (ZIP)" width="100%" />
 </a>
 
 <sub>
+  <a href="https://ciell11.github.io/Standard-Procedures-RU/">Веб-страница проекта</a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">Страница релиза v1.1.2 Stable</a>
   &nbsp;·&nbsp;
   <a href="docs/CHANGELOG.md">История изменений</a>
@@ -210,6 +218,22 @@ python tools/build_dragdrop_v112.py
 ```
 
 Скрипт соберёт актуальный `Standard_Procedures_RU_v1.1.2_Stable_by_ciell11.zip` из исходников `mod/`.
+
+</details>
+
+<details>
+<summary><b>Частые вопросы (FAQ) — мультиплеер, версии игры, раскладка</b></summary>
+
+<br/>
+
+- **Работает ли русификатор Standard Procedures в мультиплеере?**  
+  Да, на 100%. Оригинальный `Standard_Procedures.pck` вообще не изменяется, сетевые RPC не затрагиваются, лобби не помечается как модифицированное — можно свободно играть на любых серверах и с друзьями без мода.
+- **Какие версии Standard Procedures поддерживаются?**  
+  Проверено и стабильно работает на версиях `v1.0.2`, `v1.0.3` и `v1.0.5` (Godot 4.8).
+- **Как скачать и установить русский язык в Standard Procedures?**  
+  Нажмите кнопку скачивания ZIP выше и распакуйте `override.cfg` и папку `rus_ciell11` в корневую папку игры рядом с `Standard_Procedures.exe`.
+- **Как переключить язык обратно на английский?**  
+  Нажмите `F9` в любой момент или выберите *English* в меню **Настройки → РУСИФИКАТОР 1.1.2**.
 
 </details>
 

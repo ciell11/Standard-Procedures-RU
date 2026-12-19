@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ciell11.github.io/Standard-Procedures-RU/sitemap.xml
