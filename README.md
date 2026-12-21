@@ -24,13 +24,15 @@
 <p>
   <a href="#установка"><b>Установка</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#эксклюзивы"><b>Эксклюзивы v1.2</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#сравнение"><b>Сравнение</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#скриншоты"><b>Скриншоты</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#возможности"><b>Возможности</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#производительность"><b>FPS-тест</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="#совместимость"><b>Другие моды</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#исходники"><b>Исходники</b></a>
 </p>
@@ -108,8 +110,26 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 
 <br/>
 
+<a id="эксклюзивы"></a>
+<img src="assets/design/sec_showcase.png" alt="02 — Эксклюзивы v1.2.0 Stable" width="100%" />
+
+<br/>
+
+<img src="assets/design/f10_showcase.png" alt="Эксклюзивные функции v1.2.0: Памятка F10, смена языка F9, индикатор раскладки и Быстрый запуск" width="100%" />
+
+<br/>
+
+<a id="сравнение"></a>
+<img src="assets/design/sec_compare.png" alt="03 — Почему именно этот русификатор" width="100%" />
+
+<br/>
+
+<img src="assets/design/comparison_card.png" alt="Сравнение обычных русификаторов и Русификатора v1.2.0 by ciell11" width="100%" />
+
+<br/>
+
 <a id="скриншоты"></a>
-<img src="assets/design/sec_gallery.png" alt="02 — Скриншоты из игры v1.0.6" width="100%" />
+<img src="assets/design/sec_gallery.png" alt="04 — Скриншоты из игры v1.0.6" width="100%" />
 
 <br/>
 
