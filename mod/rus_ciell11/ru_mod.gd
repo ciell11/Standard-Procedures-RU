@@ -96,6 +96,8 @@ var _guide_layer: CanvasLayer = null
 var _guide_open: bool = false
 var _guide_tab: int = 0
 var _guide_prev_mouse_mode: int = Input.MOUSE_MODE_VISIBLE
+var _guide_override_human: Node = null
+var _guide_prev_free_mouse: bool = false
 var _guide_refs: Dictionary = {}
 
 func _init() -> void:
@@ -118,6 +120,7 @@ func _init() -> void:
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
+	process_priority = 100
 	_primary_theme = ResourceLoader.load("res://assets/theme/primary_theme.tres")
 	_load_config()
 	_load_rules()
@@ -679,6 +682,10 @@ func _track_node(node: Node, kind: int) -> void:
 		_check_tracked_index(idx)
 
 func _process(delta: float) -> void:
+	# Keep mouse cleanly unlocked every frame while F10 Tactical Guide is open (works in match, spectator & menu!)
+	if _guide_open:
+		_apply_guide_mouse_free()
+
 	# 0. Optional Fast Startup (Skip Intro): waits for 78/78 preload, then cleanly calls boot_canvas.end()!
 	if skip_intro and not _intro_skipped:
 		var main_n := get_tree().root.get_node_or_null("main")
@@ -1603,14 +1610,51 @@ func _toggle_guide_overlay() -> void:
 	else:
 		_open_guide_overlay()
 
+func _get_local_human_for_mouse() -> Node:
+	var gl := get_tree().root.get_node_or_null("Globals")
+	if gl == null:
+		return null
+	var lp: Variant = gl.get("local_player")
+	if lp != null and is_instance_valid(lp):
+		var av: Variant = lp.get("active_avatar")
+		if av != null and is_instance_valid(av) and ("free_mouse_override" in av):
+			return av as Node
+	if gl.has_method("get_human_by_id"):
+		var net := get_tree().root.get_node_or_null("Network")
+		if net != null:
+			var sid: Variant = net.get("steam_id")
+			if sid != null:
+				var h: Variant = gl.call("get_human_by_id", sid)
+				if h != null and is_instance_valid(h) and ("free_mouse_override" in h):
+					return h as Node
+	return null
+
+func _apply_guide_mouse_free() -> void:
+	var h := _get_local_human_for_mouse()
+	if h != _guide_override_human:
+		if _guide_override_human != null and is_instance_valid(_guide_override_human):
+			_guide_override_human.set("free_mouse_override", _guide_prev_free_mouse)
+		_guide_override_human = h
+		if h != null:
+			_guide_prev_free_mouse = bool(h.get("free_mouse_override"))
+	if _guide_override_human != null and is_instance_valid(_guide_override_human):
+		if not bool(_guide_override_human.get("free_mouse_override")):
+			_guide_override_human.set("free_mouse_override", true)
+	if Input.mouse_mode != Input.MOUSE_MODE_VISIBLE:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
 func _open_guide_overlay() -> void:
 	if _guide_layer == null or not is_instance_valid(_guide_layer):
 		_build_guide_overlay()
 	if not _guide_open:
 		_guide_prev_mouse_mode = Input.mouse_mode
+		_guide_override_human = null
+		_guide_prev_free_mouse = false
 		_guide_open = true
-		if _guide_prev_mouse_mode == Input.MOUSE_MODE_CAPTURED:
-			Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	var vp := get_viewport()
+	if vp != null:
+		vp.gui_release_focus()
+	_apply_guide_mouse_free()
 	_guide_layer.visible = true
 	_refresh_guide_content()
 
@@ -1620,6 +1664,9 @@ func _close_guide_overlay() -> void:
 	_guide_open = false
 	if _guide_layer != null and is_instance_valid(_guide_layer):
 		_guide_layer.visible = false
+	if _guide_override_human != null and is_instance_valid(_guide_override_human):
+		_guide_override_human.set("free_mouse_override", _guide_prev_free_mouse)
+	_guide_override_human = null
 	if _guide_prev_mouse_mode == Input.MOUSE_MODE_CAPTURED:
 		Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
