@@ -247,8 +247,14 @@ msgstr "50Р"
 msgid "6B6-2"
 msgstr "6Б6-2"
 
+msgid "6B6-2 (NO VISOR)"
+msgstr "6Б6-2 (БЕЗ ЗАБРАЛА)"
+
 msgid "6b6-2"
 msgstr "6Б6-2"
+
+msgid "6b6-2 (No Visor)"
+msgstr "6Б6-2 (без забрала)"
 
 msgid "7.62 CARTRIDGES"
 msgstr "ПАТРОНЫ 7.62"
@@ -651,6 +657,9 @@ msgstr "Реактивный противотанковый гранатомёт
 
 msgid "A round is in progress. You will automatically join when the round is over. Please wait..."
 msgstr "Идёт раунд. Вы войдёте автоматически после его окончания. Подождите..."
+
+msgid "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left ~%ss"
+msgstr "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось ~%s сек."
 
 msgid "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left: %s (or sooner)"
 msgstr "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось: %s (или раньше)"
@@ -1108,8 +1117,14 @@ msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ ШТУРМОВЫХ ГРУПП
 msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT IS EQUIPPED WITH A SLOTTED STEEL VISOR."
 msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ОСНАЩЁН СТАЛЬНЫМ ЗАБРАЛОМ СО СМОТРОВОЙ ЩЕЛЬЮ."
 
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT WEIGHS OVER 4 KILOGRAMS."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЕСИТ БОЛЕЕ 4 КИЛОГРАММОВ."
+
 msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT'S RATED TO STOP PISTOL CARTRIDGES. THE VISOR WAS REMOVED FOR COMFORT."
 msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЫДЕРЖИВАЕТ ПИСТОЛЕТНЫЕ ПУЛИ. ЗАБРАЛО СНЯТО РАДИ УДОБСТВА."
+
+msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT'S RATED TO STOP PISTOL CARTRIDGES. THE VISOR WAS REMOVED."
+msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ДЕРЖИТ ПИСТОЛЕТНЫЕ ПАТРОНЫ. ЗАБРАЛО СНЯТО."
 
 msgid "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. SINCE IT WEIGHS OVER 4 KILOGRAMS, IT'S NOT RECOMMENDED TO WEAR IT FOR EXTENDED PERIODS."
 msgstr "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЕСИТ БОЛЕЕ 4 КИЛОГРАММОВ, ПОЭТОМУ ДОЛГО НОСИТЬ ЕГО НЕ РЕКОМЕНДУЕТСЯ."
@@ -1243,8 +1258,14 @@ msgstr "Стальной бронешлем для штурмовых групп
 msgid "Ballistic steel helmet designed for special police forces. It is equipped with a slotted steel visor."
 msgstr "Стальной бронешлем для спецподразделений милиции. Оснащён стальным забралом со смотровой щелью."
 
+msgid "Ballistic steel helmet designed for special police forces. It weighs over 4 kilograms."
+msgstr "Стальной бронешлем для спецподразделений милиции. Весит более 4 килограммов."
+
 msgid "Ballistic steel helmet designed for special police forces. It's rated to stop pistol cartridges. The visor was removed for comfort."
 msgstr "Стальной бронешлем для спецподразделений милиции. Выдерживает пистолетные пули. Забрало снято ради удобства."
+
+msgid "Ballistic steel helmet designed for special police forces. It's rated to stop pistol cartridges. The visor was removed."
+msgstr "Стальной бронешлем для спецподразделений милиции. Держит пистолетные патроны. Забрало снято."
 
 msgid "Ballistic steel helmet designed for special police forces. Since it weighs over 4 kilograms, it's not recommended to wear it for extended periods."
 msgstr "Стальной бронешлем для спецподразделений милиции. Весит более 4 килограммов, поэтому долго носить его не рекомендуется."
@@ -1302,6 +1323,9 @@ msgstr "Бартосяк"
 
 msgid "Baryshev"
 msgstr "Барышев"
+
+msgid "Beginner Friendly"
+msgstr "Для новичков"
 
 msgid "Belic"
 msgstr "Белич"
@@ -1617,6 +1641,9 @@ msgstr "Обычный рабочий молоток."
 
 msgid "Compact submachine gun issued to patrol police."
 msgstr "Компактный пистолет-пулемёт патрульной милиции."
+
+msgid "Competitive"
+msgstr "Соревновательный"
 
 msgid "Concealable submachine gun designed for police units."
 msgstr "Пистолет-пулемёт скрытого ношения для милиции."
@@ -2107,6 +2134,9 @@ msgstr "Обменяйте эту сумку на заложника. Осмот
 msgid "Experiment and learn the ropes."
 msgstr "Поэкспериментируйте и освойтесь с механиками."
 
+msgid "Experts Only"
+msgstr "Только опытные"
+
 msgid "Eye color"
 msgstr "Цвет глаз"
 
@@ -2331,6 +2361,12 @@ msgstr "Филатов"
 
 msgid "Filip"
 msgstr "Филипп"
+
+msgid "Filter by mode..."
+msgstr "Фильтр по режиму..."
+
+msgid "Filter by tags..."
+msgstr "Фильтр по тегам..."
 
 msgid "Firm"
 msgstr "Фирма"
@@ -3775,11 +3811,20 @@ msgstr "МАРОВИЧ"
 msgid "MARTIN"
 msgstr "МАРТИН"
 
+msgid "MASKA-1"
+msgstr "МАСКА-1"
+
+msgid "MASKA-1 "
+msgstr "МАСКА-1"
+
 msgid "MASKA-1 (A)"
 msgstr "МАСКА-1 (А)"
 
 msgid "MASKA-1 (B)"
 msgstr "МАСКА-1 (Б)"
+
+msgid "MASKA-1 (NO VISOR)"
+msgstr "МАСКА-1 (БЕЗ ЗАБРАЛА)"
 
 msgid "MASKA-1SCH"
 msgstr "МАСКА-1Щ"
@@ -3940,11 +3985,20 @@ msgstr "Марович"
 msgid "Martin"
 msgstr "Мартин"
 
+msgid "Maska-1"
+msgstr "Маска-1"
+
+msgid "Maska-1 "
+msgstr "Маска-1"
+
 msgid "Maska-1 (A)"
 msgstr "Маска-1 (А)"
 
 msgid "Maska-1 (B)"
 msgstr "Маска-1 (Б)"
+
+msgid "Maska-1 (No Visor)"
+msgstr "Маска-1 (без забрала)"
 
 msgid "Maska-1SCh"
 msgstr "Маска-1Щ"
@@ -3999,6 +4053,9 @@ msgstr "Слесарь"
 
 msgid "Metro train stalled, passengers trapped for hours"
 msgstr "Поезд метро застрял, пассажиры просидели в тоннеле часами"
+
+msgid "Microphone Required"
+msgstr "Нужен микрофон"
 
 msgid "Migunov"
 msgstr "Мигунов"
@@ -4594,6 +4651,9 @@ msgstr "ЗАКРЫТЫЕ ТЕСТЕРЫ"
 msgid "PROFESSOR"
 msgstr "ПРОФЕССОР"
 
+msgid "PROFILE"
+msgstr "ПРОФИЛЬ"
+
 msgid "PROFIT"
 msgstr "ПРИБЫЛЬ"
 
@@ -4752,6 +4812,9 @@ msgstr "Осн. действие (прав. рука)"
 
 msgid "Professor"
 msgstr "Профессор"
+
+msgid "Profile"
+msgstr "Профиль"
 
 msgid "Programming, Design, Music"
 msgstr "Программирование, дизайн, музыка"
@@ -4989,6 +5052,9 @@ msgstr "Родмер"
 
 msgid "Roleder"
 msgstr "Роледер"
+
+msgid "Roleplay Encouraged"
+msgstr "Приветствуется RP"
 
 msgid "Roman"
 msgstr "Роман"
@@ -5505,6 +5571,9 @@ msgstr "Выбрать режим"
 
 msgid "Select Level"
 msgstr "Выберите уровень"
+
+msgid "Select Tags..."
+msgstr "Выбрать теги..."
 
 msgid "Selected spots for food and beverage"
 msgstr "Лучшие места, где поесть и выпить"
@@ -6216,6 +6285,9 @@ msgstr "Трефны"
 
 msgid "True"
 msgstr "Вкл."
+
+msgid "Trying to reconnect to %s..."
+msgstr "Попытка переподключения к %s..."
 
 msgid "Tsoi"
 msgstr "Цой"

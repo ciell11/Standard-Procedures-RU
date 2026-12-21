@@ -284,7 +284,36 @@ def build_translation_assets():
     po_messages["FIRM (PRACTICE)"] = "ФИРМА (ТРЕНИР.)"
     exact_map["FIRM (PRACTICE)"] = "ФИРМА (ТРЕНИР.)"
 
-    # Extra v1.0.3 network / waitlist popup templates
+    # Extra v1.0.5 / v1.0.6 static UI, lobby filters, tags, profile button, and updated helmets
+    v106_static = {
+        "Filter by mode...": "Фильтр по режиму...",
+        "Filter by tags...": "Фильтр по тегам...",
+        "Select Tags...": "Выбрать теги...",
+        "Roleplay Encouraged": "Приветствуется RP",
+        "Competitive": "Соревновательный",
+        "Beginner Friendly": "Для новичков",
+        "Experts Only": "Только опытные",
+        "Microphone Required": "Нужен микрофон",
+        "PROFILE": "ПРОФИЛЬ",
+        "Profile": "Профиль",
+        "6b6-2 (No Visor)": "6Б6-2 (без забрала)",
+        "6B6-2 (NO VISOR)": "6Б6-2 (БЕЗ ЗАБРАЛА)",
+        "Maska-1 ": "Маска-1",
+        "Maska-1": "Маска-1",
+        "MASKA-1 ": "МАСКА-1",
+        "MASKA-1": "МАСКА-1",
+        "Maska-1 (No Visor)": "Маска-1 (без забрала)",
+        "MASKA-1 (NO VISOR)": "МАСКА-1 (БЕЗ ЗАБРАЛА)",
+        "Ballistic steel helmet designed for special police forces. It weighs over 4 kilograms.": "Стальной бронешлем для спецподразделений милиции. Весит более 4 килограммов.",
+        "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT WEIGHS OVER 4 KILOGRAMS.": "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЕСИТ БОЛЕЕ 4 КИЛОГРАММОВ.",
+        "Ballistic steel helmet designed for special police forces. It's rated to stop pistol cartridges. The visor was removed.": "Стальной бронешлем для спецподразделений милиции. Держит пистолетные патроны. Забрало снято.",
+        "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT'S RATED TO STOP PISTOL CARTRIDGES. THE VISOR WAS REMOVED.": "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ДЕРЖИТ ПИСТОЛЕТНЫЕ ПАТРОНЫ. ЗАБРАЛО СНЯТО.",
+    }
+    for k, v in v106_static.items():
+        po_messages[k] = v
+        exact_map[k] = v
+
+    # Extra v1.0.3 / v1.0.5 / v1.0.6 network & waitlist popup templates
     v103_templates = [
         (
             "Game version mismatch.\nLobby version: %s\nYour version: %s",
@@ -295,8 +324,16 @@ def build_translation_assets():
             "Подключение к лобби %s...",
         ),
         (
+            "Trying to reconnect to %s...",
+            "Попытка переподключения к %s...",
+        ),
+        (
             "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left: %s (or sooner)",
             "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось: %s (или раньше)",
+        ),
+        (
+            "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left ~%ss",
+            "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось ~%s сек.",
         ),
     ]
     for en_t, ru_t in v103_templates:
