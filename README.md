@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
-  <img src="assets/banner.png" alt="Русификатор Standard Procedures v1.2.0 Stable by ciell11" width="100%" />
+  <img src="assets/banner.png" alt="Русификатор Standard Procedures v1.2.1 Stable by ciell11" width="100%" />
 </a>
 
 <br/><br/>
 
 <p>
   <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
-    <img src="https://img.shields.io/badge/РЕЛИЗ-v1.2.0%20STABLE-DC1C22?style=for-the-badge&labelColor=0D0E12" alt="Version 1.2.0 Stable" />
+    <img src="https://img.shields.io/badge/РЕЛИЗ-v1.2.1%20STABLE-DC1C22?style=for-the-badge&labelColor=0D0E12" alt="Version 1.2.1 Stable" />
   </a>
   <img src="https://img.shields.io/badge/ИГРА-v1.0.2%20–%20v1.0.6-1A1D26?style=for-the-badge&labelColor=0D0E12" alt="Game v1.0.2 - v1.0.6" />
   <img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-100%25%20ЧИСТЫЙ-16A34A?style=for-the-badge&labelColor=0D0E12" alt="Multiplayer Safe" />
@@ -24,13 +24,13 @@
 <p>
   <a href="#установка"><b>Установка</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="#эксклюзивы"><b>Эксклюзивы v1.2</b></a>
+  <a href="#значки"><b>Значки v1.2.1</b></a>
+  &nbsp;&nbsp;•&nbsp;&nbsp;
+  <a href="#утилиты"><b>Памятка F10</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#сравнение"><b>Сравнение</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#скриншоты"><b>Скриншоты</b></a>
-  &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="#возможности"><b>Возможности</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#производительность"><b>FPS-тест</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -40,21 +40,21 @@
 <h1>Русификатор Standard Procedures — полный перевод на русский язык</h1>
 
 <p>
-  Полная русская локализация для игры <b>Standard Procedures</b> (<code>v1.0.2 – v1.0.6</code>, Godot 4.8) с <b>9 адаптированными кириллическими шрифтами</b>, встроенной <b>Памяткой оперативника (<code>F10</code>)</b>, 100% чистым мультиплеером, нулевой потерей FPS (<code>0.012 мс/кадр</code>), индикатором раскладки <code>КЛАВ: RU/EN</code> и мгновенной сменой языка по <code>F9</code>.
+  Полный перевод <b>Standard Procedures</b> (<code>v1.0.2 – v1.0.6</code>, Godot 4.8): <b>2 524 строки</b>, <b>9 кириллических шрифтов</b> в стиле игры, <b>фракционные значки игроков с модом</b> (Лобби / ЗЕЛЕНОМАШ / СМОГ), встроенная <b>Памятка оперативника (<code>F10</code>)</b>, переключение языка по <code>F9</code>, авто-фикс русской раскладки и нулевая потеря FPS (<code>0.012 мс/кадр</code>).
 </p>
 
 <br/>
 
-<a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.2.0_Stable_by_ciell11.zip">
-  <img src="assets/design/download_cta.png" alt="Скачать русификатор Standard Procedures v1.2.0 Stable by ciell11 (ZIP)" width="100%" />
+<a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.2.1_Stable_by_ciell11.zip">
+  <img src="assets/design/download_cta.png" alt="Скачать русификатор Standard Procedures v1.2.1 Stable by ciell11 (ZIP)" width="100%" />
 </a>
 
 <sub>
-  <a href="https://ciell11.github.io/Standard-Procedures-RU/">Веб-страница проекта</a>
+  <a href="https://ciell11.github.io/Standard-Procedures-RU/">Сайт проекта</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">Страница релиза v1.2.0 Stable</a>
+  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">Релиз v1.2.1 Stable</a>
   &nbsp;·&nbsp;
-  <a href="docs/CHANGELOG.md">История изменений</a>
+  <a href="docs/CHANGELOG.md">История версий</a>
   &nbsp;·&nbsp;
   <a href="docs/OFL_FONTS.md">Лицензии шрифтов (SIL OFL 1.1)</a>
 </sub>
@@ -75,16 +75,16 @@ Standard Procedures/
 ├── Standard_Procedures.exe
 ├── Standard_Procedures.pck   ← оригинал игры (остаётся 100% нетронутым)
 ├── override.cfg              ← из архива
-└── rus_ciell11/              ← из архива
+└── rus_ciell11/              ← из архива (скрипт, перевод, 9 шрифтов и значки)
 ```
 
 <a id="совместимость"></a>
 <details>
-<summary><b>У меня уже стоят другие моды (например <code>AutoReloadMod</code>) — окно замены <code>override.cfg</code></b></summary>
+<summary><b>Уже стоят другие моды (например <code>AutoReloadMod</code>) — окно замены <code>override.cfg</code></b></summary>
 
 <br/>
 
-Если Windows спрашивает о замене `override.cfg`, нажмите **«Пропустить»** (чтобы не стереть уже установленный мод), а затем откройте ваш `override.cfg` в Блокноте и просто допишите `RuMod` в секцию `[autoload]` и секцию `[internationalization]` в конец файла:
+Если Windows просит заменить `override.cfg`, нажмите **«Пропустить»**, чтобы не затереть другой мод. Затем откройте `override.cfg` в Блокноте и допишите строку `RuMod` в `[autoload]` и секцию `[internationalization]` в конец:
 
 ```ini
 [autoload]
@@ -95,7 +95,7 @@ RuMod="*res://rus_ciell11/ru_mod.gd"
 locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 ```
 
-Оба мода работают одновременно без конфликтов.
+Моды работают вместе без конфликтов.
 
 </details>
 
@@ -104,32 +104,52 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 
 <br/>
 
-Удалите папку `rus_ciell11` и уберите строку `RuMod=...` из `override.cfg` (или удалите `override.cfg`, если других модов нет). Оригинальные файлы игры не изменяются.
+Удалите папку `rus_ciell11` и уберите строку `RuMod=...` из `override.cfg` (или удалите `override.cfg`, если других модов нет). Оригинальные файлы игры не затрагиваются.
 
 </details>
 
 <br/>
 
-<a id="эксклюзивы"></a>
-<img src="assets/design/sec_showcase.png" alt="02 — Эксклюзивы v1.2.0 Stable" width="100%" />
+<a id="значки"></a>
+<img src="assets/design/sec_emblems.png" alt="02 — Значки мода в лобби и матче (v1.2.1)" width="100%" />
 
 <br/>
 
-<img src="assets/design/f10_showcase.png" alt="Эксклюзивные функции v1.2.0: Памятка F10, смена языка F9, индикатор раскладки и Быстрый запуск" width="100%" />
+<img src="assets/design/emblems_showcase.png" alt="Фракционные значки игроков с русификатором v1.2.1: Лобби, ЗЕЛЕНОМАШ, СМОГ и итоги матча" width="100%" />
+
+<details>
+<summary><b>Как работают значки в мультиплеере (без метки «Лобби с модами»)</b></summary>
+
+<br/>
+
+- Синхронизация идёт через стандартные метаданные участника Steam-лобби (`Steam.setLobbyMemberData`), без сетевых RPC и без изменения `SP_modded`.
+- Игроки с `v1.2.1+` автоматически видят друг у друга значок русификатора (`[РУ]`, у автора — `[11]`), форма значка подстраивается под сторону: **скобки** в лобби и у наблюдателей, **круг** у ЗЕЛЕНОМАШ, **щит** у СМОГ.
+- Игроки без мода не видят никаких значков и не получают ошибок. Значок остаётся виден даже если переключить язык игры на English (`F9`), и в любой момент отключается тумблером **«Значок мода в лобби»** в *Настройки → Геймплей*.
+
+</details>
+
+<br/>
+
+<a id="утилиты"></a>
+<img src="assets/design/sec_showcase.png" alt="03 — Утилиты и Памятка F10" width="100%" />
+
+<br/>
+
+<img src="assets/design/f10_showcase.png" alt="Памятка оперативника F10 со свободным курсором, смена языка F9, индикатор раскладки и Быстрый запуск" width="100%" />
 
 <br/>
 
 <a id="сравнение"></a>
-<img src="assets/design/sec_compare.png" alt="03 — Почему именно этот русификатор" width="100%" />
+<img src="assets/design/sec_compare.png" alt="04 — Почему именно этот мод" width="100%" />
 
 <br/>
 
-<img src="assets/design/comparison_card.png" alt="Сравнение обычных русификаторов и Русификатора v1.2.0 by ciell11" width="100%" />
+<img src="assets/design/comparison_card.png" alt="Сравнение обычных русификаторов и Русификатора v1.2.1 by ciell11" width="100%" />
 
 <br/>
 
 <a id="скриншоты"></a>
-<img src="assets/design/sec_gallery.png" alt="04 — Скриншоты из игры v1.0.6" width="100%" />
+<img src="assets/design/sec_gallery.png" alt="05 — Галерея из игры v1.0.6" width="100%" />
 
 <br/>
 
@@ -137,7 +157,7 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
   <tr>
     <td width="50%" align="center">
       <a href="assets/design/frame_01_main.png">
-        <img src="assets/design/frame_01_main.png" alt="Главное меню Standard Procedures v1.0.6 и заставка v1.2.0" width="100%" />
+        <img src="assets/design/frame_01_main.png" alt="Главное меню Standard Procedures v1.0.6 и плашка мода" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
@@ -149,7 +169,7 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
   <tr>
     <td width="50%" align="center">
       <a href="assets/design/frame_03_pause_ru.png">
-        <img src="assets/design/frame_03_pause_ru.png" alt="Настройки и утилиты мода v1.2.0 на русском" width="100%" />
+        <img src="assets/design/frame_03_pause_ru.png" alt="Настройки и утилиты мода в меню паузы" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
@@ -160,8 +180,8 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="assets/design/frame_04_pause_en.png">
-        <img src="assets/design/frame_04_pause_en.png" alt="Мгновенное переключение на English по F9" width="100%" />
+      <a href="assets/design/frame_07_emblems.png">
+        <img src="assets/design/frame_07_emblems.png" alt="Фракционный значок СМОГ и раскрытая карточка игрока в матче" width="100%" />
       </a>
     </td>
     <td width="50%" align="center">
@@ -175,37 +195,37 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 <br/>
 
 <a id="возможности"></a>
-<img src="assets/design/sec_features.png" alt="03 — Ключевые возможности v1.2.0" width="100%" />
+<img src="assets/design/sec_features.png" alt="06 — Ключевые возможности" width="100%" />
 
 <br/>
 
-<img src="assets/design/features_grid.png" alt="Сетка возможностей русификатора v1.2.0" width="100%" />
+<img src="assets/design/features_grid.png" alt="Сетка возможностей русификатора v1.2.1" width="100%" />
 
 <br/>
 
 | Элемент управления | Действие |
 | :--- | :--- |
 | <kbd>F9</kbd> | Мгновенное переключение **Русский / English** прямо в матче или меню без перезапуска |
-| <kbd>F10</kbd> | Открыть / закрыть встроенную **«Памятку оперативника»** (ручная перезарядка, кошелёк/документы, роли, клавиши) |
-| **Настройки → ВИДЕО** | Выбор языка, **Заставка при запуске**, **Водяной знак в игре**, **Счётчик FPS**, **Часы на экране** |
-| **Настройки → ГЕЙМПЛЕЙ** | **Индикатор раскладки `КЛАВ: RU/EN`**, **Быстрый запуск (без интро)** и кнопка открытия **Памятки** |
-| **Авто-фикс RU-раскладки** | Клавиши <kbd>R</kbd>, <kbd>F</kbd>, <kbd>Z</kbd>, <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, <kbd>E</kbd>, <kbd>Q</kbd> срабатывают автоматически даже после русского чата |
+| <kbd>F10</kbd> | Встроенная **«Памятка оперативника»** (перезарядка, кошелёк/документы, роли, клавиши) — курсор мыши разблокируется автоматически |
+| **Настройки → ВИДЕО** | Выбор языка, **Плашка при запуске**, **Водяной знак в игре**, **Счётчик FPS**, **Часы на экране** |
+| **Настройки → ГЕЙМПЛЕЙ** | **Значок мода в лобби**, **Индикатор раскладки `КЛАВ: RU/EN`**, **Быстрый запуск (без интро)** и кнопка открытия **Памятки** |
+| **Авто-фикс RU-раскладки** | Клавиши <kbd>R</kbd>, <kbd>F</kbd>, <kbd>Z</kbd>, <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, <kbd>E</kbd>, <kbd>Q</kbd> работают даже при включённой русской раскладке |
 
 <br/>
 
 <a id="производительность"></a>
-<img src="assets/design/sec_bench.png" alt="04 — Производительность" width="100%" />
+<img src="assets/design/sec_bench.png" alt="07 — Тест производительности" width="100%" />
 
 <br/>
 
-<img src="assets/design/benchmark_card.png" alt="Бенчмарк производительности v1.2.0 Stable на Standard Procedures v1.0.6" width="100%" />
+<img src="assets/design/benchmark_card.png" alt="Бенчмарк производительности v1.2.1 Stable на Standard Procedures v1.0.6" width="100%" />
 
 <details>
 <summary><b>Подробная таблица замеров (живой стенд Standard Procedures v1.0.6, Vulkan Forward+)</b></summary>
 
 <br/>
 
-| Метрика | `v1.1.1` (до оптимизации) | `v1.2.0 Stable` (`v1.0.6`) | Результат |
+| Метрика | `v1.1.1` (до оптимизации) | `v1.2.1 Stable` (`v1.0.6`) | Результат |
 | :--- | :---: | :---: | :---: |
 | Нагрузка `RuMod._process()` | `~0.1–0.3 мс/кадр` | **`0.012 мс/кадр`** | **< 0.07% кадра 60 FPS** |
 | 600 вызовов динамического переводчика | `8 954 мкс` (`15.0 мкс/вызов`) | **`242 мкс`** (`0.40 мкс/вызов`) | **×37+ быстрее** |
@@ -218,7 +238,7 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 <br/>
 
 <a id="исходники"></a>
-<img src="assets/design/sec_dev.png" alt="05 — Исходный код и сборка" width="100%" />
+<img src="assets/design/sec_dev.png" alt="08 — Архитектура и сборка" width="100%" />
 
 <br/>
 
@@ -230,42 +250,46 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 ```text
 Standard-Procedures-RU/
 ├── mod/
-│   ├── override.cfg                # Конфиг автозагрузки Godot 4
-│   └── rus_ciell11/                # Автозагружаемый скрипт ru_mod.gd, перевод и 9 шрифтов SIL OFL
-├── translations/                   # Исходные JSON-словари локализации (batch1..batch5)
+│   ├── override.cfg                # Конфиг автозагрузки Godot 4 (UTF-8 без BOM)
+│   └── rus_ciell11/
+│       ├── ru_mod.gd               # Основной скрипт локализации, утилит и значков
+│       ├── ru_full.po              # Словарь (2 524 строки)
+│       ├── dynamic_rules.json      # Правила динамического перевода
+│       └── emblems/                # 6 фракционных эмблем 48×48 PNG (Лобби / ЗМ / СМОГ)
+├── translations/                   # Исходные JSON-словари (batch1..batch5)
 ├── tools/
-│   ├── build_ru_mod_v1.py          # Сборка и валидация словаря / шрифтов
-│   └── build_dragdrop_v120.py      # Упаковщик релизного ZIP-архива v1.2.0
+│   ├── build_ru_mod_v1.py          # Сборка словаря и патч 9 кириллических шрифтов
+│   └── build_dragdrop_v121.py      # Упаковщик релизного ZIP v1.2.1
 ├── assets/                         # Графика досье и живые скриншоты игры v1.0.6
 └── docs/
     ├── index.html                  # Лендинг на GitHub Pages
-    ├── CHANGELOG.md                # Полная история версий
+    ├── CHANGELOG.md                # История версий
     └── OFL_FONTS.md                # Лицензии шрифтов
 ```
 
 Требуется Python 3.10+:
 
 ```bash
-python tools/build_dragdrop_v120.py
+python tools/build_dragdrop_v121.py
 ```
 
-Скрипт соберёт актуальный `Standard_Procedures_RU_v1.2.0_Stable_by_ciell11.zip` из исходников.
+Скрипт соберёт `Standard_Procedures_RU_v1.2.1_Stable_by_ciell11.zip` из исходников.
 
 </details>
 
 <details>
-<summary><b>Частые вопросы (FAQ) — мультиплеер, версии игры, раскладка</b></summary>
+<summary><b>Частые вопросы (FAQ) — мультиплеер, значки, версии игры</b></summary>
 
 <br/>
 
-- **Работает ли русификатор Standard Procedures в мультиплеере?**  
-  Да, на 100%. Оригинальный `Standard_Procedures.pck` вообще не изменяется, сетевые RPC не затрагиваются, лобби не помечается как модифицированное — можно свободно играть на любых серверах и с друзьями без мода.
+- **Работает ли русификатор в мультиплеере?**  
+  Да, на 100%. Оригинальный `Standard_Procedures.pck` не меняется, сетевые RPC не трогаются, лобби не помечается как модифицированное — можно играть на любых серверах и с друзьями без мода.
+- **Кто видит значок русификатора возле ника?**  
+  Все игроки в лобби, у которых стоит версия `v1.2.1` и выше (включая тех, кто переключил текст на English через `F9`). Игроки без мода или со старой версией ничего не увидят и не получат ошибок. При желании значок отключается в *Настройки → Геймплей → Значок мода в лобби*.
 - **Какие версии Standard Procedures поддерживаются?**  
-  Полностью проверено и переведено для версий `v1.0.2`, `v1.0.3`, `v1.0.5` и `v1.0.6` (Godot 4.8), включая новые фильтры/теги лобби, кнопку «Профиль» и обновлённые шлемы.
-- **Как скачать и установить русский язык в Standard Procedures?**  
-  Нажмите кнопку скачивания ZIP выше и распакуйте `override.cfg` и папку `rus_ciell11` в корневую папку игры рядом с `Standard_Procedures.exe`.
-- **Как открыть памятку по перезарядке или вернуть английский язык?**  
-  Нажмите `F10` для встроенной «Памятки оперативника» и `F9` для мгновенного переключения **Русский / English** в любой момент.
+  Проверено на `v1.0.2`, `v1.0.3`, `v1.0.5` и `v1.0.6` (Godot 4.8), включая фильтры и теги серверов, кнопку «Профиль» и новые шлемы.
+- **Как открыть памятку или вернуть английский язык?**  
+  `F10` открывает «Памятку оперативника» (курсор разблокируется сам), `F9` мгновенно переключает **Русский / English** прямо в матче.
 
 </details>
 
@@ -273,6 +297,6 @@ python tools/build_dragdrop_v120.py
 
 <div align="center">
   <a href="https://github.com/ciell11">
-    <img src="assets/design/footer_banner.png" alt="Standard Procedures — Русификатор v1.2.0 Stable by ciell11" width="100%" />
+    <img src="assets/design/footer_banner.png" alt="Standard Procedures — Русификатор v1.2.1 Stable by ciell11" width="100%" />
   </a>
 </div>

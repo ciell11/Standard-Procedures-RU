@@ -1,7 +1,7 @@
 extends Node
 
 # ==============================================================================
-#  STANDARD PROCEDURES — РУСИФИКАТОР 1.2.0 Stable (by ciell11)
+#  STANDARD PROCEDURES — РУСИФИКАТОР 1.3.0 Stable (by ciell11)
 #  100% Drag-and-Drop Zero-Touch Mod (leaves Standard_Procedures.pck untouched!)
 #  • Full v1.0.2–v1.0.6 coverage (including MenuButton filters/tags & helmets)
 #  • Ultra-lightweight zero-overhead architecture (~0.013 ms/frame, 0 ping-pong)
@@ -12,8 +12,10 @@ extends Node
 #  • Zero multiplayer/RPC/Steam-lobby modification (never triggers Modded Lobby)
 # ==============================================================================
 
-const MOD_VERSION := "1.2.0"
+const MOD_VERSION := "1.2.1"
 const MOD_AUTHOR := "ciell11"
+const AUTHOR_STEAM_ID := 76561199705561700
+const LOBBY_MEMBER_KEY := "ru_ciell11"
 const MOD_RES_DIR := "res://rus_ciell11"
 const CFG_PATH := "user://ru_mod_settings.cfg"
 
@@ -33,6 +35,7 @@ const KIND_MENUBUTTON := 7
 var current_lang: String = "ru"
 var show_splash: bool = true
 var show_watermark: bool = true
+var show_lobby_badge: bool = true
 var show_fps: bool = false
 var show_clock: bool = false
 var show_kb_layout: bool = false
@@ -100,6 +103,15 @@ var _guide_override_human: Node = null
 var _guide_prev_free_mouse: bool = false
 var _guide_refs: Dictionary = {}
 
+# Faction-aware Mod Emblems (Lobby, Player Card, Team Select, Match Results)
+var _emblem_tex: Dictionary = {}
+var _tracked_badges: Array = []
+var _tracked_accolades: Array = []
+var _last_announced_lobby_id: int = -1
+var _last_announced_val: String = "__unset__"
+var _steam_sync_connected: bool = false
+var _emblem_poll_toggle: bool = false
+
 func _init() -> void:
 	# 1. Mount Cyrillic font pack BEFORE main.tscn and UI scenes load!
 	var exe_dir := OS.get_executable_path().get_base_dir()
@@ -124,9 +136,11 @@ func _ready() -> void:
 	_primary_theme = ResourceLoader.load("res://assets/theme/primary_theme.tres")
 	_load_config()
 	_load_rules()
+	_load_emblem_textures()
 	_apply_locale(false)
 	_setup_hud_overlay()
 	_setup_russian_layout_fix()
+	call_deferred("_setup_lobby_emblem_sync")
 
 	get_tree().node_added.connect(_on_node_added)
 	_register_subtree(get_tree().root)
@@ -193,6 +207,7 @@ func _load_config() -> void:
 			current_lang = "ru"
 		show_splash = bool(cfg.get_value("general", "show_splash", true))
 		show_watermark = bool(cfg.get_value("general", "show_watermark", true))
+		show_lobby_badge = bool(cfg.get_value("general", "show_lobby_badge", true))
 		show_fps = bool(cfg.get_value("qol", "show_fps", false))
 		show_clock = bool(cfg.get_value("qol", "show_clock", false))
 		show_kb_layout = bool(cfg.get_value("qol", "show_kb_layout", false))
@@ -203,6 +218,7 @@ func _save_config() -> void:
 	cfg.set_value("general", "lang", current_lang)
 	cfg.set_value("general", "show_splash", show_splash)
 	cfg.set_value("general", "show_watermark", show_watermark)
+	cfg.set_value("general", "show_lobby_badge", show_lobby_badge)
 	cfg.set_value("qol", "show_fps", show_fps)
 	cfg.set_value("qol", "show_clock", show_clock)
 	cfg.set_value("qol", "show_kb_layout", show_kb_layout)
@@ -299,6 +315,7 @@ func _apply_locale(notify: bool) -> void:
 		_refresh_visible_tracked_now()
 	_refresh_settings_panels()
 	_refresh_watermarks()
+	_refresh_all_emblems()
 	_update_hud_text()
 	if _guide_open:
 		_refresh_guide_content()
@@ -635,6 +652,14 @@ func _on_node_added(node: Node) -> void:
 		call_deferred("_inject_screen_watermark", node, "match_screen")
 		return
 
+	# 2.5. Faction-aware Mod Emblems on PlayerBadge (Lobby, Player Card, Team Select) & AccoladeDisplay (Match Results)
+	if "attached_player_id" in node:
+		_register_player_badge(node as Control)
+		return
+	elif node.has_node("content/vbox/displayname_label") and node.has_node("content/bg_panel"):
+		_register_accolade_display(node as Control)
+		return
+
 	# 3. Track ONLY text-bearing UI controls (note: OptionButton, MenuButton & CheckButton inherit Button)
 	if node is Label:
 		_track_node(node, KIND_LABEL)
@@ -755,7 +780,7 @@ func _process(delta: float) -> void:
 				else:
 					_sweep_cursor += 1
 
-	# 3. QoL HUD + Server Watermark update (2Hz)
+	# 3. QoL HUD + Server Watermark + Lobby Emblem heartbeat (2Hz)
 	_hud_accum += delta
 	if _hud_accum >= 0.5:
 		_hud_accum = 0.0
@@ -763,6 +788,7 @@ func _process(delta: float) -> void:
 			_update_hud_text()
 		if show_watermark:
 			_update_server_watermark_visibility()
+		_check_lobby_emblem_heartbeat()
 
 func _swap_remove_tracked(idx: int) -> void:
 	var last := _tracked_nodes.size() - 1
@@ -1216,6 +1242,7 @@ func _inject_settings_panel(settings_root: Control) -> void:
 	var g_vbox: Node = settings_root.get_node_or_null("base_panel/HBoxContainer2/gameplay/vbox")
 	var util_sec: VBoxContainer = null
 	var util_hdr: Label = null
+	var badge_chk: CheckButton = null
 	var kb_chk: CheckButton = null
 	var intro_chk: CheckButton = null
 	var guide_btn: Button = null
@@ -1224,10 +1251,10 @@ func _inject_settings_panel(settings_root: Control) -> void:
 		util_sec.name = "ru_mod_utils"
 		util_sec.process_mode = Node.PROCESS_MODE_ALWAYS
 		util_sec.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		util_sec.add_theme_constant_override("separation", 5)
+		util_sec.add_theme_constant_override("separation", 4)
 
 		var u_sp := Control.new()
-		u_sp.custom_minimum_size = Vector2(0, 14)
+		u_sp.custom_minimum_size = Vector2(0, 10)
 		u_sp.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		util_sec.add_child(u_sp)
 
@@ -1239,6 +1266,19 @@ func _inject_settings_panel(settings_root: Control) -> void:
 		util_hdr.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		util_hdr.add_theme_font_size_override("font_size", 19)
 		util_sec.add_child(util_hdr)
+
+		badge_chk = CheckButton.new()
+		badge_chk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		badge_chk.clip_text = true
+		badge_chk.button_pressed = show_lobby_badge
+		badge_chk.toggled.connect(func(pressed: bool):
+			show_lobby_badge = pressed
+			_save_config()
+			_announce_lobby_badge(true)
+			_refresh_all_emblems()
+			_refresh_settings_panels()
+		)
+		util_sec.add_child(badge_chk)
 
 		kb_chk = CheckButton.new()
 		kb_chk.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -1289,6 +1329,7 @@ func _inject_settings_panel(settings_root: Control) -> void:
 		"clock_chk": clock_chk,
 		"credit": credit,
 		"util_hdr": util_hdr,
+		"badge_chk": badge_chk,
 		"kb_chk": kb_chk,
 		"intro_chk": intro_chk,
 		"guide_btn": guide_btn,
@@ -1314,7 +1355,7 @@ func _refresh_settings_panels() -> void:
 		hdr.text = ("РУСИФИКАТОР %s" % MOD_VERSION) if is_ru else ("LOCALIZATION %s" % MOD_VERSION)
 		lang_opt.selected = 0 if is_ru else 1
 		splash_chk.set_pressed_no_signal(show_splash)
-		splash_chk.text = "Заставка при запуске" if is_ru else "Intro Corner Splash"
+		splash_chk.text = "Плашка при запуске" if is_ru else "Startup Mod Card"
 		wm_chk.set_pressed_no_signal(show_watermark)
 		wm_chk.text = "Водяной знак в игре" if is_ru else "In-Game Watermark"
 		fps_chk.set_pressed_no_signal(show_fps)
@@ -1326,6 +1367,10 @@ func _refresh_settings_panels() -> void:
 		var util_hdr = entry.get("util_hdr")
 		if util_hdr != null and is_instance_valid(util_hdr):
 			(util_hdr as Label).text = "УТИЛИТЫ МОДА" if is_ru else "MOD UTILITIES"
+		var badge_chk = entry.get("badge_chk")
+		if badge_chk != null and is_instance_valid(badge_chk):
+			(badge_chk as CheckButton).set_pressed_no_signal(show_lobby_badge)
+			(badge_chk as CheckButton).text = "Значок мода в лобби" if is_ru else "Lobby Mod Emblem"
 		var kb_chk = entry.get("kb_chk")
 		if kb_chk != null and is_instance_valid(kb_chk):
 			(kb_chk as CheckButton).set_pressed_no_signal(show_kb_layout)
@@ -1901,3 +1946,480 @@ func _refresh_guide_content() -> void:
 	(_guide_refs["foot_right"] as Label).text = (
 		("РУС %s by %s" % [MOD_VERSION, MOD_AUTHOR]) if is_ru else ("RUS %s by %s" % [MOD_VERSION, MOD_AUTHOR])
 	)
+
+# ==============================================================================
+#  FACTION-AWARE MOD EMBLEMS & STEAM LOBBY MEMBER METADATA SYNC
+#  • Shown ONLY in: Lobby, Player Card (Pause), Team Select, Match Results
+#  • Zero RPCs, zero SP_modded modification, 100% invisible to vanilla players
+#  • Neutral [РУ]/[11] in Lobby & Spectators; Circle in Zelenomash; Shield in SMOG
+#  • Author [11] strictly bound to Steam ID 76561199705561700 with exclusive tooltip
+# ==============================================================================
+
+func _load_emblem_textures() -> void:
+	var exe_dir := OS.get_executable_path().get_base_dir()
+	var base_fs := exe_dir.path_join("rus_ciell11").path_join("emblems")
+	var keys := [
+		"neutral_player", "neutral_author",
+		"smog_player", "smog_author",
+		"zm_player", "zm_author",
+	]
+	for k in keys:
+		var fname: String = str(k) + ".png"
+		var img := Image.new()
+		var ok := false
+		var fs_path := base_fs.path_join(fname)
+		if FileAccess.file_exists(fs_path) and img.load(fs_path) == OK:
+			ok = true
+		elif FileAccess.file_exists(MOD_RES_DIR + "/emblems/" + fname):
+			var buf := FileAccess.get_file_as_bytes(MOD_RES_DIR + "/emblems/" + fname)
+			if not buf.is_empty() and img.load_png_from_buffer(buf) == OK:
+				ok = true
+		if ok:
+			# Do NOT generate mipmaps: at 24x24 (720p), mipmaps drop to blurry 16x16!
+			# Exact 48x48 PNG + LINEAR gives crisp 2.0x supersampling at 720p and 1:1 sharpness at 1440p.
+			_emblem_tex[k] = ImageTexture.create_from_image(img)
+
+func _get_steam() -> Object:
+	if Engine.has_singleton("Steam"):
+		return Engine.get_singleton("Steam")
+	return null
+
+func _get_network_node() -> Node:
+	return get_tree().root.get_node_or_null("Network")
+
+func _get_local_steam_id() -> int:
+	var net := _get_network_node()
+	if net != null:
+		var sid: Variant = net.get("steam_id")
+		if sid != null and int(sid) > 0:
+			return int(sid)
+	var st := _get_steam()
+	if st != null and st.has_method("getSteamID"):
+		return int(st.call("getSteamID"))
+	return 0
+
+func _get_current_lobby_id() -> int:
+	var net := _get_network_node()
+	if net != null:
+		var lid: Variant = net.get("lobby_id")
+		if lid != null:
+			return int(lid)
+	return 0
+
+func _setup_lobby_emblem_sync() -> void:
+	if _steam_sync_connected:
+		return
+	_steam_sync_connected = true
+	var st := _get_steam()
+	if st != null:
+		if st.has_signal("lobby_joined"):
+			st.connect("lobby_joined", func(lid = 0, _perm = 0, _lock = false, _resp = 0):
+				var ilid := int(lid)
+				_announce_lobby_badge(true, ilid)
+				call_deferred("_announce_lobby_badge", true, ilid)
+				call_deferred("_refresh_all_emblems")
+				_schedule_late_announce(ilid)
+			)
+		if st.has_signal("lobby_created"):
+			st.connect("lobby_created", func(_conn = 0, lid = 0):
+				var ilid := int(lid)
+				_announce_lobby_badge(true, ilid)
+				call_deferred("_announce_lobby_badge", true, ilid)
+				call_deferred("_refresh_all_emblems")
+				_schedule_late_announce(ilid)
+			)
+		if st.has_signal("lobby_data_update"):
+			st.connect("lobby_data_update", func(_ok = 0, _lid = 0, _mid = 0):
+				call_deferred("_refresh_all_emblems")
+			)
+		if st.has_signal("lobby_chat_update"):
+			st.connect("lobby_chat_update", func(lid = 0, _cid = 0, _mid = 0, _state = 0):
+				_announce_lobby_badge(false, int(lid))
+				call_deferred("_refresh_all_emblems")
+			)
+	var net := _get_network_node()
+	if net != null and net.has_signal("lobby_members_updated"):
+		net.connect("lobby_members_updated", func(_arg = null):
+			_announce_lobby_badge(false)
+			call_deferred("_refresh_all_emblems")
+		)
+	_announce_lobby_badge(true)
+
+func _schedule_late_announce(target_lid: int) -> void:
+	if target_lid <= 0 or not is_inside_tree():
+		return
+	var tm := get_tree().create_timer(1.2)
+	tm.timeout.connect(func():
+		if is_instance_valid(self) and _get_current_lobby_id() == target_lid:
+			_announce_lobby_badge(true, target_lid)
+			_refresh_all_emblems()
+	)
+
+func _announce_lobby_badge(force: bool = false, explicit_lid: int = 0) -> void:
+	var lid := explicit_lid if explicit_lid > 0 else _get_current_lobby_id()
+	if lid <= 0:
+		_last_announced_lobby_id = 0
+		_last_announced_val = "__unset__"
+		return
+	var desired := MOD_VERSION if show_lobby_badge else ""
+	if not force and lid == _last_announced_lobby_id and desired == _last_announced_val:
+		return
+	var st := _get_steam()
+	if st != null and st.has_method("setLobbyMemberData"):
+		st.call("setLobbyMemberData", lid, LOBBY_MEMBER_KEY, desired)
+		_last_announced_lobby_id = lid
+		_last_announced_val = desired
+
+func _check_lobby_emblem_heartbeat() -> void:
+	var lid := _get_current_lobby_id()
+	if lid <= 0:
+		if _last_announced_lobby_id != 0:
+			_last_announced_lobby_id = 0
+			_last_announced_val = "__unset__"
+	elif lid != _last_announced_lobby_id:
+		_announce_lobby_badge(true, lid)
+		_refresh_all_emblems()
+		return
+
+	# Alternate 0.5s ticks -> 1Hz full local-cache re-sync for all visible badges (0 network traffic, ~2us!)
+	_emblem_poll_toggle = not _emblem_poll_toggle
+	var kept_b: Array = []
+	for obj in _tracked_badges:
+		if obj == null or not is_instance_valid(obj):
+			continue
+		kept_b.append(obj)
+		var b := obj as Control
+		var pid := int(b.get("attached_player_id"))
+		if pid != int(b.get_meta("_ru_last_pid", -1)) or (_emblem_poll_toggle and b.is_visible_in_tree()):
+			_sync_player_badge(b)
+	_tracked_badges = kept_b
+
+	var kept_a: Array = []
+	for obj2 in _tracked_accolades:
+		if obj2 == null or not is_instance_valid(obj2):
+			continue
+		kept_a.append(obj2)
+		var c := obj2 as Control
+		if c.is_visible_in_tree():
+			var dnl := c.get_node_or_null("content/vbox/displayname_label") as Label
+			var cur_t := dnl.text if dnl != null else ""
+			if cur_t != str(c.get_meta("_ru_acc_last_txt", "")) or _emblem_poll_toggle:
+				_sync_accolade_display(c)
+	_tracked_accolades = kept_a
+
+func _player_has_mod_badge(pid: int) -> bool:
+	if pid <= 0:
+		return false
+	var local_id := _get_local_steam_id()
+	if pid == local_id:
+		return show_lobby_badge
+	var lid := _get_current_lobby_id()
+	if lid <= 0:
+		return false
+	var st := _get_steam()
+	if st != null and st.has_method("getLobbyMemberData"):
+		var val := str(st.call("getLobbyMemberData", lid, pid, LOBBY_MEMBER_KEY)).strip_edges()
+		if not val.is_empty() and val != "0" and val != "off":
+			return true
+	return false
+
+func _resolve_player_faction_from_match(pid: int) -> String:
+	var gl := get_tree().root.get_node_or_null("Globals")
+	if gl != null and gl.has_method("get_player_by_id"):
+		var pl: Variant = gl.call("get_player_by_id", pid)
+		if pl != null and is_instance_valid(pl):
+			var tm: Variant = pl.get("team")
+			if tm != null:
+				var ti := int(tm)
+				if ti == 2:
+					return "smog"
+				elif ti == 1:
+					return "zm"
+	return "neutral"
+
+func _classify_badge_context(badge: Control) -> String:
+	var cur: Node = badge.get_parent()
+	var depth := 0
+	while cur != null and depth < 10:
+		var nm: StringName = cur.name
+		if nm == &"police_join_button":
+			return "smog"
+		elif nm == &"bandit_join_button":
+			return "zm"
+		elif nm == &"spectator_join_button":
+			return "neutral"
+		elif nm == &"lobby_menu":
+			return "neutral"
+		elif nm == &"pause_menu" or nm == &"lobby_info":
+			return "auto"
+		cur = cur.get_parent()
+		depth += 1
+	return ""
+
+func _get_emblem_texture(faction: String, is_author: bool) -> Texture2D:
+	var key := "%s_%s" % [faction, "author" if is_author else "player"]
+	if _emblem_tex.has(key):
+		return _emblem_tex[key] as Texture2D
+	var fb := "neutral_%s" % ("author" if is_author else "player")
+	if _emblem_tex.has(fb):
+		return _emblem_tex[fb] as Texture2D
+	return null
+
+func _get_author_tooltip() -> String:
+	return "Автор русификатора • ciell11" if current_lang == "ru" else "Localization Author • ciell11"
+
+func _register_player_badge(badge: Control) -> void:
+	if badge == null or badge.has_meta("_ru_badge_hooked"):
+		return
+	badge.set_meta("_ru_badge_hooked", true)
+	_tracked_badges.append(badge)
+	call_deferred("_sync_player_badge", badge)
+
+func _register_accolade_display(card: Control) -> void:
+	if card == null or card.has_meta("_ru_acc_hooked"):
+		return
+	card.set_meta("_ru_acc_hooked", true)
+	_tracked_accolades.append(card)
+	call_deferred("_sync_accolade_display", card)
+
+func _fade_emblem_node(ctrl: Control, target_visible: bool, tex_node: TextureRect, new_tex: Texture2D) -> void:
+	var prev_key := str(ctrl.get_meta("_ru_tex_key", ""))
+	var new_key := str(new_tex.get_rid().get_id()) if (target_visible and new_tex != null) else ""
+	if not target_visible:
+		if ctrl.visible and prev_key != "":
+			ctrl.set_meta("_ru_tex_key", "")
+			var tw := ctrl.create_tween()
+			tw.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+			tw.tween_property(ctrl, "modulate:a", 0.0, 0.16)
+			tw.tween_callback(func():
+				if is_instance_valid(ctrl) and str(ctrl.get_meta("_ru_tex_key", "")) == "":
+					ctrl.visible = false
+			)
+		elif not ctrl.visible:
+			ctrl.set_meta("_ru_tex_key", "")
+		return
+
+	if new_tex == null:
+		return
+	if prev_key == new_key and ctrl.visible:
+		return
+	ctrl.set_meta("_ru_tex_key", new_key)
+	if tex_node != null:
+		tex_node.texture = new_tex
+	var was_vis := ctrl.visible and ctrl.modulate.a > 0.05
+	ctrl.visible = true
+	if not was_vis:
+		ctrl.modulate.a = 0.0
+	else:
+		ctrl.modulate.a = 0.35
+	var tw2 := ctrl.create_tween()
+	tw2.set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	tw2.tween_property(ctrl, "modulate:a", 1.0, 0.18)
+
+func _sync_player_badge(badge: Control) -> void:
+	if badge == null or not is_instance_valid(badge):
+		return
+	var ctx := _classify_badge_context(badge)
+	if ctx.is_empty():
+		return
+	badge.set_meta("_ru_ctx", ctx)
+
+	var hbox := badge.get_node_or_null("HBoxContainer") as HBoxContainer
+	var dnl := badge.get_node_or_null("HBoxContainer/displayname_label") as Label
+	if hbox == null or dnl == null:
+		return
+
+	# Never show emblem on PFP_ONLY micro badges (current_mode != 0) or hidden labels!
+	var mode_val: Variant = badge.get("current_mode")
+	var is_full_mode: bool = (mode_val == null or int(mode_val) == 0) and dnl.visible
+	var pid := int(badge.get("attached_player_id"))
+	badge.set_meta("_ru_last_pid", pid)
+	var has_badge := is_full_mode and _player_has_mod_badge(pid)
+	var is_author := has_badge and (pid == AUTHOR_STEAM_ID)
+	var faction := ctx
+	if faction == "auto":
+		faction = _resolve_player_faction_from_match(pid)
+	var tex := _get_emblem_texture(faction, is_author) if has_badge else null
+
+	# 1. Header row emblem right next to displayname_label (24x24 exact 2.0x supersampled crisp RGBA!)
+	var icon := hbox.get_node_or_null("ru_emblem_icon") as TextureRect
+	if icon == null and has_badge and tex != null:
+		icon = TextureRect.new()
+		icon.name = "ru_emblem_icon"
+		icon.custom_minimum_size = Vector2(24, 24)
+		icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		icon.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		icon.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
+		icon.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		icon.visible = false
+		_mark_owned(icon)
+		hbox.add_child(icon)
+		hbox.move_child(icon, dnl.get_index() + 1)
+
+	if icon != null:
+		_fade_emblem_node(icon, has_badge, icon, tex)
+
+	# Smart long-nickname protection so emblem, mic icon & dropdown never clip off narrow cards!
+	if has_badge and hbox.size.x > 110.0:
+		var reserved := 102.0 # pfp (32) + emblem (24) + dropdown (32) + gaps (14)
+		var vol_icon := hbox.get_node_or_null("volume_texturerect") as Control
+		if vol_icon != null and vol_icon.visible:
+			reserved += 28.0
+		var max_lbl_w := maxf(48.0, hbox.size.x - reserved)
+		var fnt := dnl.get_theme_font("font")
+		var fsz := dnl.get_theme_font_size("font_size")
+		if fnt != null:
+			var nat_w := fnt.get_string_size(dnl.text, HORIZONTAL_ALIGNMENT_LEFT, -1, fsz).x + 2.0
+			if nat_w > max_lbl_w:
+				dnl.clip_text = true
+				dnl.text_overrun_behavior = TextServer.OVERRUN_TRIM_ELLIPSIS
+				dnl.custom_minimum_size.x = max_lbl_w
+			elif dnl.clip_text:
+				dnl.clip_text = false
+				dnl.custom_minimum_size.x = 0.0
+	elif dnl.clip_text:
+		dnl.clip_text = false
+		dnl.custom_minimum_size.x = 0.0
+
+	# 2. Author-only tooltip on hover (STRICTLY only on ciell11's author badge!)
+	var toggle_btn := badge.get_node_or_null("toggle_options_button") as Button
+	if toggle_btn != null:
+		toggle_btn.tooltip_text = _get_author_tooltip() if is_author else ""
+
+	# 3. Expanded Player Card clean text pill inside options_panel (no blurry micro-icon!)
+	var opt_panel := badge.get_node_or_null("options_panel") as Control
+	if opt_panel != null:
+		var card_lbl := opt_panel.get_node_or_null("ru_card_tag") as Label
+		if card_lbl == null and has_badge:
+			card_lbl = _make_native_label("", 13, Color(0.84, 0.85, 0.88, 0.82))
+			card_lbl.name = "ru_card_tag"
+			card_lbl.add_theme_constant_override("outline_size", 3)
+			card_lbl.horizontal_alignment = HORIZONTAL_ALIGNMENT_RIGHT
+			card_lbl.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+			card_lbl.set_anchors_preset(Control.PRESET_TOP_RIGHT)
+			card_lbl.offset_left = -180
+			card_lbl.offset_right = -10
+			card_lbl.offset_top = 4
+			card_lbl.offset_bottom = 22
+			card_lbl.visible = false
+			_mark_owned(card_lbl)
+			opt_panel.add_child(card_lbl)
+
+		if card_lbl != null:
+			if is_author:
+				card_lbl.text = "[ АВТОР • ciell11 ]" if current_lang == "ru" else "[ AUTHOR • ciell11 ]"
+				card_lbl.add_theme_color_override("font_color", Color(0.96, 0.82, 0.82, 0.92))
+			else:
+				card_lbl.text = "[ РУСИФИКАТОР ]" if current_lang == "ru" else "[ RU MOD ]"
+				card_lbl.add_theme_color_override("font_color", Color(0.82, 0.85, 0.90, 0.76))
+			_fade_emblem_node(card_lbl, has_badge, null, tex)
+
+func _resolve_steam_id_by_displayname(dname: String) -> int:
+	var clean := dname.strip_edges()
+	if clean.is_empty():
+		return 0
+	var gl := get_tree().root.get_node_or_null("Globals")
+	var net := _get_network_node()
+	# 1. Check local player first
+	var local_id := _get_local_steam_id()
+	if local_id > 0 and gl != null and gl.has_method("get_displayname_by_id"):
+		if str(gl.call("get_displayname_by_id", local_id)).strip_edges() == clean:
+			return local_id
+	# 2. Check all active players in match
+	if gl != null and gl.has_method("get_all_players"):
+		var pls: Variant = gl.call("get_all_players")
+		if typeof(pls) == TYPE_ARRAY:
+			for p in pls:
+				if p != null and is_instance_valid(p):
+					var pid := int(p.get("steam_id"))
+					if pid > 0 and gl.has_method("get_displayname_by_id"):
+						if str(gl.call("get_displayname_by_id", pid)).strip_edges() == clean:
+							return pid
+	# 3. Check Steam lobby members (Globals displayname + Steam persona fallback!)
+	if net != null:
+		var mems: Variant = net.get("lobby_members")
+		var st := _get_steam()
+		if typeof(mems) == TYPE_ARRAY:
+			for mid in mems:
+				var pid2 := int(mid)
+				if pid2 <= 0:
+					continue
+				if gl != null and gl.has_method("get_displayname_by_id"):
+					if str(gl.call("get_displayname_by_id", pid2)).strip_edges() == clean:
+						return pid2
+				if st != null and st.has_method("getFriendPersonaName"):
+					if str(st.call("getFriendPersonaName", pid2)).strip_edges() == clean:
+						return pid2
+	return 0
+
+func _sync_accolade_display(card: Control) -> void:
+	if card == null or not is_instance_valid(card):
+		return
+	var dnl := card.get_node_or_null("content/vbox/displayname_label") as Label
+	var bg := card.get_node_or_null("content/bg_panel") as ColorRect
+	if dnl == null:
+		return
+	var dname := dnl.text.strip_edges()
+	if dname.is_empty() or dname == "DISPLAYNAME":
+		return
+	card.set_meta("_ru_acc_last_txt", dnl.text)
+
+	var pid := _resolve_steam_id_by_displayname(dname)
+	var has_badge := _player_has_mod_badge(pid)
+	var is_author := has_badge and (pid == AUTHOR_STEAM_ID)
+
+	# Detect faction directly from accolade card color (#9c0909 Zelenomash / #06319e SMOG)
+	var faction := "neutral"
+	if bg != null:
+		var c := bg.color
+		if c.r > c.b + 0.12:
+			faction = "zm"
+		elif c.b > c.r + 0.12:
+			faction = "smog"
+	var tex := _get_emblem_texture(faction, is_author) if has_badge else null
+
+	var icon := dnl.get_node_or_null("ru_acc_emblem") as TextureRect
+	if icon == null and has_badge and tex != null:
+		icon = TextureRect.new()
+		icon.name = "ru_acc_emblem"
+		icon.size = Vector2(20, 20)
+		icon.custom_minimum_size = Vector2(20, 20)
+		icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+		icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
+		icon.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		icon.visible = false
+		_mark_owned(icon)
+		dnl.add_child(icon)
+
+	if icon != null:
+		# Position cleanly immediately right of the centered nickname text!
+		var fnt := dnl.get_theme_font("font")
+		var fsz := dnl.get_theme_font_size("font_size")
+		var tw := fnt.get_string_size(dname, HORIZONTAL_ALIGNMENT_LEFT, -1, fsz).x if fnt != null else 80.0
+		var lbl_w := dnl.size.x if dnl.size.x > 10.0 else 192.0
+		var lbl_h := dnl.size.y if dnl.size.y > 10.0 else 22.0
+		var ix := clampf((lbl_w + tw) * 0.5 + 5.0, 2.0, lbl_w - 22.0)
+		var iy := (lbl_h - 20.0) * 0.5
+		icon.position = Vector2(ix, iy)
+		icon.mouse_filter = Control.MOUSE_FILTER_PASS if is_author else Control.MOUSE_FILTER_IGNORE
+		icon.tooltip_text = _get_author_tooltip() if is_author else ""
+		_fade_emblem_node(icon, has_badge, icon, tex)
+
+func _refresh_all_emblems() -> void:
+	var kept_b: Array = []
+	for obj in _tracked_badges:
+		if obj == null or not is_instance_valid(obj):
+			continue
+		kept_b.append(obj)
+		_sync_player_badge(obj as Control)
+	_tracked_badges = kept_b
+
+	var kept_a: Array = []
+	for obj2 in _tracked_accolades:
+		if obj2 == null or not is_instance_valid(obj2):
+			continue
+		kept_a.append(obj2)
+		_sync_accolade_display(obj2 as Control)
+	_tracked_accolades = kept_a
