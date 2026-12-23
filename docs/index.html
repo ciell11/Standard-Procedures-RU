@@ -469,6 +469,7 @@
             <span class="badge red">РЕЛИЗ v1.2.1 STABLE</span>
             <span class="badge">ИГРА v1.0.2 – v1.0.6</span>
             <span class="badge green">МУЛЬТИПЛЕЕР 100% ЧИСТЫЙ</span>
+            <span class="badge red" id="live-dl-badge" title="Загрузка актуальной статистики GitHub Releases...">СКАЧИВАНИЙ: ...</span>
             <span class="badge">ЗНАЧКИ В ЛОББИ</span>
             <span class="badge">ПАМЯТКА F10</span>
             <span class="badge">АВТОР: ciell11</span>
@@ -673,6 +674,38 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")</pre>
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
     });
+
+    // Real-time GitHub Releases download counter (direct API, no shields.io / Camo cache lag)
+    (function loadLiveDownloads() {
+      const el = document.getElementById('live-dl-badge');
+      if (!el) return;
+      const cacheKey = 'sp_ru_dl_count';
+      const cached = localStorage.getItem(cacheKey);
+      if (cached) el.textContent = 'СКАЧИВАНИЙ: ' + cached;
+      fetch('https://api.github.com/repos/ciell11/Standard-Procedures-RU/releases', {
+        cache: 'no-store',
+        headers: { 'Accept': 'application/vnd.github+json' }
+      })
+        .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+        .then((releases) => {
+          let total = 0;
+          const parts = [];
+          for (const rel of releases) {
+            let relSum = 0;
+            for (const a of (rel.assets || [])) relSum += (a.download_count || 0);
+            total += relSum;
+            if (relSum > 0) parts.push(rel.tag_name + ': ' + relSum);
+          }
+          if (total > 0) {
+            el.textContent = 'СКАЧИВАНИЙ: ' + total;
+            el.title = 'Всего по релизам GitHub: ' + parts.join(' • ');
+            localStorage.setItem(cacheKey, String(total));
+          }
+        })
+        .catch(() => {
+          if (!cached) el.textContent = 'СКАЧИВАНИЙ: 82+';
+        });
+    })();
   </script>
 </body>
 </html>

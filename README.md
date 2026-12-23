@@ -14,7 +14,7 @@
   <img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-100%25%20ЧИСТЫЙ-16A34A?style=for-the-badge&labelColor=0D0E12" alt="Multiplayer Safe" />
   <img src="https://img.shields.io/badge/НАГРУЗКА-0.012%20МС%2FКАДР-0284C7?style=for-the-badge&labelColor=0D0E12" alt="0.012 ms/frame" />
   <a href="https://github.com/ciell11/Standard-Procedures-RU/releases">
-    <img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=DC1C22&labelColor=0D0E12" alt="Downloads" />
+    <img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total.svg?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=DC1C22&labelColor=0D0E12&v=121" alt="Downloads" />
   </a>
   <a href="https://github.com/ciell11">
     <img src="https://img.shields.io/badge/АВТОР-ciell11-111318?style=for-the-badge&labelColor=0D0E12" alt="Author ciell11" />
