@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#0c0d12"/>
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#d61c22" stroke-width="4"/>
+  <rect x="4" y="4" width="56" height="9" fill="#d61c22"/>
+  <text x="33.5" y="49.5" text-anchor="middle" fill="#d61c22" font-family="Impact, Arial Black, sans-serif" font-size="33" font-weight="900">РУ</text>
+  <text x="32" y="48" text-anchor="middle" fill="#f6f8fc" font-family="Impact, Arial Black, sans-serif" font-size="33" font-weight="900">РУ</text>
+</svg>
