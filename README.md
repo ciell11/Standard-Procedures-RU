@@ -4,19 +4,7 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
-    <img src="https://img.shields.io/badge/РЕЛИЗ-v1.3.0%20STABLE-dc2626?style=for-the-badge&labelColor=1b212a" alt="Релиз v1.3.0 Stable" />
-  </a>
-  <img src="https://img.shields.io/badge/ИГРА-1.0.2%20–%201.1.0-475569?style=for-the-badge&labelColor=1b212a" alt="Игра 1.0.2–1.1.0" />
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases">
-    <img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total.svg?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=ea580c&labelColor=1b212a&v=130r" alt="Скачивания" />
-  </a>
-  <img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-100%25%20ЧИСТЫЙ-16a34a?style=for-the-badge&labelColor=1b212a" alt="Мультиплеер 100% чистый" />
-  <a href="https://github.com/ciell11">
-    <img src="https://img.shields.io/badge/АВТОР-ciell11-334155?style=for-the-badge&labelColor=1b212a" alt="Автор ciell11" />
-  </a>
-</p>
+<p align="center"><a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest"><img src="https://img.shields.io/badge/РЕЛИЗ-v1.3.0-b91c1c?style=for-the-badge&labelColor=181c24" alt="Релиз v1.3.0" /></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/ИГРА-1.0.2–1.1.0-374151?style=for-the-badge&labelColor=181c24" alt="Игра 1.0.2–1.1.0" />&nbsp;&nbsp;<a href="https://github.com/ciell11/Standard-Procedures-RU/releases"><img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total.svg?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=9a3412&labelColor=181c24&v=130p" alt="Скачивания" /></a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-БЕЗ%20МЕТКИ-15803d?style=for-the-badge&labelColor=181c24" alt="Мультиплеер без метки модов" /></p>
 
 <p align="center">
   <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip">

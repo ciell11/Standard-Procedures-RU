@@ -15,7 +15,7 @@
   <meta property="og:locale" content="ru_RU" />
   <meta property="og:site_name" content="Standard Procedures — Русификатор by ciell11" />
   <meta property="og:title" content="Русификатор Standard Procedures v1.3.0 Stable — полный перевод (v1.0.2–v1.1.0)" />
-  <meta property="og:description" content="2 571 строка перевода, 9 шрифтов, 4-вкладочная Памятка F10 со сценариями и перебиндом, значки 1:1 в лобби и 100% чистый мультиплеер." />
+  <meta property="og:description" content="2 571 строка перевода, 9 шрифтов, 4-вкладочная Памятка F10 со сценариями и перебиндом, значки 1:1 в лобби и чистый мультиплеер." />
   <meta property="og:url" content="https://ciell11.github.io/Standard-Procedures-RU/" />
   <meta property="og:image" content="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/ui/social_preview.png" />
   <meta property="og:image:width" content="1280" />
@@ -24,12 +24,12 @@
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Русификатор Standard Procedures v1.3.0 Stable (by ciell11)" />
-  <meta name="twitter:description" content="Полный перевод Standard Procedures на русский язык. 100% чистый мультиплеер, 0% потери FPS, установка за 1 шаг." />
+  <meta name="twitter:description" content="Полный перевод Standard Procedures на русский язык. Чистый мультиплеер, 0% потери FPS, установка за 1 шаг." />
   <meta name="twitter:image" content="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/ui/social_preview.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@600;700&family=PT+Mono&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=PT+Mono&display=swap" rel="stylesheet" />
 
   <!-- Structured Data (SoftwareApplication + FAQPage) -->
   <script type="application/ld+json">
@@ -50,7 +50,7 @@
         "downloadUrl": "https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip",
         "codeRepository": "https://github.com/ciell11/Standard-Procedures-RU",
         "image": "https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/ui/social_preview.png",
-        "description": "Полная русская локализация игры Standard Procedures (v1.0.2–v1.1.0, Godot 4.8) с 9 адаптированными кириллическими шрифтами, Памяткой сценариев F10, значками 1:1 и 100% чистым мультиплеером."
+        "description": "Полная русская локализация игры Standard Procedures (v1.0.2–v1.1.0, Godot 4.8) с 9 адаптированными кириллическими шрифтами, Памяткой сценариев F10, значками 1:1 и чистым мультиплеером."
       },
       {
         "@type": "FAQPage",
@@ -87,95 +87,114 @@
 
   <style>
     :root {
-      --bg: #0d1117;
-      --surface: #141922;
-      --surface-2: #1b222e;
-      --border: #283242;
-      --red: #dc2626;
-      --red-hi: #ef4444;
-      --orange: #ea580c;
-      --green: #22c55e;
-      --blue: #3b82f6;
-      --text: #f0f6fc;
-      --sub: #b6becd;
-      --muted: #8b949e;
+      --bg: #08090c;
+      --surface: #0e1015;
+      --surface-2: #14171f;
+      --border: #232732;
+      --border-hi: #343b4a;
+      --red: #b91c1c;
+      --red-hi: #d1282d;
+      --red-soft: rgba(185, 28, 28, 0.14);
+      --green: #38a169;
+      --text: #e8ebf0;
+      --sub: #a6aebc;
+      --muted: #6f7785;
       --mono: 'PT Mono', Consolas, monospace;
-      --display: 'Oswald', sans-serif;
-      --sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --sans: 'IBM Plex Sans', 'Bahnschrift', system-ui, sans-serif;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
+
     body {
-      background: var(--bg);
+      background-color: var(--bg);
       color: var(--text);
       font-family: var(--sans);
-      line-height: 1.6;
+      line-height: 1.58;
+      background-image:
+        linear-gradient(rgba(185, 28, 28, 0.045) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(185, 28, 28, 0.045) 1px, transparent 1px);
+      background-size: 40px 40px;
       min-height: 100vh;
     }
-    a { color: #58a6ff; text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    /* Subtle 1996 CRT scanlines (low opacity, easy on the eyes) */
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      background: repeating-linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.14) 0px,
+        rgba(0, 0, 0, 0.14) 1px,
+        transparent 1px,
+        transparent 3px
+      );
+      z-index: 999;
+      opacity: 0.28;
+    }
+
+    a { color: #d8dee9; text-decoration: none; border-bottom: 1px solid rgba(185, 28, 28, 0.55); }
+    a:hover { color: #ffffff; border-bottom-color: var(--red-hi); }
+
     code, kbd {
       font-family: var(--mono);
       font-size: 0.88em;
-      background: rgba(110, 118, 129, 0.22);
-      padding: 2px 6px;
-      border-radius: 5px;
+      background: #171a22;
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      color: #e2e6ee;
     }
-    kbd { border: 1px solid var(--border); box-shadow: inset 0 -1px 0 var(--border); }
+    kbd { border-bottom-width: 2px; }
 
-    /* Top sticky nav */
-    .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(13, 17, 23, 0.9);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border);
-    }
-    .topbar-in {
-      max-width: 1080px;
+    .container {
+      max-width: 1060px;
       margin: 0 auto;
-      padding: 12px 20px;
+      padding: 18px 18px 64px;
+    }
+
+    /* Tactical 1996 dossier topbar */
+    .topbar {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 700;
-      color: var(--text);
-      font-size: 14px;
-    }
-    .brand-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 2px;
-      background: var(--red);
-      box-shadow: 0 0 10px rgba(220, 38, 38, 0.7);
-    }
-    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 13px; }
-    .nav-links a { color: var(--sub); font-weight: 500; }
-    .nav-links a:hover { color: var(--text); text-decoration: none; }
-
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 26px 20px 64px; }
-
-    /* Hero card */
-    .hero-card {
-      background: var(--surface);
+      gap: 12px;
+      padding: 10px 16px;
+      margin-bottom: 16px;
+      background: rgba(14, 16, 21, 0.94);
       border: 1px solid var(--border);
-      border-radius: 10px;
-      overflow: hidden;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      border-left: 3px solid var(--red);
+      font-family: var(--mono);
+      font-size: 12.5px;
+    }
+    .topbar-id { color: var(--muted); letter-spacing: 0.04em; }
+    .topbar-id b { color: var(--text); font-weight: 700; }
+    .topbar-nav { display: flex; flex-wrap: wrap; gap: 16px; }
+    .topbar-nav a {
+      color: var(--sub);
+      border-bottom: none;
+      text-transform: uppercase;
+      font-size: 12px;
+      letter-spacing: 0.05em;
+    }
+    .topbar-nav a:hover { color: #ffffff; }
+
+    /* Hero dossier card */
+    .hero-wrap {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
     }
     .hero-img { display: block; width: 100%; height: auto; }
-    .hero-body { padding: 24px 26px 28px; text-align: center; }
+    .hero-meta {
+      padding: 22px 24px 26px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
 
-    .pills {
+    .status-row {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
@@ -184,141 +203,241 @@
       font-family: var(--mono);
       font-size: 12px;
     }
-    .pill {
+    .chip {
       display: inline-flex;
       border: 1px solid var(--border);
-      border-radius: 5px;
-      overflow: hidden;
       background: var(--surface-2);
     }
-    .pill span { padding: 5px 9px; }
-    .pill .k { color: var(--sub); background: #1b212a; }
-    .pill .v { color: #fff; font-weight: 700; }
-    .pill.red .v { background: var(--red); }
-    .pill.orange .v { background: var(--orange); }
-    .pill.green .v { background: #16a34a; }
-    .pill.slate .v { background: #334155; }
+    .chip .k { padding: 4px 8px; color: var(--muted); background: #101218; border-right: 1px solid var(--border); }
+    .chip .v { padding: 4px 10px; color: var(--text); font-weight: 700; }
+    .chip.red { border-color: rgba(185, 28, 28, 0.65); }
+    .chip.red .v { background: var(--red-soft); color: #f3c6c6; }
+    .chip.ok { border-color: rgba(56, 161, 105, 0.45); }
+    .chip.ok .v { background: rgba(56, 161, 105, 0.1); color: #9ae6b4; }
 
-    .hero-lead {
+    .hero-desc {
       max-width: 780px;
       margin: 0 auto 22px;
       color: var(--sub);
-      font-size: 15px;
+      font-size: 14.5px;
     }
-    .hero-lead strong { color: var(--text); }
+    .hero-desc strong { color: var(--text); }
 
     .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
-    .btn-dl {
+    .btn-primary {
       display: inline-flex;
       align-items: center;
       gap: 12px;
       padding: 13px 26px;
-      border-radius: 7px;
-      background: linear-gradient(180deg, #e11d24, #b91c1c);
-      color: #fff;
-      font-weight: 800;
-      font-size: 15px;
-      letter-spacing: 0.4px;
-      border: 1px solid #ef4444;
-      box-shadow: 0 8px 24px rgba(220, 38, 38, 0.35);
-      transition: transform 0.12s ease, filter 0.12s ease;
+      background: var(--red);
+      color: #ffffff;
+      border: 1px solid var(--red-hi);
+      border-bottom: 1px solid var(--red-hi);
+      font-family: var(--mono);
+      font-size: 14.5px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      transition: background 0.12s ease;
     }
-    .btn-dl:hover { text-decoration: none; filter: brightness(1.08); transform: translateY(-1px); }
-    .btn-dl small { font-family: var(--mono); font-weight: 400; opacity: 0.9; font-size: 12px; }
-    .btn-gh {
+    .btn-primary:hover { background: var(--red-hi); color: #ffffff; }
+    .btn-primary small { font-weight: 400; color: rgba(255, 255, 255, 0.8); font-size: 12px; }
+
+    .btn-secondary {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       padding: 13px 22px;
-      border-radius: 7px;
       background: var(--surface-2);
       color: var(--text);
-      font-weight: 600;
-      font-size: 14px;
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-hi);
+      border-bottom: 1px solid var(--border-hi);
+      font-family: var(--mono);
+      font-size: 13.5px;
+      transition: border-color 0.12s ease;
     }
-    .btn-gh:hover { border-color: #58a6ff; text-decoration: none; }
+    .btn-secondary:hover { border-color: var(--red-hi); color: #ffffff; }
 
-    /* Stats bar */
-    .stats {
-      margin-top: 18px;
+    /* Telemetry strip */
+    .telemetry {
+      margin-top: 14px;
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       background: var(--surface);
       border: 1px solid var(--border);
-      border-top: 3px solid var(--red);
-      border-radius: 8px;
-      overflow: hidden;
+      border-top: 2px solid var(--red);
     }
-    .stat { padding: 16px 12px; text-align: center; border-right: 1px solid var(--border); }
-    .stat:last-child { border-right: none; }
-    .stat b { display: block; font-size: 22px; font-weight: 800; color: #fff; }
-    .stat.red b { color: var(--red-hi); }
-    .stat.green b { color: var(--green); }
-    .stat span { font-family: var(--mono); font-size: 11px; color: var(--muted); text-transform: uppercase; }
+    .tel-cell {
+      padding: 14px 10px;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+    .tel-cell:last-child { border-right: none; }
+    .tel-cell b {
+      display: block;
+      font-family: var(--mono);
+      font-size: 20px;
+      color: #ffffff;
+      letter-spacing: 0.03em;
+    }
+    .tel-cell.red b { color: #e26d70; }
+    .tel-cell.ok b { color: #86d8a6; }
+    .tel-cell span {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
 
-    /* Sections */
-    section { margin-top: 42px; }
-    .sec-bar {
+    /* Section headers — pure 1996 Standard Procedures style */
+    section { margin-top: 40px; }
+    .sec-head {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 14px;
+      margin-bottom: 16px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-left: 4px solid var(--red);
-      border-radius: 6px;
-      padding: 10px 16px;
-      margin-bottom: 18px;
     }
-    .sec-bar h2 {
-      font-size: 16px;
-      font-weight: 800;
-      letter-spacing: 0.8px;
-      text-transform: uppercase;
-      color: #fff;
-    }
-    .sec-bar .num {
-      margin-left: auto;
+    .sec-num {
+      background: var(--red);
+      color: #ffffff;
       font-family: var(--mono);
-      font-size: 13px;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 9px 14px;
+      letter-spacing: 0.05em;
+    }
+    .sec-title {
+      font-family: var(--mono);
+      font-size: 15.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #f0f2f6;
+    }
+    .sec-tag {
+      margin-left: auto;
+      padding-right: 14px;
+      font-family: var(--mono);
+      font-size: 11.5px;
       color: var(--muted);
     }
 
-    /* Install steps */
-    .steps-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-    .step-card {
+    /* Cards & grids */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+    .panel {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 18px;
+      padding: 16px 18px;
     }
-    .step-num {
-      display: inline-block;
+    .step-kicker {
       font-family: var(--mono);
-      font-size: 12px;
-      color: #fca5a5;
-      background: rgba(220, 38, 38, 0.16);
-      border: 1px solid rgba(220, 38, 38, 0.45);
-      padding: 2px 8px;
-      border-radius: 4px;
-      margin-bottom: 10px;
+      font-size: 11.5px;
+      color: #d87a7d;
+      margin-bottom: 6px;
+      letter-spacing: 0.05em;
     }
-    .step-card h3 { font-size: 15px; margin-bottom: 6px; }
-    .step-card p { font-size: 13.5px; color: var(--sub); }
+    .panel h3 { font-size: 15px; margin-bottom: 6px; color: #ffffff; }
+    .panel p { font-size: 13.5px; color: var(--sub); }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+    .shot {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      transition: border-color 0.14s ease;
+    }
+    .shot:hover { border-color: var(--red-hi); }
+    .shot-bar {
+      display: flex;
+      justify-content: space-between;
+      padding: 7px 11px;
+      background: #101218;
+      border-bottom: 1px solid var(--border);
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--sub);
+    }
+    .shot img { display: block; width: 100%; height: auto; }
+
+    /* Tables */
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+    th {
+      background: #101218;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    tr:last-child td { border-bottom: none; }
+    .emb-cell { display: inline-flex; align-items: center; gap: 8px; }
+    .emb-cell img { image-rendering: pixelated; width: 24px; height: 24px; }
+
+    /* Releases live list */
+    .rel-list { display: grid; gap: 10px; }
+    .rel-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--border-hi);
+      padding: 13px 16px;
+    }
+    .rel-row.latest { border-left-color: var(--red); }
+    .rel-tag {
+      font-family: var(--mono);
+      font-size: 14px;
+      font-weight: 700;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .rel-badge {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border: 1px solid rgba(56, 161, 105, 0.5);
+      background: rgba(56, 161, 105, 0.12);
+      color: #9ae6b4;
+    }
+    .rel-desc { font-size: 13px; color: var(--sub); margin-top: 3px; }
+    .rel-actions { display: flex; align-items: center; gap: 10px; font-family: var(--mono); font-size: 12px; }
+    .rel-dl {
+      padding: 5px 10px;
+      background: #101218;
+      border: 1px solid var(--border);
+      color: var(--sub);
+    }
+    .rel-btn {
+      padding: 6px 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border-hi);
+      color: var(--text);
+      text-transform: uppercase;
+      font-size: 11.5px;
+      letter-spacing: 0.04em;
+    }
+    .rel-btn:hover { border-color: var(--red-hi); color: #ffffff; }
+    .rel-row.latest .rel-btn { background: var(--red); border-color: var(--red-hi); color: #ffffff; }
 
     /* Code box */
     .code-box {
       position: relative;
-      margin-top: 14px;
-      background: #0b0f14;
+      margin-top: 12px;
+      padding: 14px 16px;
+      background: #0a0b0f;
       border: 1px solid var(--border);
       border-left: 3px solid var(--red);
-      border-radius: 6px;
-      padding: 14px 16px;
       font-family: var(--mono);
-      font-size: 13px;
+      font-size: 12.5px;
       overflow-x: auto;
-      color: #e6edf3;
+      color: #dce1ea;
     }
     .copy-btn {
       position: absolute;
@@ -326,142 +445,57 @@
       right: 10px;
       background: var(--surface-2);
       color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 5px;
+      border: 1px solid var(--border-hi);
       padding: 4px 10px;
       font-family: var(--mono);
-      font-size: 12px;
+      font-size: 11.5px;
       cursor: pointer;
     }
     .copy-btn:hover { border-color: var(--red-hi); }
-
-    /* Screenshot grids */
-    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-    .shot {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      overflow: hidden;
-      cursor: zoom-in;
-      transition: border-color 0.14s ease, transform 0.14s ease;
-    }
-    .shot:hover { border-color: var(--red-hi); transform: translateY(-2px); }
-    .shot .cap {
-      padding: 8px 12px;
-      font-family: var(--mono);
-      font-size: 12px;
-      color: var(--sub);
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-    }
-    .shot img { display: block; width: 100%; height: auto; }
-
-    /* Tables */
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 18px;
-    }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
-    th { color: var(--muted); font-family: var(--mono); font-size: 12px; text-transform: uppercase; background: #11161f; }
-    tr:last-child td { border-bottom: none; }
-    .emb-cell { display: inline-flex; align-items: center; gap: 8px; }
-    .emb-cell img { image-rendering: pixelated; width: 24px; height: 24px; }
-
-    /* Releases live list */
-    .rel-list { display: grid; gap: 12px; }
-    .rel-item {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 14px 18px;
-    }
-    .rel-item.latest { border-color: rgba(220, 38, 38, 0.65); }
-    .rel-tag {
-      font-family: var(--mono);
-      font-weight: 700;
-      font-size: 14px;
-      color: #fff;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .tag-new {
-      font-size: 11px;
-      padding: 2px 7px;
-      border-radius: 99px;
-      background: rgba(34, 197, 94, 0.16);
-      color: #4ade80;
-      border: 1px solid rgba(34, 197, 94, 0.45);
-    }
-    .rel-meta { font-size: 13px; color: var(--sub); margin-top: 3px; }
-    .rel-right { display: flex; align-items: center; gap: 12px; }
-    .dl-pill {
-      font-family: var(--mono);
-      font-size: 12px;
-      padding: 5px 10px;
-      border-radius: 5px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: var(--sub);
-    }
-    .btn-sm {
-      padding: 7px 14px;
-      border-radius: 6px;
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      color: #fff;
-      font-size: 13px;
-      font-weight: 600;
-    }
-    .btn-sm:hover { border-color: var(--red-hi); text-decoration: none; }
-    .rel-item.latest .btn-sm { background: var(--red); border-color: var(--red-hi); }
 
     /* Accordion */
     details {
       margin-top: 10px;
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 7px;
-      padding: 13px 16px;
+      padding: 12px 16px;
     }
     summary {
       cursor: pointer;
       font-weight: 600;
-      font-size: 14.5px;
-      color: #fff;
+      font-size: 14px;
+      color: #f0f2f6;
       list-style: none;
       display: flex;
       justify-content: space-between;
       align-items: center;
     }
-    summary::after { content: "+"; font-family: var(--mono); color: var(--red-hi); font-size: 18px; }
+    summary::after { content: "+"; font-family: var(--mono); color: var(--red-hi); font-size: 17px; }
     details[open] summary::after { content: "−"; }
-    details p { margin-top: 10px; color: var(--sub); font-size: 14px; }
+    details p { margin-top: 10px; color: var(--sub); font-size: 13.5px; }
 
     /* Footer */
     footer {
-      margin-top: 52px;
-      padding-top: 24px;
-      border-top: 1px solid var(--border);
+      margin-top: 48px;
+      padding: 20px 18px;
       text-align: center;
-      font-size: 13px;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--red);
+      border-right: 3px solid var(--red);
+      background: var(--surface);
+      font-family: var(--mono);
+      font-size: 12px;
       color: var(--muted);
     }
-    footer .links { margin-bottom: 10px; }
-    footer .links a { color: var(--sub); margin: 0 8px; }
+    footer b { color: var(--text); }
+    footer .links { margin-bottom: 8px; }
+    footer .links a { color: var(--sub); border-bottom: none; margin: 0 7px; }
+    footer .links a:hover { color: #ffffff; }
     .redesign-note {
       margin-top: 10px;
-      font-size: 12px;
-      color: #6e7681;
+      font-family: var(--sans);
+      font-size: 11.5px;
+      color: #5a6270;
     }
 
     /* Lightbox */
@@ -469,7 +503,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(5, 7, 11, 0.92);
+      background: rgba(5, 6, 9, 0.93);
       z-index: 1000;
       align-items: center;
       justify-content: center;
@@ -477,262 +511,266 @@
       cursor: zoom-out;
     }
     .lightbox.open { display: flex; }
-    .lightbox img { max-width: 96vw; max-height: 92vh; border-radius: 6px; border: 1px solid var(--red); }
+    .lightbox img { max-width: 96vw; max-height: 92vh; border: 1px solid var(--red); }
 
-    @media (max-width: 780px) {
-      .stats { grid-template-columns: repeat(2, 1fr); }
-      .stat:nth-child(2) { border-right: none; }
-      .stat:nth-child(1), .stat:nth-child(2) { border-bottom: 1px solid var(--border); }
+    @media (max-width: 760px) {
+      .telemetry { grid-template-columns: repeat(2, 1fr); }
+      .tel-cell:nth-child(2) { border-right: none; }
+      .tel-cell:nth-child(1), .tel-cell:nth-child(2) { border-bottom: 1px solid var(--border); }
       .steps-grid, .grid-2 { grid-template-columns: 1fr; }
+      .sec-tag { display: none; }
     }
   </style>
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-in">
-      <div class="brand">
-        <span class="brand-dot"></span>
-        <span>Standard Procedures · Русификатор <span style="color:var(--muted);font-weight:500;">by ciell11</span></span>
-      </div>
-      <nav class="nav-links">
+  <div class="container">
+    <header class="topbar">
+      <div class="topbar-id">ДОСЬЕ #1996-RU // <b>STANDARD PROCEDURES</b> // BY CIELL11</div>
+      <nav class="topbar-nav">
         <a href="#install">Установка</a>
         <a href="#compare">Перевод</a>
         <a href="#guide">Памятка F10</a>
-        <a href="#emblems">Значки 1:1</a>
+        <a href="#emblems">Значки</a>
         <a href="#releases">Релизы</a>
         <a href="#faq">FAQ</a>
-        <a href="https://github.com/ciell11/Standard-Procedures-RU">GitHub ↗</a>
+        <a href="https://github.com/ciell11/Standard-Procedures-RU">GitHub</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main class="wrap">
-    <div class="hero-card">
-      <img
-        class="hero-img"
-        src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/ui/hero.png"
-        alt="Standard Procedures — Полный русификатор v1.3.0 Stable by ciell11"
-      />
-      <div class="hero-body">
-        <div class="pills">
-          <span class="pill red"><span class="k">РЕЛИЗ</span><span class="v">v1.3.0 STABLE</span></span>
-          <span class="pill slate"><span class="k">ИГРА</span><span class="v">1.0.2 – 1.1.0</span></span>
-          <span class="pill orange" id="live-dl-pill" title="Живые данные из GitHub Releases API"><span class="k">СКАЧИВАНИЯ</span><span class="v" id="live-dl-val">...</span></span>
-          <span class="pill green"><span class="k">МУЛЬТИПЛЕЕР</span><span class="v">100% ЧИСТЫЙ</span></span>
-        </div>
+    <main>
+      <div class="hero-wrap">
+        <img
+          class="hero-img"
+          src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/ui/hero.png"
+          alt="Standard Procedures — Русификатор v1.3.0 Stable by ciell11"
+        />
+        <div class="hero-meta">
+          <div class="status-row">
+            <span class="chip red"><span class="k">РЕЛИЗ</span><span class="v">v1.3.0</span></span>
+            <span class="chip"><span class="k">ИГРА</span><span class="v">1.0.2 – 1.1.0</span></span>
+            <span class="chip" id="live-dl-chip" title="Живые данные из GitHub Releases API"><span class="k">СКАЧИВАНИЯ</span><span class="v" id="live-dl-val">...</span></span>
+            <span class="chip ok"><span class="k">МУЛЬТИПЛЕЕР</span><span class="v">БЕЗ МЕТКИ</span></span>
+          </div>
 
-        <p class="hero-lead">
-          Полный перевод <strong>Standard Procedures</strong> (Godot 4.8): 2 571 строка, 9 кириллических шрифтов в стиле игры,
-          4-вкладочная <strong>Памятка оперативника (<kbd>F10</kbd>, перебинживается)</strong> со всеми 14 сценариями,
-          пиксель-перфектные значки <strong>1:1</strong> в лобби, авто-фикс русской раскладки и мгновенное переключение языка по <kbd>F9</kbd>.
-        </p>
+          <p class="hero-desc">
+            Полная русская локализация <strong>Standard Procedures</strong> (Godot 4.8): 2 571 строка, 9 кириллических шрифтов в стиле игры,
+            4-вкладочная <strong>Памятка оперативника (<kbd>F10</kbd>, перебинживается)</strong> со всеми 14 сценариями,
+            пиксель-перфектные значки <strong>1:1</strong> в лобби, авто-фикс русской раскладки и мгновенная смена языка по <kbd>F9</kbd>.
+          </p>
 
-        <div class="cta-row">
-          <a
-            class="btn-dl"
-            href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip"
-          >
-            <span>⬇ СКАЧАТЬ РУСИФИКАТОР</span>
-            <small>v1.3.0 · ZIP · 1,21 МБ</small>
-          </a>
-          <a class="btn-gh" href="https://github.com/ciell11/Standard-Procedures-RU">
-            Открыть на GitHub →
-          </a>
-        </div>
-      </div>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><b>2 571</b><span>строка перевода</span></div>
-      <div class="stat"><b>9 шрифтов</b><span>кириллица SIL OFL</span></div>
-      <div class="stat red"><b>14 сценариев</b><span>в памятке F10</span></div>
-      <div class="stat green"><b>0.012 мс</b><span>нагрузка / кадр</span></div>
-    </div>
-
-    <section id="install">
-      <div class="sec-bar">
-        <h2>Установка за 1 шаг</h2>
-        <span class="num">[ 01 / 05 ]</span>
-      </div>
-      <div class="steps-grid">
-        <div class="step-card">
-          <span class="step-num">ШАГ 01</span>
-          <h3>Скачайте архив</h3>
-          <p>Загрузите <code>v1.3.0 Stable ZIP</code> (1,21 МБ) и закройте игру перед копированием.</p>
-        </div>
-        <div class="step-card">
-          <span class="step-num">ШАГ 02</span>
-          <h3>Перекиньте в папку игры</h3>
-          <p>Распакуйте <code>override.cfg</code> и <code>rus_ciell11/</code> рядом с <code>Standard_Procedures.exe</code>. Оригинальный <code>.pck</code> не меняется.</p>
-        </div>
-        <div class="step-card">
-          <span class="step-num">ШАГ 03</span>
-          <h3>Запускайте игру</h3>
-          <p>Перевод и значки включатся сами. <kbd>F9</kbd> — смена языка, <kbd>F10</kbd> — Памятка оперативника.</p>
+          <div class="cta-row">
+            <a
+              class="btn-primary"
+              href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip"
+            >
+              <span>⬇ Скачать ZIP</span>
+              <small>v1.3.0 · 1,21 МБ</small>
+            </a>
+            <a class="btn-secondary" href="https://github.com/ciell11/Standard-Procedures-RU">
+              Исходный код на GitHub →
+            </a>
+          </div>
         </div>
       </div>
 
-      <details>
-        <summary>У меня уже есть override.cfg (стоят AutoReloadMod и другие моды)</summary>
-        <p>При копировании нажмите <strong>«Пропустить»</strong> для <code>override.cfg</code>, скопируйте папку <code>rus_ciell11</code> и допишите <code>RuMod</code> в свой файл:</p>
-        <div class="code-box">
-          <button class="copy-btn" onclick="copyText('cfg-merge', this)">Копировать</button>
-          <pre id="cfg-merge">[autoload]
+      <div class="telemetry">
+        <div class="tel-cell"><b>2 571</b><span>строк перевода</span></div>
+        <div class="tel-cell"><b>9 ШРИФТОВ</b><span>кириллица SIL OFL</span></div>
+        <div class="tel-cell red"><b>14 СЦЕНАРИЕВ</b><span>в памятке F10</span></div>
+        <div class="tel-cell ok"><b>0.012 МС</b><span>нагрузка / кадр</span></div>
+      </div>
+
+      <section id="install">
+        <div class="sec-head">
+          <div class="sec-num">01</div>
+          <h2 class="sec-title">Установка за 1 шаг</h2>
+          <div class="sec-tag">DRAG &amp; DROP // PCK НЕ ТРОГАЕТСЯ</div>
+        </div>
+        <div class="steps-grid">
+          <div class="panel">
+            <div class="step-kicker">ШАГ 01</div>
+            <h3>Скачайте архив</h3>
+            <p>Загрузите <code>v1.3.0 Stable ZIP</code> (1,21 МБ) и закройте игру перед копированием.</p>
+          </div>
+          <div class="panel">
+            <div class="step-kicker">ШАГ 02</div>
+            <h3>Перекиньте в игру</h3>
+            <p>Распакуйте <code>override.cfg</code> и <code>rus_ciell11/</code> рядом с <code>Standard_Procedures.exe</code>.</p>
+          </div>
+          <div class="panel">
+            <div class="step-kicker">ШАГ 03</div>
+            <h3>Запускайте игру</h3>
+            <p>Перевод и значки включатся сами. <kbd>F9</kbd> — язык, <kbd>F10</kbd> — Памятка.</p>
+          </div>
+        </div>
+
+        <details>
+          <summary>У меня уже есть override.cfg (стоят AutoReloadMod и другие моды)</summary>
+          <p>При копировании нажмите <strong>«Пропустить»</strong> для <code>override.cfg</code>, скопируйте папку <code>rus_ciell11</code> и допишите <code>RuMod</code> в свой файл:</p>
+          <div class="code-box">
+            <button class="copy-btn" onclick="copyText('cfg-merge', this)">Копировать</button>
+            <pre id="cfg-merge">[autoload]
 AutoReloadMod="*res://auto_reload_mod/auto_reload_mod.gd"
 RuMod="*res://rus_ciell11/ru_mod.gd"
 
 [internationalization]
 locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")</pre>
-        </div>
-      </details>
-    </section>
-
-    <section id="compare">
-      <div class="sec-bar">
-        <h2>Перевод в игре (English ↔ Русский)</h2>
-        <span class="num">[ 02 / 05 ]</span>
-      </div>
-      <div class="grid-2">
-        <div class="shot" onclick="openLightbox(this)">
-          <div class="cap"><span>English (оригинал)</span><span>F9</span></div>
-          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/03_pause_settings_en.png" alt="Настройки на английском" loading="lazy" />
-        </div>
-        <div class="shot" onclick="openLightbox(this)">
-          <div class="cap"><span>Русский (v1.3.0 Stable)</span><span>v1.0.8</span></div>
-          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/02_pause_settings_ru.png" alt="Настройки на русском" loading="lazy" />
-        </div>
-        <div class="shot" onclick="openLightbox(this)">
-          <div class="cap"><span>Список серверов, фильтры и теги</span><span>MenuButton</span></div>
-          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/05_server_browser.png" alt="Фильтры и теги серверов" loading="lazy" />
-        </div>
-        <div class="shot" onclick="openLightbox(this)">
-          <div class="cap"><span>Галерея (Камера · Газета · Портреты)</span><span>TabContainer</span></div>
-          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/12_gallery_v130.png" alt="Галерея на русском" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="guide">
-      <div class="sec-bar">
-        <h2>Памятка оперативника · F10 (4 вкладки + ребинд)</h2>
-        <span class="num">[ 03 / 05 ]</span>
-      </div>
-      <div class="shot" onclick="openLightbox(this)" style="margin-bottom:14px;">
-        <div class="cap"><span>1. Задания и сценарии (все 14 сценариев с множителями наград)</span><span>Свободный курсор · Ребинд клавиши</span></div>
-        <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/06_field_guide_f10.png" alt="Памятка оперативника v1.3.0" loading="lazy" />
-      </div>
-      <div class="card">
-        <p style="color:var(--sub);font-size:14px;">
-          Открывается прямо в матче по <kbd>F10</kbd> (курсор мыши разблокируется сам). Внутри 4 вкладки:
-          <strong style="color:#fff;">Задания и сценарии</strong> (<em>Тугой карман ×2, Чистая сделка ×2, Зачистка улиц ×2, Давление ×1.75</em> и все остальные),
-          <strong style="color:#fff;">Бой и перезарядка</strong>, <strong style="color:#fff;">Кошелёк и роли</strong> и <strong style="color:#fff;">Мод и клавиши</strong>.
-          Переназначить клавишу можно в <strong>Настройки → Геймплей → <code>Кл.: F10</code></strong> (<kbd>Backspace</kbd> сбрасывает обратно).
-        </p>
-      </div>
-    </section>
-
-    <section id="emblems">
-      <div class="sec-bar">
-        <h2>Значки в лобби и матче (1:1 NEAREST)</h2>
-        <span class="num">[ 04 / 05 ]</span>
-      </div>
-      <div class="card" style="margin-bottom:14px;">
-        <table>
-          <thead>
-            <tr>
-              <th>Сторона / экран</th>
-              <th>Игрок с модом</th>
-              <th>Автор</th>
-              <th>Где показывается</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Лобби и наблюдатели</strong></td>
-              <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/neutral_player.png" alt="РУ" /> <code>[РУ]</code></span></td>
-              <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/neutral_author.png" alt="11" /> <code>ciell11</code></span></td>
-              <td style="color:var(--sub);">Лобби, список наблюдателей</td>
-            </tr>
-            <tr>
-              <td><strong style="color:#f87171;">ЗЕЛЕНОМАШ</strong></td>
-              <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/zm_player.png" alt="РУ" /> Круг</span></td>
-              <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/zm_author.png" alt="11" /> <code>ciell11</code></span></td>
-              <td style="color:var(--sub);">Выбор команды, карточка, итоги матча</td>
-            </tr>
-            <tr>
-              <td><strong style="color:#60a5fa;">СМОГ (МВД)</strong></td>
-              <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/smog_player.png" alt="РУ" /> Щит</span></td>
-              <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/smog_author.png" alt="11" /> <code>ciell11</code></span></td>
-              <td style="color:var(--sub);">Выбор команды, карточка, итоги матча</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <div class="grid-2">
-        <div class="shot" onclick="openLightbox(this)">
-          <div class="cap"><span>ЗЕЛЕНОМАШ · 24×24 NEAREST</span><span>1:1</span></div>
-          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/09_emblem_zm.png" alt="Значок ЗЕЛЕНОМАШ" loading="lazy" />
-        </div>
-        <div class="shot" onclick="openLightbox(this)">
-          <div class="cap"><span>СМОГ · Щит + раскрытая карточка</span><span>1:1</span></div>
-          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/10_emblem_smog.png" alt="Значок СМОГ" loading="lazy" />
-        </div>
-      </div>
-    </section>
-
-    <section id="releases">
-      <div class="sec-bar">
-        <h2>Все релизы и живые скачивания</h2>
-        <span class="num" id="live-rel-total">GitHub API</span>
-      </div>
-      <div class="rel-list" id="rel-list">
-        <div class="rel-item latest">
-          <div>
-            <div class="rel-tag">v1.3.0 <span class="tag-new">Latest</span></div>
-            <div class="rel-meta">Полный перевод v1.0.7–v1.0.8+ (до v1.1.0), 14 сценариев в F10 + ребинд клавиши, значки 1:1</div>
           </div>
-          <div class="rel-right">
-            <a class="btn-sm" href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip">Скачать ZIP</a>
+        </details>
+      </section>
+
+      <section id="compare">
+        <div class="sec-head">
+          <div class="sec-num">02</div>
+          <h2 class="sec-title">Перевод в игре (English ↔ Русский)</h2>
+          <div class="sec-tag">НАЖМИТЕ ДЛЯ УВЕЛИЧЕНИЯ</div>
+        </div>
+        <div class="grid-2">
+          <div class="shot" onclick="openLightbox(this)">
+            <div class="shot-bar"><span>ENGLISH // ОРИГИНАЛ</span><span>F9</span></div>
+            <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/03_pause_settings_en.png" alt="Настройки на английском" loading="lazy" />
+          </div>
+          <div class="shot" onclick="openLightbox(this)">
+            <div class="shot-bar"><span>РУССКИЙ // v1.3.0 STABLE</span><span>BUILD 1.0.8</span></div>
+            <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/02_pause_settings_ru.png" alt="Настройки на русском" loading="lazy" />
+          </div>
+          <div class="shot" onclick="openLightbox(this)">
+            <div class="shot-bar"><span>СЕРВЕРЫ // ФИЛЬТРЫ И ТЕГИ</span><span>MENUBUTTON</span></div>
+            <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/05_server_browser.png" alt="Список серверов" loading="lazy" />
+          </div>
+          <div class="shot" onclick="openLightbox(this)">
+            <div class="shot-bar"><span>ГАЛЕРЕЯ // КАМЕРА · ГАЗЕТА · ПОРТРЕТЫ</span><span>TABCONTAINER</span></div>
+            <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/12_gallery_v130.png" alt="Галерея на русском" loading="lazy" />
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section id="faq">
-      <div class="sec-bar">
-        <h2>Частые вопросы</h2>
-        <span class="num">[ 05 / 05 ]</span>
-      </div>
-      <details open>
-        <summary>Работает ли русификатор в мультиплеере?</summary>
-        <p>Да, на 100%. Оригинальный <code>Standard_Procedures.pck</code> не меняется, сетевые RPC не трогаются, лобби не помечается как модифицированное — можно играть на любых серверах и с друзьями без мода.</p>
-      </details>
-      <details>
-        <summary>Какие версии Standard Procedures поддерживаются?</summary>
-        <p>Полностью проверено на <code>v1.0.2 – v1.0.8</code> (совместимо вплоть до <code>v1.1.0</code>, Godot 4.8) — 0 ошибок <code>stderr</code> / RPC.</p>
-      </details>
-      <details>
-        <summary>Кто видит значок в лобби и можно ли его выключить?</summary>
-        <p>Значки автоматически видят все игроки с версией <code>v1.2.1+</code> через <code>Steam.setLobbyMemberData</code> (даже если включён English по <kbd>F9</kbd>). Игроки без мода ничего не видят. Выключается в 1 клик в <strong>Настройки → Геймплей → Значок мода в лобби</strong>.</p>
-      </details>
-      <details>
-        <summary>Как удалить русификатор?</summary>
-        <p>Удалите папку <code>rus_ciell11</code> и уберите строку <code>RuMod</code> из <code>override.cfg</code> (или удалите <code>override.cfg</code>, если других модов нет).</p>
-      </details>
-    </section>
+      <section id="guide">
+        <div class="sec-head">
+          <div class="sec-num">03</div>
+          <h2 class="sec-title">Памятка оперативника · F10</h2>
+          <div class="sec-tag">4 ВКЛАДКИ // 14 СЦЕНАРИЕВ // РЕБИНД</div>
+        </div>
+        <div class="shot" onclick="openLightbox(this)" style="margin-bottom:12px;">
+          <div class="shot-bar"><span>1. ЗАДАНИЯ И СЦЕНАРИИ (ТУГОЙ КАРМАН, ЧИСТАЯ СДЕЛКА, ЗАЧИСТКА УЛИЦ...)</span><span>СВОБОДНЫЙ КУРСОР</span></div>
+          <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/06_field_guide_f10.png" alt="Памятка оперативника v1.3.0" loading="lazy" />
+        </div>
+        <div class="panel">
+          <p>
+            Открывается в матче по <kbd>F10</kbd> (мышь разблокируется автоматически). Внутри 4 вкладки:
+            <strong style="color:#fff;">Задания и сценарии</strong> (все 14 сценариев ЗЕЛЕНОМАШ, СМОГ и «Под прикрытием» с точными множителями),
+            <strong style="color:#fff;">Бой и перезарядка</strong>, <strong style="color:#fff;">Кошелёк и роли</strong>, <strong style="color:#fff;">Мод и клавиши</strong>.
+            Клавишу можно переназначить в <strong>Настройки → Геймплей → <code>Кл.: F10</code></strong> (<kbd>Backspace</kbd> — сброс).
+          </p>
+        </div>
+      </section>
+
+      <section id="emblems">
+        <div class="sec-head">
+          <div class="sec-num">04</div>
+          <h2 class="sec-title">Значки в лобби и матче (1:1 NEAREST)</h2>
+          <div class="sec-tag">STEAM LOBBY DATA // 0 RPC</div>
+        </div>
+        <div class="panel" style="padding:0;margin-bottom:12px;">
+          <table>
+            <thead>
+              <tr>
+                <th>Сторона / экран</th>
+                <th>Игрок с модом</th>
+                <th>Автор</th>
+                <th>Где показывается</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Лобби и наблюдатели</strong></td>
+                <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/neutral_player.png" alt="РУ" /> <code>[РУ]</code></span></td>
+                <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/neutral_author.png" alt="11" /> <code>ciell11</code></span></td>
+                <td style="color:var(--sub);">Лобби, список наблюдателей</td>
+              </tr>
+              <tr>
+                <td><strong style="color:#d87a7d;">ЗЕЛЕНОМАШ</strong></td>
+                <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/zm_player.png" alt="РУ" /> Круг</span></td>
+                <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/zm_author.png" alt="11" /> <code>ciell11</code></span></td>
+                <td style="color:var(--sub);">Выбор команды, карточка, итоги матча</td>
+              </tr>
+              <tr>
+                <td><strong style="color:#7da6e8;">СМОГ (МВД)</strong></td>
+                <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/smog_player.png" alt="РУ" /> Щит</span></td>
+                <td><span class="emb-cell"><img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/mod/rus_ciell11/emblems/smog_author.png" alt="11" /> <code>ciell11</code></span></td>
+                <td style="color:var(--sub);">Выбор команды, карточка, итоги матча</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="grid-2">
+          <div class="shot" onclick="openLightbox(this)">
+            <div class="shot-bar"><span>ЗЕЛЕНОМАШ // КРУГ 24×24</span><span>1:1 NEAREST</span></div>
+            <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/09_emblem_zm.png" alt="Значок ЗЕЛЕНОМАШ" loading="lazy" />
+          </div>
+          <div class="shot" onclick="openLightbox(this)">
+            <div class="shot-bar"><span>СМОГ // ЩИТ + КАРТОЧКА ИГРОКА</span><span>1:1 NEAREST</span></div>
+            <img src="https://raw.githubusercontent.com/ciell11/Standard-Procedures-RU/main/assets/screenshots/10_emblem_smog.png" alt="Значок СМОГ" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section id="releases">
+        <div class="sec-head">
+          <div class="sec-num">05</div>
+          <h2 class="sec-title">Релизы и живая статистика</h2>
+          <div class="sec-tag" id="live-rel-total">GITHUB RELEASES API</div>
+        </div>
+        <div class="rel-list" id="rel-list">
+          <div class="rel-row latest">
+            <div>
+              <div class="rel-tag">v1.3.0 <span class="rel-badge">LATEST</span></div>
+              <div class="rel-desc">Перевод v1.0.7–v1.0.8+ (до v1.1.0), 14 сценариев в F10 + ребинд, значки 1:1</div>
+            </div>
+            <div class="rel-actions">
+              <a class="rel-btn" href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip">Скачать ZIP</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="sec-head">
+          <div class="sec-num">06</div>
+          <h2 class="sec-title">Частые вопросы (FAQ)</h2>
+          <div class="sec-tag">МУЛЬТИПЛЕЕР // СОВМЕСТИМОСТЬ</div>
+        </div>
+        <details open>
+          <summary>Работает ли русификатор в мультиплеере?</summary>
+          <p>Да, на 100%. Оригинальный <code>Standard_Procedures.pck</code> не изменяется, сетевые RPC не затрагиваются, лобби не помечается как модифицированное.</p>
+        </details>
+        <details>
+          <summary>Какие версии игры поддерживаются?</summary>
+          <p>Полностью проверено на <code>v1.0.2 – v1.0.8</code> (совместимо вплоть до <code>v1.1.0</code>, Godot 4.8) — 0 ошибок <code>stderr</code> / RPC.</p>
+        </details>
+        <details>
+          <summary>Кто видит значок в лобби и можно ли его отключить?</summary>
+          <p>Значки видят все игроки с версией <code>v1.2.1+</code> через <code>Steam.setLobbyMemberData</code> (даже на English по <kbd>F9</kbd>). Игроки без мода ничего не видят. Отключается в 1 клик: <strong>Настройки → Геймплей → Значок мода в лобби</strong>.</p>
+        </details>
+        <details>
+          <summary>Как удалить русификатор?</summary>
+          <p>Удалите папку <code>rus_ciell11</code> и уберите строку <code>RuMod</code> из <code>override.cfg</code> (или удалите <code>override.cfg</code>, если других модов нет).</p>
+        </details>
+      </section>
+    </main>
 
     <footer>
       <div class="links">
-        <a href="https://github.com/ciell11"><strong>ciell11</strong></a>·
-        <a href="https://github.com/ciell11/Standard-Procedures-RU">GitHub</a>·
-        <a href="https://github.com/ciell11/Standard-Procedures-RU/releases">Релизы</a>·
-        <a href="https://github.com/ciell11/Standard-Procedures-RU/blob/main/docs/CHANGELOG.md">История версий</a>·
-        <a href="https://github.com/ciell11/Standard-Procedures-RU/blob/main/docs/OFL_FONTS.md">Шрифты (SIL OFL)</a>
+        <a href="https://github.com/ciell11"><b>CIELL11</b></a>·
+        <a href="https://github.com/ciell11/Standard-Procedures-RU">GITHUB</a>·
+        <a href="https://github.com/ciell11/Standard-Procedures-RU/releases">РЕЛИЗЫ</a>·
+        <a href="https://github.com/ciell11/Standard-Procedures-RU/blob/main/docs/CHANGELOG.md">CHANGELOG</a>·
+        <a href="https://github.com/ciell11/Standard-Procedures-RU/blob/main/docs/OFL_FONTS.md">SIL OFL 1.1</a>
       </div>
-      <div>Standard Procedures · Русификатор v1.3.0 Stable · MIT License + SIL OFL 1.1</div>
+      <div><b>STANDARD PROCEDURES • РУСИФИКАТОР v1.3.0 STABLE</b> // ЖЕЛТОГОРОД, 1996 // ОРИГИНАЛЬНЫЕ ФАЙЛЫ ИГРЫ НЕ РАСПРОСТРАНЯЮТСЯ</div>
       <div class="redesign-note">Не пугайтесь — мы просто обновили оформление страницы. Сам русификатор, все релизы и история скачиваний на месте.</div>
     </footer>
-  </main>
+  </div>
 
   <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
     <img id="lightbox-img" src="" alt="Увеличенный скриншот" />
@@ -755,13 +793,13 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")</pre>
       if (e.key === 'Escape') document.getElementById('lightbox').classList.remove('open');
     });
 
-    // Live GitHub Releases API counter + dynamic release breakdown (100% real counts!)
+    // Live GitHub Releases API counter + per-release breakdown (100% real counts!)
     (function loadLiveStats() {
       const valEl = document.getElementById('live-dl-val');
-      const pillEl = document.getElementById('live-dl-pill');
+      const chipEl = document.getElementById('live-dl-chip');
       const listEl = document.getElementById('rel-list');
       const totEl = document.getElementById('live-rel-total');
-      const cacheKey = 'sp_ru_dl_v2';
+      const cacheKey = 'sp_ru_dl_v3';
       const cached = localStorage.getItem(cacheKey);
       if (cached && valEl) valEl.textContent = cached;
 
@@ -785,22 +823,22 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")</pre>
             parts.push(rel.tag_name + ': ' + relDl);
             const isLatest = (idx === 0);
             rows.push(
-              '<div class="rel-item' + (isLatest ? ' latest' : '') + '">' +
+              '<div class="rel-row' + (isLatest ? ' latest' : '') + '">' +
                 '<div>' +
-                  '<div class="rel-tag">' + rel.tag_name + (isLatest ? ' <span class="tag-new">Latest</span>' : '') + '</div>' +
-                  '<div class="rel-meta">' + (rel.name || rel.tag_name) + '</div>' +
+                  '<div class="rel-tag">' + rel.tag_name + (isLatest ? ' <span class="rel-badge">LATEST</span>' : '') + '</div>' +
+                  '<div class="rel-desc">' + (rel.name || rel.tag_name) + '</div>' +
                 '</div>' +
-                '<div class="rel-right">' +
-                  '<span class="dl-pill">⬇ ' + relDl + '</span>' +
-                  '<a class="btn-sm" href="' + zipUrl + '">Скачать ZIP</a>' +
+                '<div class="rel-actions">' +
+                  '<span class="rel-dl">⬇ ' + relDl + '</span>' +
+                  '<a class="rel-btn" href="' + zipUrl + '">Скачать ZIP</a>' +
                 '</div>' +
               '</div>'
             );
           });
           if (total > 0) {
             if (valEl) valEl.textContent = String(total);
-            if (pillEl) pillEl.title = 'Всего по релизам GitHub: ' + parts.join(' • ');
-            if (totEl) totEl.textContent = 'Всего: ' + total;
+            if (chipEl) chipEl.title = 'Всего по релизам GitHub: ' + parts.join(' • ');
+            if (totEl) totEl.textContent = 'ВСЕГО СКАЧИВАНИЙ: ' + total;
             if (listEl && rows.length) listEl.innerHTML = rows.join('');
             localStorage.setItem(cacheKey, String(total));
           }

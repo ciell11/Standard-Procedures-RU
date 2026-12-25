@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="46" viewBox="0 0 1000 46" role="img" aria-label="ЗНАЧКИ В ЛОББИ И МАТЧЕ">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="44" viewBox="0 0 1000 44" role="img" aria-label="ЗНАЧКИ В ЛОББИ И МАТЧЕ">
   <defs>
     <pattern id="hatch" width="10" height="10" patternTransform="rotate(35 0 0)" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="0" y2="10" stroke="#ef4444" stroke-opacity="0.16" stroke-width="3"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#c82328" stroke-opacity="0.14" stroke-width="3"/>
     </pattern>
   </defs>
-  <rect x="1" y="1" width="998" height="44" rx="5" fill="#141922" stroke="#283242" stroke-width="1.5"/>
-  <rect x="1" y="1" width="46" height="44" rx="5" fill="#231217"/>
-  <rect x="1" y="1" width="4" height="44" rx="2" fill="#dc2626"/>
-  <path d="M23 11 L32 14.5 V22 C32 27.5 28 31.8 23 34 C18 31.8 14 27.5 14 22 V14.5 Z" fill="none" stroke="#ef4444" stroke-width="2"/><text x="23" y="25" text-anchor="middle" fill="#ffffff" font-family="Consolas, monospace" font-size="9" font-weight="700">РУ</text>
-  <text x="64" y="29" fill="#f3f4f6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1.1">ЗНАЧКИ В ЛОББИ И МАТЧЕ</text>
-  <rect x="640" y="9" width="210" height="28" fill="url(#hatch)"/>
-  <text x="976" y="28" text-anchor="end" fill="#8b949e" font-family="Consolas, PT Mono, monospace" font-size="14" font-weight="700">[ 04 / 05 ]</text>
+  <rect x="0.5" y="0.5" width="999" height="43" rx="3" fill="#131720" stroke="#252c38" stroke-width="1"/>
+  <rect x="1" y="1" width="44" height="42" rx="2" fill="#1d1316"/>
+  <rect x="1" y="1" width="3" height="42" fill="#c82328"/>
+  <path d="M23 11 L32 14.5 V22 C32 27.5 28 31.8 23 34 C18 31.8 14 27.5 14 22 V14.5 Z" fill="none" stroke="#c82328" stroke-width="2"/><text x="23" y="25" text-anchor="middle" fill="#e5e7eb" font-family="Consolas, monospace" font-size="9" font-weight="700">РУ</text>
+  <text x="62" y="28" fill="#eceff4" font-family="Consolas, PT Mono, monospace" font-size="16" font-weight="700" letter-spacing="0.9">ЗНАЧКИ В ЛОББИ И МАТЧЕ</text>
+  <rect x="650" y="9" width="200" height="26" fill="url(#hatch)"/>
+  <text x="978" y="27" text-anchor="end" fill="#7d8590" font-family="Consolas, PT Mono, monospace" font-size="13" font-weight="700">[ 04 / 05 ]</text>
 </svg>
