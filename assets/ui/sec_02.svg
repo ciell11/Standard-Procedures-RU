@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="46" viewBox="0 0 1000 46" role="img" aria-label="ПЕРЕВОД В ИГРЕ">
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(35 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#ef4444" stroke-opacity="0.16" stroke-width="3"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="998" height="44" rx="5" fill="#141922" stroke="#283242" stroke-width="1.5"/>
+  <rect x="1" y="1" width="46" height="44" rx="5" fill="#231217"/>
+  <rect x="1" y="1" width="4" height="44" rx="2" fill="#dc2626"/>
+  <rect x="12" y="12" width="22" height="16" rx="2" fill="none" stroke="#ef4444" stroke-width="2"/><line x1="17" y1="33" x2="29" y2="33" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><line x1="23" y1="28" x2="23" y2="33" stroke="#ffffff" stroke-width="2"/>
+  <text x="64" y="29" fill="#f3f4f6" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="1.1">ПЕРЕВОД В ИГРЕ</text>
+  <rect x="640" y="9" width="210" height="28" fill="url(#hatch)"/>
+  <text x="976" y="28" text-anchor="end" fill="#8b949e" font-family="Consolas, PT Mono, monospace" font-size="14" font-weight="700">[ 02 / 05 ]</text>
+</svg>

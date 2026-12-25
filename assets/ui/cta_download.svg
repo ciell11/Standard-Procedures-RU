@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="56" viewBox="0 0 440 56" role="img" aria-label="Скачать русификатор v1.3.0 — ZIP, 1.21 МБ">
+  <defs>
+    <linearGradient id="redGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e11d24"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="438" height="54" rx="6" fill="#141922" stroke="#dc2626" stroke-width="2"/>
+  <path d="M 3 7 Q 3 3 7 3 L 298 3 L 298 53 L 7 53 Q 3 53 3 49 Z" fill="url(#redGrad)"/>
+  <g transform="translate(22, 16)" fill="#ffffff">
+    <rect x="9" y="0" width="6" height="12" rx="1"/>
+    <polygon points="3,11 21,11 12,20"/>
+    <rect x="2" y="21" width="20" height="3" rx="1"/>
+  </g>
+  <text x="58" y="34" fill="#ffffff" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="0.8">СКАЧАТЬ РУСИФИКАТОР</text>
+  <text x="369" y="26" fill="#f3f4f6" text-anchor="middle" font-family="Consolas, PT Mono, monospace" font-size="13" font-weight="700">v1.3.0 ZIP</text>
+  <text x="369" y="43" fill="#9ca3af" text-anchor="middle" font-family="Consolas, PT Mono, monospace" font-size="12">1,21 МБ</text>
+</svg>
