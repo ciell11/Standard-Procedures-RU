@@ -284,8 +284,8 @@ def build_translation_assets():
     po_messages["FIRM (PRACTICE)"] = "ФИРМА (ТРЕНИР.)"
     exact_map["FIRM (PRACTICE)"] = "ФИРМА (ТРЕНИР.)"
 
-    # Extra v1.0.5 / v1.0.6 static UI, lobby filters, tags, profile button, and updated helmets
-    v106_static = {
+    # Extra v1.0.5 / v1.0.6 / v1.0.7 / v1.0.8 static UI, settings, weapons, gallery tabs, keybinds & network
+    v108_static = {
         "Filter by mode...": "Фильтр по режиму...",
         "Filter by tags...": "Фильтр по тегам...",
         "Select Tags...": "Выбрать теги...",
@@ -308,13 +308,56 @@ def build_translation_assets():
         "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT WEIGHS OVER 4 KILOGRAMS.": "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ВЕСИТ БОЛЕЕ 4 КИЛОГРАММОВ.",
         "Ballistic steel helmet designed for special police forces. It's rated to stop pistol cartridges. The visor was removed.": "Стальной бронешлем для спецподразделений милиции. Держит пистолетные патроны. Забрало снято.",
         "BALLISTIC STEEL HELMET DESIGNED FOR SPECIAL POLICE FORCES. IT'S RATED TO STOP PISTOL CARTRIDGES. THE VISOR WAS REMOVED.": "СТАЛЬНОЙ БРОНЕШЛЕМ ДЛЯ СПЕЦПОДРАЗДЕЛЕНИЙ МИЛИЦИИ. ДЕРЖИТ ПИСТОЛЕТНЫЕ ПАТРОНЫ. ЗАБРАЛО СНЯТО.",
+        # v1.0.7 / v1.0.8 Settings
+        "Invert Y": "Инвертировать ось Y",
+        "Invert X": "Инвертировать ось X",
+        "Radio Feedback": "Свой голос в рации",
+        "Megaphone Feedback": "Свой голос в мегафоне",
+        # Gallery & Menu TabContainer tabs
+        "Camera": "Камера",
+        "Newspaper": "Газета",
+        "Headshots": "Портреты",
+        "Main": "Главная",
+        "Host": "Создать",
+        "Join": "Войти",
+        "Customize": "Внешность",
+        "Settings": "Настройки",
+        "Gallery": "Галерея",
+        "Credits": "Титры",
+        # Keybind mouse & key display names
+        "Left Mouse Button": "ЛКМ",
+        "Right Mouse Button": "ПКМ",
+        "Middle Mouse Button": "СКМ",
+        "Mouse Wheel Up": "Колесо ↑",
+        "Mouse Wheel Down": "Колесо ↓",
+        "Mouse Thumb Button 1": "Боковая КМ 1",
+        "Mouse Thumb Button 2": "Боковая КМ 2",
+        "Space": "Пробел",
+        # v1.0.7 / v1.0.8 Weapons, ammo & Defender kit
+        "SAIGA": "САЙГА",
+        "Saiga": "Сайга",
+        "SAIGA AMMO": "ПАТРОНЫ САЙГИ",
+        "RPK-74": "РПК-74",
+        "RPK-74 AMMO": "ПАТРОНЫ РПК-74",
+        "A fighter that specializes in situational firepower, equipped with a high-capacity machine gun.": "Боец огневой поддержки, вооружённый пулемётом с магазином повышенной ёмкости.",
+        "FRAGMENT": "ОСКОЛОЧНАЯ",
+        "SMOKE": "ДЫМОВАЯ",
+        "GAS": "ГАЗОВАЯ",
+        "FLASH": "СВЕТОШУМОВАЯ",
+        # Network / Lobby / Pause misc strings
+        "Lost connection to host.": "Потеряно соединение с хостом.",
+        "Denied entry from lobby.": "Вход в лобби отклонён.",
+        "TIP: It's my birthday!": "СОВЕТ: У меня сегодня день рождения!",
+        "OTHER SETTINGS": "ДОП. НАСТРОЙКИ",
+        "OTHER SETTINGS ": "ДОП. НАСТРОЙКИ ",
+        "None": "Нет",
     }
-    for k, v in v106_static.items():
+    for k, v in v108_static.items():
         po_messages[k] = v
         exact_map[k] = v
 
-    # Extra v1.0.3 / v1.0.5 / v1.0.6 network & waitlist popup templates
-    v103_templates = [
+    # Extra v1.0.3 – v1.0.8 dynamic templates (network, waitlist, moderation, training door, cinecam)
+    v108_templates = [
         (
             "Game version mismatch.\nLobby version: %s\nYour version: %s",
             "Несовпадение версий игры.\nВерсия лобби: %s\nВаша версия: %s",
@@ -335,12 +378,66 @@ def build_translation_assets():
             "A round is in progress. You will automatically join when the round is over. Please wait...\n\nTime left ~%ss",
             "Раунд уже идёт. Вы подключитесь автоматически после его окончания. Пожалуйста, подождите...\n\nОсталось ~%s сек.",
         ),
+        (
+            "(%s lost connection...)",
+            "(%s потерял(а) связь...)",
+        ),
+        (
+            "%s lost connection",
+            "%s потерял(а) связь",
+        ),
+        (
+            "%s was kicked",
+            "%s кикнут(а)",
+        ),
+        (
+            "%s was banned",
+            "%s забанен(а)",
+        ),
+        (
+            "(%s was auto-banned for suspicious behaviour...)",
+            "(%s получил(а) автобан за подозрительные действия...)",
+        ),
+        (
+            "%s was denied entry",
+            "%s отказано во входе",
+        ),
+        (
+            "%s (%s) - CLICK TO UNBAN",
+            "%s (%s) — НАЖМИТЕ ДЛЯ РАЗБАНА",
+        ),
+        (
+            "Control avatar: %s",
+            "Управление аватаром: %s",
+        ),
+        (
+            "Path speed: %s",
+            "Скорость камеры: %s",
+        ),
+        (
+            "The hostage, like all humans, can be pickpocketed. Grab him with %s and/or %s and shake him down by repeatedly pressing %s. In the actual game, you can steal wallets and money from other people like this for extra points and extra cash. Wallets will also drop on death.",
+            "Заложника, как и любого человека, можно обыскать. Схватите его (%s и/или %s) и трясите, быстро нажимая %s. В обычной игре так же можно красть кошельки и деньги у других ради доп. очков и наличных. Кошельки также выпадают при смерти.",
+        ),
     ]
-    for en_t, ru_t in v103_templates:
+    for en_t, ru_t in v108_templates:
         po_messages.setdefault(en_t, ru_t)
         rule = template_to_regex(en_t, ru_t)
         if rule and en_t not in regex_map:
             regex_map[en_t] = rule
+
+    # Also add mouse keybinds into keybind_map and "OTHER SETTINGS " into prefix_rules
+    keybind_map.update({
+        "Left Mouse Button": "ЛКМ",
+        "Right Mouse Button": "ПКМ",
+        "Middle Mouse Button": "СКМ",
+        "Mouse Wheel Up": "Колесо ↑",
+        "Mouse Wheel Down": "Колесо ↓",
+        "Mouse Thumb Button 1": "Боковая КМ 1",
+        "Mouse Thumb Button 2": "Боковая КМ 2",
+        "Space": "Пробел",
+    })
+    prefix_rules.append(["OTHER SETTINGS ", "ДОП. НАСТРОЙКИ ", True])
+    suffix_rules.append([" - Physical", " (физ.)", True])
 
     # Sort prefix/suffix/regex rules longest-first so specific rules always match before short ones
     prefix_rules.sort(key=lambda r: -len(r[0]))

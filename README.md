@@ -1,20 +1,20 @@
 <div align="center">
 
 <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
-  <img src="assets/banner.png" alt="Русификатор Standard Procedures v1.2.1 Stable by ciell11" width="100%" />
+  <img src="assets/banner.png" alt="Русификатор Standard Procedures v1.3.0 Stable by ciell11" width="100%" />
 </a>
 
 <br/><br/>
 
 <p>
   <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">
-    <img src="https://img.shields.io/badge/РЕЛИЗ-v1.2.1%20STABLE-DC1C22?style=for-the-badge&labelColor=0D0E12" alt="Version 1.2.1 Stable" />
+    <img src="https://img.shields.io/badge/РЕЛИЗ-v1.3.0%20STABLE-DC1C22?style=for-the-badge&labelColor=0D0E12" alt="Version 1.3.0 Stable" />
   </a>
-  <img src="https://img.shields.io/badge/ИГРА-v1.0.2%20–%20v1.0.6-1A1D26?style=for-the-badge&labelColor=0D0E12" alt="Game v1.0.2 - v1.0.6" />
+  <img src="https://img.shields.io/badge/ИГРА-v1.0.2%20–%20v1.0.8%2B-1A1D26?style=for-the-badge&labelColor=0D0E12" alt="Game v1.0.2 - v1.0.8+" />
   <img src="https://img.shields.io/badge/МУЛЬТИПЛЕЕР-100%25%20ЧИСТЫЙ-16A34A?style=for-the-badge&labelColor=0D0E12" alt="Multiplayer Safe" />
   <img src="https://img.shields.io/badge/НАГРУЗКА-0.012%20МС%2FКАДР-0284C7?style=for-the-badge&labelColor=0D0E12" alt="0.012 ms/frame" />
   <a href="https://github.com/ciell11/Standard-Procedures-RU/releases">
-    <img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total.svg?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=DC1C22&labelColor=0D0E12&v=121" alt="Downloads" />
+    <img src="https://img.shields.io/github/downloads/ciell11/Standard-Procedures-RU/total.svg?style=for-the-badge&label=%D0%A1%D0%9A%D0%90%D0%A7%D0%98%D0%92%D0%90%D0%9D%D0%98%D0%AF&color=DC1C22&labelColor=0D0E12&v=130" alt="Downloads" />
   </a>
   <a href="https://github.com/ciell11">
     <img src="https://img.shields.io/badge/АВТОР-ciell11-111318?style=for-the-badge&labelColor=0D0E12" alt="Author ciell11" />
@@ -24,9 +24,9 @@
 <p>
   <a href="#установка"><b>Установка</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="#значки"><b>Значки v1.2.1</b></a>
+  <a href="#значки"><b>Значки 1:1</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="#утилиты"><b>Памятка F10</b></a>
+  <a href="#утилиты"><b>Сценарии F10</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="#сравнение"><b>Сравнение</b></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -40,19 +40,19 @@
 <h1>Русификатор Standard Procedures — полный перевод на русский язык</h1>
 
 <p>
-  Полный перевод <b>Standard Procedures</b> (<code>v1.0.2 – v1.0.6</code>, Godot 4.8): <b>2 524 строки</b>, <b>9 кириллических шрифтов</b> в стиле игры, <b>фракционные значки игроков с модом</b> (Лобби / ЗЕЛЕНОМАШ / СМОГ), встроенная <b>Памятка оперативника (<code>F10</code>)</b>, переключение языка по <code>F9</code>, авто-фикс русской раскладки и нулевая потеря FPS (<code>0.012 мс/кадр</code>).
+  Полный перевод <b>Standard Procedures</b> (<code>v1.0.2 – v1.0.8+</code>, совместимо вплоть до <code>v1.1.0</code>, Godot 4.8): <b>2 571 строка</b>, <b>9 кириллических шрифтов</b> в стиле игры, <b>пиксель-перфектные 1:1 фракционные значки</b> (Лобби / ЗЕЛЕНОМАШ / СМОГ), обновлённая 4-вкладочная <b>Памятка оперативника (<code>F10</code>, перебинживается!)</b> со всеми сценариями заданий, переключение языка по <code>F9</code>, авто-фикс русской раскладки и 0% потери FPS (<code>0.012 мс/кадр</code>).
 </p>
 
 <br/>
 
-<a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.2.1_Stable_by_ciell11.zip">
-  <img src="assets/design/download_cta.png" alt="Скачать русификатор Standard Procedures v1.2.1 Stable by ciell11 (ZIP)" width="100%" />
+<a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest/download/Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip">
+  <img src="assets/design/download_cta.png" alt="Скачать русификатор Standard Procedures v1.3.0 Stable by ciell11 (ZIP)" width="100%" />
 </a>
 
 <sub>
   <a href="https://ciell11.github.io/Standard-Procedures-RU/">Сайт проекта</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">Релиз v1.2.1 Stable</a>
+  <a href="https://github.com/ciell11/Standard-Procedures-RU/releases/latest">Релиз v1.3.0 Stable</a>
   &nbsp;·&nbsp;
   <a href="docs/CHANGELOG.md">История версий</a>
   &nbsp;·&nbsp;
@@ -206,9 +206,9 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 | Элемент управления | Действие |
 | :--- | :--- |
 | <kbd>F9</kbd> | Мгновенное переключение **Русский / English** прямо в матче или меню без перезапуска |
-| <kbd>F10</kbd> | Встроенная **«Памятка оперативника»** (перезарядка, кошелёк/документы, роли, клавиши) — курсор мыши разблокируется автоматически |
+| <kbd>F10</kbd> *(перебинд)* | 4-вкладочная **«Памятка оперативника»** (все 14 сценариев заданий, бой/перезарядка, кошелёк/роли, клавиши) — курсор мыши разблокируется сам |
 | **Настройки → ВИДЕО** | Выбор языка, **Плашка при запуске**, **Водяной знак в игре**, **Счётчик FPS**, **Часы на экране** |
-| **Настройки → ГЕЙМПЛЕЙ** | **Значок мода в лобби**, **Индикатор раскладки `КЛАВ: RU/EN`**, **Быстрый запуск (без интро)** и кнопка открытия **Памятки** |
+| **Настройки → ГЕЙМПЛЕЙ** | **Значок мода в лобби**, **Индикатор раскладки `КЛАВ: RU/EN`**, **Быстрый запуск (без интро)**, кнопка **Памятки** и **переназначение её клавиши (`Кл.: F10`)** |
 | **Авто-фикс RU-раскладки** | Клавиши <kbd>R</kbd>, <kbd>F</kbd>, <kbd>Z</kbd>, <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>, <kbd>E</kbd>, <kbd>Q</kbd> работают даже при включённой русской раскладке |
 
 <br/>
@@ -225,12 +225,12 @@ locale/translations=PackedStringArray("res://rus_ciell11/ru_full.po")
 
 <br/>
 
-| Метрика | `v1.1.1` (до оптимизации) | `v1.2.1 Stable` (`v1.0.6`) | Результат |
+| Метрика | `v1.1.1` (до оптимизации) | `v1.3.0 Stable` (`v1.0.8`) | Результат |
 | :--- | :---: | :---: | :---: |
 | Нагрузка `RuMod._process()` | `~0.1–0.3 мс/кадр` | **`0.012 мс/кадр`** | **< 0.07% кадра 60 FPS** |
 | 600 вызовов динамического переводчика | `8 954 мкс` (`15.0 мкс/вызов`) | **`242 мкс`** (`0.40 мкс/вызов`) | **×37+ быстрее** |
 | Пинг-понг / мерцание HUD | `56×` за 4 секунды | **`0×`** (нативный C++ `TranslationServer`) | **Полностью устранён** |
-| FPS в игре | просадки в бою | **1 в 1 с оригиналом (`492 FPS` меню / `226 FPS` матч)** | **0% потери FPS** |
+| FPS в игре | просадки в бою | **1 в 1 с оригиналом (`467 FPS` меню / `214 FPS` матч)** | **0% потери FPS** |
 | Ошибки движка (`stderr` / RPC) | `0` | **`0`** | **Идеально чисто** |
 
 </details>
@@ -253,14 +253,14 @@ Standard-Procedures-RU/
 │   ├── override.cfg                # Конфиг автозагрузки Godot 4 (UTF-8 без BOM)
 │   └── rus_ciell11/
 │       ├── ru_mod.gd               # Основной скрипт локализации, утилит и значков
-│       ├── ru_full.po              # Словарь (2 524 строки)
+│       ├── ru_full.po              # Словарь (2 571 строка)
 │       ├── dynamic_rules.json      # Правила динамического перевода
-│       └── emblems/                # 6 фракционных эмблем 48×48 PNG (Лобби / ЗМ / СМОГ)
+│       └── emblems/                # 12 пиксель-перфектных 1:1 эмблем (24×24 и 20×20 PNG)
 ├── translations/                   # Исходные JSON-словари (batch1..batch5)
 ├── tools/
 │   ├── build_ru_mod_v1.py          # Сборка словаря и патч 9 кириллических шрифтов
-│   └── build_dragdrop_v121.py      # Упаковщик релизного ZIP v1.2.1
-├── assets/                         # Графика досье и живые скриншоты игры v1.0.6
+│   └── build_dragdrop_v130.py      # Упаковщик релизного ZIP v1.3.0
+├── assets/                         # Графика досье и живые скриншоты игры v1.0.8
 └── docs/
     ├── index.html                  # Лендинг на GitHub Pages
     ├── CHANGELOG.md                # История версий
@@ -270,10 +270,10 @@ Standard-Procedures-RU/
 Требуется Python 3.10+:
 
 ```bash
-python tools/build_dragdrop_v121.py
+python tools/build_dragdrop_v130.py
 ```
 
-Скрипт соберёт `Standard_Procedures_RU_v1.2.1_Stable_by_ciell11.zip` из исходников.
+Скрипт соберёт `Standard_Procedures_RU_v1.3.0_Stable_by_ciell11.zip` из исходников.
 
 </details>
 
@@ -287,9 +287,9 @@ python tools/build_dragdrop_v121.py
 - **Кто видит значок русификатора возле ника?**  
   Все игроки в лобби, у которых стоит версия `v1.2.1` и выше (включая тех, кто переключил текст на English через `F9`). Игроки без мода или со старой версией ничего не увидят и не получат ошибок. При желании значок отключается в *Настройки → Геймплей → Значок мода в лобби*.
 - **Какие версии Standard Procedures поддерживаются?**  
-  Проверено на `v1.0.2`, `v1.0.3`, `v1.0.5` и `v1.0.6` (Godot 4.8), включая фильтры и теги серверов, кнопку «Профиль» и новые шлемы.
-- **Как открыть памятку или вернуть английский язык?**  
-  `F10` открывает «Памятку оперативника» (курсор разблокируется сам), `F9` мгновенно переключает **Русский / English** прямо в матче.
+  Полностью проверено на `v1.0.2`, `v1.0.3`, `v1.0.5`, `v1.0.6`, `v1.0.7` и `v1.0.8` (совместимо вплоть до `v1.1.0`, Godot 4.8) — включая новые настройки, вкладки Галереи, фильтры/теги, кнопки мыши и новое оружие.
+- **Как открыть памятку, переназначить её клавишу или вернуть английский язык?**  
+  `F10` открывает 4-вкладочную «Памятку оперативника» со сценариями заданий (клавишу можно перебиндить в *Настройки → Геймплей → Кл.: F10*, а `Backspace` сбрасывает обратно на `F10`), `F9` мгновенно переключает **Русский / English**.
 
 </details>
 

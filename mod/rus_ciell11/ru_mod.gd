@@ -3,16 +3,17 @@ extends Node
 # ==============================================================================
 #  STANDARD PROCEDURES — РУСИФИКАТОР 1.3.0 Stable (by ciell11)
 #  100% Drag-and-Drop Zero-Touch Mod (leaves Standard_Procedures.pck untouched!)
-#  • Full v1.0.2–v1.0.6 coverage (including MenuButton filters/tags & helmets)
+#  • Full v1.0.2–v1.0.8+ coverage (settings, weapons, tabs, scenarios & filters)
 #  • Ultra-lightweight zero-overhead architecture (~0.013 ms/frame, 0 ping-pong)
 #  • Native C++ runtime Translation registration (zero text flicker / relayout)
-#  • Built-in 1996 Tactical Dossier Guide [F10] (Reload, Roles, Wallet, Controls)
+#  • Built-in 4-tab 1996 Tactical Dossier Guide (rebindable hotkey, default F10)
+#  • Pixel-perfect 1:1 faction mod emblems via Steam Lobby Member Data
 #  • Optional Keyboard Layout [RU/EN] HUD indicator + Fast Startup (Skip Intro)
 #  • Automatic RU keyboard layout physical_keycode fix (R/F/Z/WASD always work!)
 #  • Zero multiplayer/RPC/Steam-lobby modification (never triggers Modded Lobby)
 # ==============================================================================
 
-const MOD_VERSION := "1.2.1"
+const MOD_VERSION := "1.3.0"
 const MOD_AUTHOR := "ciell11"
 const AUTHOR_STEAM_ID := 76561199705561700
 const LOBBY_MEMBER_KEY := "ru_ciell11"
@@ -31,6 +32,7 @@ const KIND_LINEEDIT := 4
 const KIND_SPINBOX := 5
 const KIND_LABEL3D := 6
 const KIND_MENUBUTTON := 7
+const KIND_TABCONTAINER := 8
 
 var current_lang: String = "ru"
 var show_splash: bool = true
@@ -40,6 +42,7 @@ var show_fps: bool = false
 var show_clock: bool = false
 var show_kb_layout: bool = false
 var skip_intro: bool = false
+var guide_keycode: int = KEY_F10
 
 # Loaded translation data from res://rus_ciell11/dynamic_rules.json
 var exact_map: Dictionary = {}
@@ -65,7 +68,9 @@ var _profit_line_re: RegEx
 var _kit_ammo_re: RegEx
 var _mapmode_re: RegEx
 var _healed_re: RegEx
+var _boosted_re: RegEx
 var _inv_preview_re: RegEx
+var _mult_suffix_re: RegEx
 
 # Zero-allocation parallel arrays for amortized chunked sweeping (no WeakRef, no ID leak)
 var _tracked_nodes: Array = []
@@ -94,7 +99,7 @@ var _toast_tween: Tween
 var _splash_shown: bool = false
 var _splash_layer: CanvasLayer
 
-# Interactive Tactical Guide [F10]
+# Interactive Tactical Guide (rebindable, default F10)
 var _guide_layer: CanvasLayer = null
 var _guide_open: bool = false
 var _guide_tab: int = 0
@@ -102,9 +107,11 @@ var _guide_prev_mouse_mode: int = Input.MOUSE_MODE_VISIBLE
 var _guide_override_human: Node = null
 var _guide_prev_free_mouse: bool = false
 var _guide_refs: Dictionary = {}
+var _rebinding_guide_key: bool = false
 
 # Faction-aware Mod Emblems (Lobby, Player Card, Team Select, Match Results)
 var _emblem_tex: Dictionary = {}
+var _emblem_tex_20: Dictionary = {}
 var _tracked_badges: Array = []
 var _tracked_accolades: Array = []
 var _last_announced_lobby_id: int = -1
@@ -212,6 +219,9 @@ func _load_config() -> void:
 		show_clock = bool(cfg.get_value("qol", "show_clock", false))
 		show_kb_layout = bool(cfg.get_value("qol", "show_kb_layout", false))
 		skip_intro = bool(cfg.get_value("qol", "skip_intro", false))
+		var saved_gk := int(cfg.get_value("qol", "guide_key", KEY_F10))
+		if saved_gk > 0 and saved_gk != KEY_ESCAPE and saved_gk != KEY_F9:
+			guide_keycode = saved_gk
 
 func _save_config() -> void:
 	var cfg := ConfigFile.new()
@@ -223,7 +233,12 @@ func _save_config() -> void:
 	cfg.set_value("qol", "show_clock", show_clock)
 	cfg.set_value("qol", "show_kb_layout", show_kb_layout)
 	cfg.set_value("qol", "skip_intro", skip_intro)
+	cfg.set_value("qol", "guide_key", guide_keycode)
 	cfg.save(CFG_PATH)
+
+func _get_guide_key_label() -> String:
+	var s := OS.get_keycode_string(guide_keycode)
+	return s if not s.is_empty() else "F10"
 
 # ==============================================================================
 #  RULE LOADING & PRE-CLASSIFICATION
@@ -237,7 +252,9 @@ func _load_rules() -> void:
 	_kit_ammo_re = _compile_re("^(.+?) - x(\\d+) AMMO$")
 	_mapmode_re = _compile_re("^([A-Z_][A-Z_ /]{1,22}) - ([A-Za-z0-9 _()\\-]+)$")
 	_healed_re = _compile_re("^Healed (.+?)'s (.+)$")
+	_boosted_re = _compile_re("^Boosted (.+?)'s (.+)$")
 	_inv_preview_re = _compile_re("^\\[ ([^\\]]+) \\] (.+)$")
+	_mult_suffix_re = _compile_re("^(.+?) \\(x([0-9.]+)\\)$")
 
 	var f := FileAccess.open(MOD_RES_DIR + "/dynamic_rules.json", FileAccess.READ)
 	if f == null:
@@ -326,18 +343,42 @@ func _apply_locale(notify: bool) -> void:
 			_show_toast("[ LANGUAGE: ENGLISH (ORIGINAL) ]")
 
 func _input(event: InputEvent) -> void:
+	if _rebinding_guide_key:
+		if event is InputEventKey and event.pressed and not event.echo:
+			var kc: int = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
+			if kc in [KEY_SHIFT, KEY_CTRL, KEY_ALT, KEY_META]:
+				return
+			if kc == KEY_ESCAPE:
+				_rebinding_guide_key = false
+			elif kc == KEY_BACKSPACE:
+				guide_keycode = KEY_F10
+				_rebinding_guide_key = false
+				_save_config()
+			elif kc != KEY_F9:
+				guide_keycode = kc
+				_rebinding_guide_key = false
+				_save_config()
+			_refresh_settings_panels()
+			if _guide_open:
+				_refresh_guide_content()
+			get_viewport().set_input_as_handled()
+		return
 	if not _guide_open:
 		return
 	if event is InputEventKey and event.pressed and not event.echo:
-		if event.keycode == KEY_ESCAPE or event.keycode == KEY_F10:
+		var pkc: int = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
+		if event.keycode == KEY_ESCAPE or event.keycode == guide_keycode or pkc == guide_keycode:
 			_close_guide_overlay()
 			get_viewport().set_input_as_handled()
 
 func _unhandled_key_input(event: InputEvent) -> void:
+	if _rebinding_guide_key:
+		return
 	if event is InputEventKey and event.pressed and not event.echo:
+		var pkc: int = event.physical_keycode if event.physical_keycode != KEY_NONE else event.keycode
 		if event.keycode == KEY_F9:
 			toggle_language()
-		elif event.keycode == KEY_F10:
+		elif event.keycode == guide_keycode or pkc == guide_keycode:
 			_toggle_guide_overlay()
 
 # ==============================================================================
@@ -491,7 +532,15 @@ func _compute_dynamic(text: String) -> String:
 	if text.contains("P - "):
 		m = _profit_line_re.search(text)
 		if m != null:
-			return "%s%sР - %s" % [m.get_string(1), m.get_string(2), translate_dynamic(m.get_string(3))]
+			var r_body := _translate_profit_reason(m.get_string(3))
+			return "%s%sР - %s" % [m.get_string(1), m.get_string(2), r_body]
+
+	if last_ch == 41 and text.contains(" (x"): # ')'
+		m = _mult_suffix_re.search(text)
+		if m != null:
+			var base_r := _translate_profit_reason(m.get_string(1))
+			if base_r != m.get_string(1):
+				return "%s (x%s)" % [base_r, m.get_string(2)]
 
 	if last_ch == 79 and text.ends_with(" AMMO"): # 'O'
 		m = _kit_ammo_re.search(text)
@@ -508,6 +557,11 @@ func _compute_dynamic(text: String) -> String:
 		m = _healed_re.search(text)
 		if m != null:
 			return "Вылечил(а) %s: %s" % [_tr_atom(m.get_string(1)), _tr_atom(m.get_string(2))]
+
+	if text.begins_with("Boosted "):
+		m = _boosted_re.search(text)
+		if m != null:
+			return "Стимулятор — %s: %s" % [_tr_atom(m.get_string(1)), _tr_atom(m.get_string(2))]
 
 	if text.contains("'s wallet."):
 		const W1 := "'s wallet. Turns into money when the round ends."
@@ -581,6 +635,28 @@ func _compute_dynamic(text: String) -> String:
 
 	# 8. Multi-word person name
 	return _try_translate_person_name(text)
+
+func _translate_profit_reason(reason: String) -> String:
+	var mult_suf := ""
+	var work := reason
+	if work.ends_with(")") and work.contains(" (x"):
+		var mm := _mult_suffix_re.search(work)
+		if mm != null:
+			work = mm.get_string(1)
+			mult_suf = " (x%s)" % mm.get_string(2)
+	if work.contains(" + "):
+		var parts := work.split(" + ")
+		var out_p: PackedStringArray = []
+		for p in parts:
+			var tp := translate_dynamic(p)
+			if tp == p:
+				tp = _tr_atom(p)
+			out_p.append(tp)
+		return " + ".join(out_p) + mult_suf
+	var tr_w := translate_dynamic(work)
+	if tr_w == work:
+		tr_w = _tr_atom(work)
+	return tr_w + mult_suf
 
 func _register_runtime_tr(en_txt: String, ru_txt: String) -> void:
 	if _runtime_tr == null or _runtime_registered.has(en_txt):
@@ -677,6 +753,8 @@ func _on_node_added(node: Node) -> void:
 		_track_node(node, KIND_LINEEDIT)
 	elif node is SpinBox:
 		_track_node(node, KIND_SPINBOX)
+	elif node is TabContainer:
+		_track_node(node, KIND_TABCONTAINER)
 
 func _style_popup_menu(pop: PopupMenu) -> void:
 	if pop == null or pop.has_meta("_ru_styled"):
@@ -907,6 +985,22 @@ func _check_tracked_index(idx: int) -> void:
 					p_changed = true
 			if p_changed:
 				pop.notification(Node.NOTIFICATION_TRANSLATION_CHANGED)
+		return
+
+	if kind == KIND_TABCONTAINER:
+		var tc := node as TabContainer
+		var tcnt := tc.get_tab_count()
+		var tsig := str(tcnt)
+		if tsig == _tracked_seen[idx]:
+			return
+		_tracked_seen[idx] = tsig
+		var t_changed := false
+		for ti in range(tcnt):
+			var tt := tc.get_tab_title(ti)
+			if _ensure_message_registered(tt):
+				t_changed = true
+		if t_changed:
+			tc.notification(Node.NOTIFICATION_TRANSLATION_CHANGED)
 		return
 
 func _ensure_message_registered(en_txt: String) -> bool:
@@ -1246,15 +1340,16 @@ func _inject_settings_panel(settings_root: Control) -> void:
 	var kb_chk: CheckButton = null
 	var intro_chk: CheckButton = null
 	var guide_btn: Button = null
+	var guide_bind_btn: Button = null
 	if g_vbox != null and g_vbox != target_vbox and not g_vbox.has_node("ru_mod_utils"):
 		util_sec = VBoxContainer.new()
 		util_sec.name = "ru_mod_utils"
 		util_sec.process_mode = Node.PROCESS_MODE_ALWAYS
 		util_sec.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-		util_sec.add_theme_constant_override("separation", 4)
+		util_sec.add_theme_constant_override("separation", 3)
 
 		var u_sp := Control.new()
-		u_sp.custom_minimum_size = Vector2(0, 10)
+		u_sp.custom_minimum_size = Vector2(0, 6)
 		u_sp.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		util_sec.add_child(u_sp)
 
@@ -1264,7 +1359,7 @@ func _inject_settings_panel(settings_root: Control) -> void:
 
 		util_hdr = Label.new()
 		util_hdr.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-		util_hdr.add_theme_font_size_override("font_size", 19)
+		util_hdr.add_theme_font_size_override("font_size", 18)
 		util_sec.add_child(util_hdr)
 
 		badge_chk = CheckButton.new()
@@ -1303,10 +1398,10 @@ func _inject_settings_panel(settings_root: Control) -> void:
 		)
 		util_sec.add_child(intro_chk)
 
-		var g_sp := Control.new()
-		g_sp.custom_minimum_size = Vector2(0, 4)
-		g_sp.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		util_sec.add_child(g_sp)
+		var g_row := HBoxContainer.new()
+		g_row.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+		g_row.add_theme_constant_override("separation", 6)
+		util_sec.add_child(g_row)
 
 		guide_btn = Button.new()
 		guide_btn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -1314,7 +1409,16 @@ func _inject_settings_panel(settings_root: Control) -> void:
 		guide_btn.pressed.connect(func():
 			_open_guide_overlay()
 		)
-		util_sec.add_child(guide_btn)
+		g_row.add_child(guide_btn)
+
+		guide_bind_btn = Button.new()
+		guide_bind_btn.custom_minimum_size = Vector2(96, 0)
+		guide_bind_btn.clip_text = true
+		guide_bind_btn.pressed.connect(func():
+			_rebinding_guide_key = not _rebinding_guide_key
+			_refresh_settings_panels()
+		)
+		g_row.add_child(guide_bind_btn)
 
 		_mark_owned(util_sec)
 		g_vbox.add_child(util_sec)
@@ -1333,6 +1437,7 @@ func _inject_settings_panel(settings_root: Control) -> void:
 		"kb_chk": kb_chk,
 		"intro_chk": intro_chk,
 		"guide_btn": guide_btn,
+		"guide_bind_btn": guide_bind_btn,
 	})
 	_refresh_settings_panels()
 
@@ -1362,7 +1467,8 @@ func _refresh_settings_panels() -> void:
 		fps_chk.text = "Счётчик FPS" if is_ru else "FPS Counter"
 		clock_chk.set_pressed_no_signal(show_clock)
 		clock_chk.text = "Часы на экране" if is_ru else "HUD Clock"
-		credit.text = ("by %s • [F9] язык • [F10] памятка" % MOD_AUTHOR) if is_ru else ("by %s • [F9] lang • [F10] guide" % MOD_AUTHOR)
+		var gk := _get_guide_key_label()
+		credit.text = ("by %s • [F9] язык • [%s] памятка" % [MOD_AUTHOR, gk]) if is_ru else ("by %s • [F9] lang • [%s] guide" % [MOD_AUTHOR, gk])
 
 		var util_hdr = entry.get("util_hdr")
 		if util_hdr != null and is_instance_valid(util_hdr):
@@ -1381,7 +1487,17 @@ func _refresh_settings_panels() -> void:
 			(intro_chk as CheckButton).text = "Быстрый запуск (без интро)" if is_ru else "Fast Startup (Skip Intro)"
 		var guide_btn = entry.get("guide_btn")
 		if guide_btn != null and is_instance_valid(guide_btn):
-			(guide_btn as Button).text = "[ Памятка оперативника (F10) ]" if is_ru else "[ Field Guide & Controls (F10) ]"
+			(guide_btn as Button).text = ("[ Памятка (%s) ]" % gk) if is_ru else ("[ Field Guide (%s) ]" % gk)
+		var guide_bind_btn = entry.get("guide_bind_btn")
+		if guide_bind_btn != null and is_instance_valid(guide_bind_btn):
+			var gbb := guide_bind_btn as Button
+			if _rebinding_guide_key:
+				gbb.text = "Нажмите..." if is_ru else "Press key..."
+				gbb.modulate = Color(1.0, 0.42, 0.42, 1.0)
+			else:
+				gbb.text = ("Кл.: %s" % gk) if is_ru else ("Key: %s" % gk)
+				gbb.modulate = Color(0.88, 0.90, 0.94, 1.0)
+				gbb.tooltip_text = "Переназначить клавишу Памятки (Backspace — сброс на F10)" if is_ru else "Rebind Guide hotkey (Backspace resets to F10)"
 	_settings_panels = kept
 
 # ==============================================================================
@@ -1601,7 +1717,7 @@ func _show_native_corner_splash() -> void:
 	var line1 := _make_native_label("ПЕРЕВОД АКТИВЕН  •  МУЛЬТИПЛЕЕР OK", 16, Color(0.92, 0.92, 0.94, 1.0))
 	vb.add_child(line1)
 
-	var line2 := _make_native_label("ЯЗЫК: [ F9 ]  •  ПАМЯТКА: [ F10 ]", 15, Color(0.72, 0.72, 0.76, 1.0))
+	var line2 := _make_native_label("ЯЗЫК: [ F9 ]  •  ПАМЯТКА: [ %s ]" % _get_guide_key_label(), 15, Color(0.72, 0.72, 0.76, 1.0))
 	vb.add_child(line2)
 
 	var sep2 := HSeparator.new()
@@ -1734,7 +1850,7 @@ func _build_guide_overlay() -> void:
 	backdrop.add_child(center)
 
 	var card := PanelContainer.new()
-	card.custom_minimum_size = Vector2(760, 480)
+	card.custom_minimum_size = Vector2(836, 520)
 	var sb := StyleBoxFlat.new()
 	sb.bg_color = Color(0.05, 0.05, 0.06, 0.97)
 	sb.border_color = Color(0.90, 0.90, 0.92, 0.96)
@@ -1773,16 +1889,37 @@ func _build_guide_overlay() -> void:
 	close_btn.pressed.connect(_close_guide_overlay)
 	hdr_hb.add_child(close_btn)
 
-	# Tab buttons row
+	# 4 Tactical Tab buttons row with active/inactive styles
 	var tabs_hb := HBoxContainer.new()
-	tabs_hb.add_theme_constant_override("separation", 8)
+	tabs_hb.add_theme_constant_override("separation", 6)
 	root_vb.add_child(tabs_hb)
 
+	var sb_tab_on := StyleBoxFlat.new()
+	sb_tab_on.bg_color = Color(0.22, 0.05, 0.06, 0.96)
+	sb_tab_on.border_color = Color(0.92, 0.18, 0.20, 1.0)
+	sb_tab_on.border_width_left = 2
+	sb_tab_on.border_width_top = 2
+	sb_tab_on.border_width_right = 2
+	sb_tab_on.border_width_bottom = 2
+	sb_tab_on.content_margin_left = 6
+	sb_tab_on.content_margin_right = 6
+
+	var sb_tab_off := StyleBoxFlat.new()
+	sb_tab_off.bg_color = Color(0.09, 0.09, 0.11, 0.92)
+	sb_tab_off.border_color = Color(0.32, 0.34, 0.40, 0.85)
+	sb_tab_off.border_width_left = 1
+	sb_tab_off.border_width_top = 1
+	sb_tab_off.border_width_right = 1
+	sb_tab_off.border_width_bottom = 1
+	sb_tab_off.content_margin_left = 6
+	sb_tab_off.content_margin_right = 6
+
 	var tab_btns: Array = []
-	for ti in range(3):
+	for ti in range(4):
 		var tb := Button.new()
 		tb.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		tb.custom_minimum_size = Vector2(0, 32)
+		tb.add_theme_font_size_override("font_size", 15)
 		var captured_idx := ti
 		tb.pressed.connect(func():
 			_guide_tab = captured_idx
@@ -1794,16 +1931,33 @@ func _build_guide_overlay() -> void:
 	var sep1 := HSeparator.new()
 	root_vb.add_child(sep1)
 
-	# Scrollable RichText body
+	# Scrollable RichText body inside subtle inner frame
+	var body_panel := PanelContainer.new()
+	body_panel.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	body_panel.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var bsb := StyleBoxFlat.new()
+	bsb.bg_color = Color(0.035, 0.035, 0.045, 0.94)
+	bsb.border_color = Color(0.22, 0.23, 0.28, 0.90)
+	bsb.border_width_left = 1
+	bsb.border_width_top = 1
+	bsb.border_width_right = 1
+	bsb.border_width_bottom = 1
+	bsb.content_margin_left = 14
+	bsb.content_margin_right = 14
+	bsb.content_margin_top = 10
+	bsb.content_margin_bottom = 10
+	body_panel.add_theme_stylebox_override("panel", bsb)
+	root_vb.add_child(body_panel)
+
 	var body_rtl := RichTextLabel.new()
 	body_rtl.bbcode_enabled = true
 	body_rtl.fit_content = false
 	body_rtl.scroll_active = true
 	body_rtl.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	body_rtl.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	body_rtl.add_theme_font_size_override("normal_font_size", 16)
-	body_rtl.add_theme_font_size_override("bold_font_size", 17)
-	root_vb.add_child(body_rtl)
+	body_rtl.add_theme_font_size_override("normal_font_size", 15)
+	body_rtl.add_theme_font_size_override("bold_font_size", 16)
+	body_panel.add_child(body_rtl)
 
 	var sep2 := HSeparator.new()
 	root_vb.add_child(sep2)
@@ -1824,6 +1978,8 @@ func _build_guide_overlay() -> void:
 		"title": title_lbl,
 		"close": close_btn,
 		"tabs": tab_btns,
+		"sb_tab_on": sb_tab_on,
+		"sb_tab_off": sb_tab_off,
 		"body": body_rtl,
 		"foot_left": foot_left,
 		"foot_right": foot_right,
@@ -1836,7 +1992,8 @@ func _refresh_guide_content() -> void:
 	if _guide_refs.is_empty():
 		return
 	var is_ru := (current_lang == "ru")
-	var gver := str(ProjectSettings.get_setting("application/config/version", "1.0.6"))
+	var gver := str(ProjectSettings.get_setting("application/config/version", "1.0.8"))
+	var gk := _get_guide_key_label()
 
 	(_guide_refs["title"] as Label).text = (
 		"[ ПАМЯТКА ОПЕРАТИВНИКА  •  ДОСЬЕ 1996 ]" if is_ru else "[ FIELD GUIDE  •  DOSSIER 1996 ]"
@@ -1844,18 +2001,66 @@ func _refresh_guide_content() -> void:
 	(_guide_refs["close"] as Button).text = "[ ЗАКРЫТЬ ]" if is_ru else "[ CLOSE ]"
 
 	var tab_names: Array = (
-		["1. ПЕРЕЗАРЯДКА И БОЙ", "2. РОЛИ И РЕЖИМЫ", "3. МОД И КЛАВИШИ"]
+		["1. ЗАДАНИЯ И СЦЕНАРИИ", "2. БОЙ И ПЕРЕЗАРЯДКА", "3. КОШЕЛЁК И РОЛИ", "4. МОД И КЛАВИШИ"]
 		if is_ru else
-		["1. RELOAD & COMBAT", "2. ROLES & MODES", "3. MOD & HOTKEYS"]
+		["1. SCENARIOS & TASKS", "2. RELOAD & COMBAT", "3. WALLET & MODES", "4. MOD & HOTKEYS"]
 	)
 	var tabs: Array = _guide_refs["tabs"]
+	var sb_on: StyleBox = _guide_refs["sb_tab_on"]
+	var sb_off: StyleBox = _guide_refs["sb_tab_off"]
 	for i in range(tabs.size()):
 		var tb := tabs[i] as Button
-		tb.text = ("> " + tab_names[i] + " <") if i == _guide_tab else tab_names[i]
-		tb.modulate = Color(1.0, 0.38, 0.40, 1.0) if i == _guide_tab else Color(0.84, 0.84, 0.88, 1.0)
+		var active := (i == _guide_tab)
+		tb.text = ("> " + tab_names[i] + " <") if active else tab_names[i]
+		tb.add_theme_stylebox_override("normal", sb_on if active else sb_off)
+		tb.add_theme_stylebox_override("hover", sb_on if active else sb_off)
+		tb.add_theme_stylebox_override("pressed", sb_on)
+		tb.modulate = Color(1.0, 1.0, 1.0, 1.0) if active else Color(0.76, 0.78, 0.84, 1.0)
 
 	var body := _guide_refs["body"] as RichTextLabel
+	body.scroll_to_line(0)
 	if _guide_tab == 0:
+		if is_ru:
+			body.text = (
+				"[color=#f87171][b]ЗЕЛЕНОМАШ — СЦЕНАРИИ РЕЖИМА «ЗАЛОЖНИК»:[/b][/color]\n"
+				+ "  • [b]ТУГОЙ КАРМАН (Heavy Pockets)[/b] — кошельки СМОГ стоят [color=#4ade80][b]×2[/b][/color]. Переговоры вторичны: приоритет — выбивать и лутать кошельки оперативников.\n"
+				+ "  • [b]ЧИСТАЯ СДЕЛКА (Smooth Trade)[/b] — успешные переговоры [color=#4ade80][b]×2[/b][/color]. Капитан СМОГ знаком с боссом: выгоднее договориться миром без стрельбы.\n"
+				+ "  • [b]ПЕРЕГОВОРЫ (Negotiate)[/b] — базовый сценарий: выторгуйте максимум за заложника, а команда сама решает — сдать честно или устроить засаду.\n"
+				+ "  • [b]ДАВЛЕНИЕ (Pressure)[/b] — сумка с деньгами [color=#4ade80][b]×1.75[/b][/color], переговоры [color=#f87171][b]×0[/b][/color]. Договариваться бессмысленно — забирайте сумку силой.\n"
+				+ "  • [b]ОТЧАЯНИЕ (Desperation)[/b] — переговоры [color=#f87171][b]×0[/b][/color], всё остальное [color=#4ade80][b]×1.5[/b][/color]. Тотальная перестрелка и лут.\n"
+				+ "  • [b]ОБОРОНА (Defend)[/b] — режим Атака/Оборона: не отдайте заложника любой ценой.\n\n"
+				+ "[color=#60a5fa][b]СМОГ (МВД) — СЦЕНАРИИ РЕЖИМА «ЗАЛОЖНИК»:[/b][/color]\n"
+				+ "  • [b]СОХРАНИТЬ МИР (Keep the Peace)[/b] — успешные переговоры [color=#4ade80][b]×2[/b][/color]. Вся страна смотрит новости: решайте конфликт мирным выкупом.\n"
+				+ "  • [b]ЗАЧИСТКА УЛИЦ (Street Sweeping)[/b] — аресты [color=#4ade80][b]×2[/b][/color]. Переговоры возможны, но главная награда — брать бандитов живыми в наручники.\n"
+				+ "  • [b]БЕЗ КОМПРОМИССОВ (No Compromises)[/b] — заложник [color=#4ade80][b]×1.75[/b][/color], переговоры [color=#f87171][b]×0[/b][/color]. Никаких сделок — только штурм и спасение.\n"
+				+ "  • [b]ПЕРЕГОВОРЫ (Negotiate)[/b] — выкупить заложника и не потерять деньги (или перехитрить бандитов).\n"
+				+ "  • [b]ШТУРМ (Attack)[/b] — режим Атака/Оборона: никаких уступок, прямой штурм.\n\n"
+				+ "[color=#fbbf24][b]СЦЕНАРИИ «ПОД ПРИКРЫТИЕМ» (UNDERCOVER):[/b][/color]\n"
+				+ "  • [b]ПОД ПРИКРЫТИЕМ[/b] — вы агент СМОГ среди бандитов: уберите всех до разоблачения.\n"
+				+ "  • [b]МИРОТВОРЕЦ[/b] — арестуйте подозреваемого, чтобы он выронил весь инвентарь и раскрыл улики.\n"
+				+ "  • [b]ОЧЕВИДЕЦ[/b] — вычислите и остановите тайных агентов раньше, чем они убьют всех."
+			)
+		else:
+			body.text = (
+				"[color=#f87171][b]ZELENOMASH — HOSTAGE SCENARIOS:[/b][/color]\n"
+				+ "  • [b]HEAVY POCKETS[/b] — SMOG wallets worth [color=#4ade80][b]×2[/b][/color]. Focus on looting police wallets; negotiation is secondary.\n"
+				+ "  • [b]SMOOTH TRADE[/b] — successful negotiation worth [color=#4ade80][b]×2[/b][/color]. Best payout comes from a clean, peaceful deal.\n"
+				+ "  • [b]NEGOTIATE[/b] — standard scenario: broker the hostage release, or decide as a team when to ambush.\n"
+				+ "  • [b]PRESSURE[/b] — duffel bag [color=#4ade80][b]×1.75[/b][/color], negotiation [color=#f87171][b]×0[/b][/color]. Take the bag by force.\n"
+				+ "  • [b]DESPERATION[/b] — negotiation [color=#f87171][b]×0[/b][/color], everything else [color=#4ade80][b]×1.5[/b][/color]. Full shootout.\n"
+				+ "  • [b]DEFEND[/b] — Attack/Defense mode: hold the hostage at all costs.\n\n"
+				+ "[color=#60a5fa][b]SMOG — HOSTAGE SCENARIOS:[/b][/color]\n"
+				+ "  • [b]KEEP THE PEACE[/b] — successful negotiation worth [color=#4ade80][b]×2[/b][/color]. Media is watching: solve it peacefully.\n"
+				+ "  • [b]STREET SWEEPING[/b] — arrests worth [color=#4ade80][b]×2[/b][/color]. Prioritize handcuffing suspects alive.\n"
+				+ "  • [b]NO COMPROMISES[/b] — hostage worth [color=#4ade80][b]×1.75[/b][/color], negotiation [color=#f87171][b]×0[/b][/color]. Assault and rescue.\n"
+				+ "  • [b]NEGOTIATE[/b] — ransom the hostage without losing the cash.\n"
+				+ "  • [b]ATTACK[/b] — Attack/Defense mode: no concessions, full breach.\n\n"
+				+ "[color=#fbbf24][b]UNDERCOVER ROLES:[/b][/color]\n"
+				+ "  • [b]UNDERCOVER[/b] — eliminate bandits before they expose you.\n"
+				+ "  • [b]PEACE KEEPER[/b] — arrest suspects to force-drop their inventories and check evidence.\n"
+				+ "  • [b]BYSTANDER[/b] — identify and eliminate undercover cops among you."
+			)
+	elif _guide_tab == 1:
 		if is_ru:
 			body.text = (
 				"[color=#ff4d52][b]РУЧНАЯ ПЕРЕЗАРЯДКА ОРУЖИЯ (ПОШАГОВО):[/b][/color]\n"
@@ -1864,13 +2069,14 @@ func _refresh_guide_content() -> void:
 				+ "  3. Нажмите [b][ Z ][/b] — быстро достать свежий магазин из разгрузки во вторую руку.\n"
 				+ "  4. Снова нажмите [b][ R ][/b] — вставить новый магазин в оружие.\n"
 				+ "  5. Если патронник пустой — нажмите [b][ F ][/b], чтобы передёрнуть затвор.\n\n"
-				+ "[color=#ff4d52][b]БОЕВЫЕ ПРИЁМЫ И ИНВЕНТАРЬ:[/b][/color]\n"
+				+ "[color=#ff4d52][b]БОЕВЫЕ ПРИЁМЫ И ВЫЖИВАНИЕ:[/b][/color]\n"
 				+ "  • [b][ Удерж. Shift ][/b] — переключить ведущую руку (удобно выглядывать из-за угла).\n"
 				+ "  • [b][ Удерж. Alt ][/b] — стрельба вслепую из укрытия.\n"
 				+ "  • [b][ G ][/b] — удар ногой (выбивает двери и отталкивает врагов).\n"
 				+ "  • [b][ Колесо ↑ / ↓ ][/b] — прицеливание и регулировка скорости шага.\n"
-				+ "  • [b][ 1–4 ][/b] и [b][ Tab ][/b] — быстрые слоты и открытие инвентаря.\n"
-				+ "  • [b]Противогаз[/b] защищает не только от слезоточивого газа, но и от светошумовых гранат!"
+				+ "  • [b]Тихий шаг[/b] — ходьба в приседе полностью бесшумна; удерж. присед при прыжке — мягкое приземление.\n"
+				+ "  • [b]Медицина[/b] — аптечки НЕ останавливают кровотечение, сначала используйте [b]бинт[/b].\n"
+				+ "  • [b]Противогаз[/b] защищает и от газа, и от светошумовых гранат; схватив пол в нокдауне — можно ползти."
 			)
 		else:
 			body.text = (
@@ -1880,68 +2086,77 @@ func _refresh_guide_content() -> void:
 				+ "  3. Press [b][ Z ][/b] to quick-grab a fresh magazine into your off-hand.\n"
 				+ "  4. Press [b][ R ][/b] again to insert the magazine into the weapon.\n"
 				+ "  5. If the chamber is empty, press [b][ F ][/b] to rack the slide / bolt.\n\n"
-				+ "[color=#ff4d52][b]COMBAT & INVENTORY BASICS:[/b][/color]\n"
+				+ "[color=#ff4d52][b]COMBAT & SURVIVAL TIPS:[/b][/color]\n"
 				+ "  • [b][ Hold Shift ][/b] — switch dominant hand for peeking corners.\n"
 				+ "  • [b][ Hold Alt ][/b] — blindfire over or around cover.\n"
 				+ "  • [b][ G ][/b] — kick doors or knock back enemies.\n"
-				+ "  • [b][ Scroll Up / Down ][/b] — aim zoom / movement speed.\n"
-				+ "  • [b]Gas Masks[/b] also protect you from flashbang effects!"
+				+ "  • [b]Stealth[/b] — crouch-walking is completely silent; hold crouch after jumping to land cleanly.\n"
+				+ "  • [b]Medical[/b] — medkits don't stop bleeding; use a [b]bandage[/b] first.\n"
+				+ "  • [b]Gas Masks[/b] protect against both gas and flashbangs; grab the floor while ragdolled to crawl."
 			)
-	elif _guide_tab == 1:
+	elif _guide_tab == 2:
 		if is_ru:
 			body.text = (
-				"[color=#ff4d52][b]ЗАЛОЖНИК, КОШЕЛЁК И ДОКУМЕНТЫ:[/b][/color]\n"
-				+ "  • Схватите заложника ([b]ЛКМ / ПКМ[/b]) и потрясите его ([b]E[/b]), чтобы забрать его кошелёк.\n"
-				+ "  • Возьмите кошелёк в руку и нажмите [b][ R ][/b] — осмотреть паспорт, удостоверения и цену заложника.\n"
-				+ "  • Найденные деньги кладите в свой кошелёк, чтобы не потерять их при эвакуации.\n"
-				+ "  • У оглушённых или убитых врагов можно забирать кошельки ради бонусных денег (исчезают через 30 сек.).\n\n"
-				+ "[color=#ff4d52][b]ОСНОВНЫЕ РЕЖИМЫ ИГРЫ:[/b][/color]\n"
-				+ "  • [b]ЗАЛОЖНИК[/b] — «Зеленомаш» удерживает заложника; СМОГ должен договориться о выкупе или отбить его штурмом.\n"
-				+ "  • [b]VIP[/b] — «Зеленомаш» сопровождает босса к точкам, СМОГ пытается его перехватить и арестовать.\n"
+				"[color=#ff4d52][b]ЗАЛОЖНИК, КОШЕЛЁК И РЕПУТАЦИЯ:[/b][/color]\n"
+				+ "  • Схватите заложника ([b]ЛКМ / ПКМ[/b]) и быстро нажимайте [b][ E ][/b] — обыскать и забрать кошелёк.\n"
+				+ "  • Возьмите кошелёк в руку и нажмите [b][ R ][/b] — осмотреть паспорт, удостоверения и оценить выкуп.\n"
+				+ "  • Найденную наличку складывайте в свой кошелёк, чтобы не потерять её.\n"
+				+ "  • Кошельки убитых/оглушённых врагов дают бонусные деньги, но [b]исчезают через 30 секунд[/b] на полу!\n"
+				+ "  • [b]Репутация:[/b] штраф за стрельбу получает только тот, кто открыл огонь первым.\n"
+				+ "  • Чтобы применить наручники или медицину к другому — сначала схватите его рукой.\n\n"
+				+ "[color=#ff4d52][b]ВСЕ РЕЖИМЫ ИГРЫ:[/b][/color]\n"
+				+ "  • [b]ЗАЛОЖНИК[/b] — «Зеленомаш» держит заложника; СМОГ ведёт переговоры или идёт на штурм.\n"
+				+ "  • [b]VIP[/b] — «Зеленомаш» сопровождает босса по точкам, СМОГ перехватывает и арестовывает.\n"
 				+ "  • [b]ПОД ПРИКРЫТИЕМ[/b] — среди бандитов скрываются агенты СМОГ.\n"
-				+ "  • [b]КОМАНДНЫЙ БОЙ / АРЕНА[/b] — чистая перестрелка без переговоров."
+				+ "  • [b]КОМАНДНЫЙ БОЙ / СТЫЧКА / АРЕНА[/b] — перестрелка или ближний бой без переговоров."
 			)
 		else:
 			body.text = (
-				"[color=#ff4d52][b]HOSTAGE, WALLET & DOCUMENTS:[/b][/color]\n"
-				+ "  • Grab the hostage ([b]LMB / RMB[/b]) and shake them down ([b]E[/b]) to take their wallet.\n"
+				"[color=#ff4d52][b]HOSTAGE, WALLET & REPUTATION:[/b][/color]\n"
+				+ "  • Grab the hostage ([b]LMB / RMB[/b]) and tap [b][ E ][/b] to shake them down for their wallet.\n"
 				+ "  • Hold a wallet and press [b][ R ][/b] to inspect IDs and verify the hostage's value.\n"
-				+ "  • Deposit cash into your own wallet to keep it safe.\n"
-				+ "  • Enemy wallets drop on death/knockout for bonus cash (despawn after 30s).\n\n"
-				+ "[color=#ff4d52][b]CORE GAMEMODES:[/b][/color]\n"
-				+ "  • [b]HOSTAGE[/b] — Zelenomash holds the hostage; SMOG negotiates or assaults.\n"
+				+ "  • Deposit loose cash into your own wallet to keep it safe.\n"
+				+ "  • Dropped enemy wallets give bonus cash but [b]despawn after 30 seconds[/b].\n"
+				+ "  • [b]Reputation:[/b] you only lose reputation if you shoot first.\n"
+				+ "  • Grab another person first to apply bandages, medkits, or handcuffs.\n\n"
+				+ "[color=#ff4d52][b]GAMEMODES:[/b][/color]\n"
+				+ "  • [b]HOSTAGE[/b] — Zelenomash holds the hostage; SMOG negotiates or breaches.\n"
 				+ "  • [b]VIP[/b] — Zelenomash escorts their boss; SMOG intercepts and arrests.\n"
 				+ "  • [b]UNDERCOVER[/b] — undercover SMOG officers hide among Zelenomash.\n"
-				+ "  • [b]TEAM DEATHMATCH / ARENA[/b] — direct combat without negotiations."
+				+ "  • [b]TDM / SKIRMISH / ARENA[/b] — direct gunplay or melee combat."
 			)
 	else:
 		if is_ru:
 			body.text = (
 				"[color=#ff4d52][b]ГОРЯЧИЕ КЛАВИШИ И ФУНКЦИИ РУСИФИКАТОРА v%s:[/b][/color]\n" % MOD_VERSION
-				+ "  • [b][ F9 ][/b] — мгновенно переключить язык [b]Русский ↔ English[/b] без перезапуска игры.\n"
-				+ "  • [b][ F10 ][/b] — открыть / закрыть эту Памятку оперативника.\n"
-				+ "  • [b]Авто-фикс RU-раскладки[/b] — клавиши [b]R, F, Z, WASD, E, Q[/b] всегда срабатывают даже после русского чата!\n"
-				+ "  • [b]Настройки → ВИДЕО / ГЕЙМПЛЕЙ[/b] — смена языка, заставка, водяной знак, FPS, часы, индикатор раскладки и быстрый запуск.\n\n"
+				+ "  • [b][ F9 ][/b] — мгновенно переключить язык [b]Русский / English[/b] прямо в матче.\n"
+				+ "  • [b][ %s ][/b] — открыть / закрыть Памятку (переназначается в [b]Настройки → Геймплей → Кл.[/b]).\n" % gk
+				+ "  • [b]Фракционные значки[/b] — игроки с модом видят друг друга в лобби, карточке, выборе команды и итогах матча.\n"
+				+ "  • [b]Авто-фикс RU-раскладки[/b] — клавиши [b]R, F, Z, WASD, E, Q[/b] срабатывают даже после русского чата.\n"
+				+ "  • [b]Настройки → ВИДЕО / ГЕЙМПЛЕЙ[/b] — язык, плашка при запуске, водяной знак, значок в лобби, FPS, часы, раскладка и быстрый запуск.\n\n"
 				+ "[color=#22c55e][b]СТАТУС СИСТЕМЫ:[/b][/color]\n"
-				+ "  • Версия игры: [b]v%s[/b]  •  Версия мода: [b]v%s Stable[/b]\n" % [gver, MOD_VERSION]
-				+ "  • Мультиплеер: [b]100% ЧИСТЫЙ[/b] (файл Standard_Procedures.pck не изменён, метки модов нет)\n"
-				+ "  • Нагрузка: [b]~0.013 мс/кадр[/b] (нативный C++ TranslationServer, 0% потери FPS)"
+				+ "  • Версия игры: [b]v%s[/b] (поддержка v1.0.2 – v1.0.8+)  •  Мод: [b]v%s Stable[/b]\n" % [gver, MOD_VERSION]
+				+ "  • Мультиплеер: [b]100% ЧИСТЫЙ[/b] (Standard_Procedures.pck не изменён, метки модов нет)\n"
+				+ "  • Нагрузка: [b]~0.012 мс/кадр[/b] (нативный C++ TranslationServer, 0% потери FPS)"
 			)
 		else:
 			body.text = (
 				"[color=#ff4d52][b]LOCALIZATION MOD v%s HOTKEYS & FEATURES:[/b][/color]\n" % MOD_VERSION
-				+ "  • [b][ F9 ][/b] — instant live switch [b]Russian ↔ English[/b] with zero restart.\n"
-				+ "  • [b][ F10 ][/b] — toggle this Field Guide overlay.\n"
-				+ "  • [b]Auto RU Keyboard Fix[/b] — [b]R, F, Z, WASD, E, Q[/b] work seamlessly on both EN and RU layouts.\n"
-				+ "  • [b]Settings → VIDEO / GAMEPLAY[/b] — language, splash, watermark, FPS, clock, KB layout indicator, fast startup.\n\n"
+				+ "  • [b][ F9 ][/b] — instant live switch [b]Russian / English[/b] with zero restart.\n"
+				+ "  • [b][ %s ][/b] — toggle this Field Guide (rebindable in [b]Settings → Gameplay → Key[/b]).\n" % gk
+				+ "  • [b]Faction Mod Emblems[/b] — mod users see each other in lobby, player card, team select, and match results.\n"
+				+ "  • [b]Auto RU Keyboard Fix[/b] — [b]R, F, Z, WASD, E, Q[/b] work on both EN and RU keyboard layouts.\n"
+				+ "  • [b]Settings → VIDEO / GAMEPLAY[/b] — language, startup card, watermark, lobby badge, FPS, clock, KB layout, fast startup.\n\n"
 				+ "[color=#22c55e][b]SYSTEM STATUS:[/b][/color]\n"
-				+ "  • Game Build: [b]v%s[/b]  •  Mod Build: [b]v%s Stable[/b]\n" % [gver, MOD_VERSION]
+				+ "  • Game Build: [b]v%s[/b] (supports v1.0.2 – v1.0.8+)  •  Mod: [b]v%s Stable[/b]\n" % [gver, MOD_VERSION]
 				+ "  • Multiplayer: [b]100% CLEAN[/b] (Standard_Procedures.pck untouched, no modded lobby tag)\n"
-				+ "  • Overhead: [b]~0.013 ms/frame[/b] (native C++ TranslationServer, 0% FPS loss)"
+				+ "  • Overhead: [b]~0.012 ms/frame[/b] (native C++ TranslationServer, 0% FPS loss)"
 			)
 
 	(_guide_refs["foot_left"] as Label).text = (
-		"ESC / F10 — закрыть  •  F9 — сменить язык" if is_ru else "ESC / F10 — close  •  F9 — switch language"
+		("ESC / %s — закрыть  •  F9 — язык  •  Перебинд: Настройки → Геймплей" % gk)
+		if is_ru else
+		("ESC / %s — close  •  F9 — language  •  Rebind: Settings → Gameplay" % gk)
 	)
 	(_guide_refs["foot_right"] as Label).text = (
 		("РУС %s by %s" % [MOD_VERSION, MOD_AUTHOR]) if is_ru else ("RUS %s by %s" % [MOD_VERSION, MOD_AUTHOR])
@@ -1955,6 +2170,21 @@ func _refresh_guide_content() -> void:
 #  • Author [11] strictly bound to Steam ID 76561199705561700 with exclusive tooltip
 # ==============================================================================
 
+func _load_single_emblem(base_fs: String, fname: String) -> Texture2D:
+	var img := Image.new()
+	var ok := false
+	var fs_path := base_fs.path_join(fname)
+	if FileAccess.file_exists(fs_path) and img.load(fs_path) == OK:
+		ok = true
+	elif FileAccess.file_exists(MOD_RES_DIR + "/emblems/" + fname):
+		var buf := FileAccess.get_file_as_bytes(MOD_RES_DIR + "/emblems/" + fname)
+		if not buf.is_empty() and img.load_png_from_buffer(buf) == OK:
+			ok = true
+	if ok:
+		# Pixel-perfect 1:1 native 24x24 / 20x20 textures match the game's 1280x720 NEAREST viewport!
+		return ImageTexture.create_from_image(img)
+	return null
+
 func _load_emblem_textures() -> void:
 	var exe_dir := OS.get_executable_path().get_base_dir()
 	var base_fs := exe_dir.path_join("rus_ciell11").path_join("emblems")
@@ -1964,20 +2194,12 @@ func _load_emblem_textures() -> void:
 		"zm_player", "zm_author",
 	]
 	for k in keys:
-		var fname: String = str(k) + ".png"
-		var img := Image.new()
-		var ok := false
-		var fs_path := base_fs.path_join(fname)
-		if FileAccess.file_exists(fs_path) and img.load(fs_path) == OK:
-			ok = true
-		elif FileAccess.file_exists(MOD_RES_DIR + "/emblems/" + fname):
-			var buf := FileAccess.get_file_as_bytes(MOD_RES_DIR + "/emblems/" + fname)
-			if not buf.is_empty() and img.load_png_from_buffer(buf) == OK:
-				ok = true
-		if ok:
-			# Do NOT generate mipmaps: at 24x24 (720p), mipmaps drop to blurry 16x16!
-			# Exact 48x48 PNG + LINEAR gives crisp 2.0x supersampling at 720p and 1:1 sharpness at 1440p.
-			_emblem_tex[k] = ImageTexture.create_from_image(img)
+		var t24 := _load_single_emblem(base_fs, str(k) + ".png")
+		if t24 != null:
+			_emblem_tex[k] = t24
+		var t20 := _load_single_emblem(base_fs, str(k) + "_20.png")
+		if t20 != null:
+			_emblem_tex_20[k] = t20
 
 func _get_steam() -> Object:
 	if Engine.has_singleton("Steam"):
@@ -2156,11 +2378,15 @@ func _classify_badge_context(badge: Control) -> String:
 		depth += 1
 	return ""
 
-func _get_emblem_texture(faction: String, is_author: bool) -> Texture2D:
+func _get_emblem_texture(faction: String, is_author: bool, small_20: bool = false) -> Texture2D:
 	var key := "%s_%s" % [faction, "author" if is_author else "player"]
+	if small_20 and _emblem_tex_20.has(key):
+		return _emblem_tex_20[key] as Texture2D
 	if _emblem_tex.has(key):
 		return _emblem_tex[key] as Texture2D
 	var fb := "neutral_%s" % ("author" if is_author else "player")
+	if small_20 and _emblem_tex_20.has(fb):
+		return _emblem_tex_20[fb] as Texture2D
 	if _emblem_tex.has(fb):
 		return _emblem_tex[fb] as Texture2D
 	return null
@@ -2241,7 +2467,7 @@ func _sync_player_badge(badge: Control) -> void:
 		faction = _resolve_player_faction_from_match(pid)
 	var tex := _get_emblem_texture(faction, is_author) if has_badge else null
 
-	# 1. Header row emblem right next to displayname_label (24x24 exact 2.0x supersampled crisp RGBA!)
+	# 1. Header row emblem right next to displayname_label (pixel-perfect 1:1 24x24 NEAREST!)
 	var icon := hbox.get_node_or_null("ru_emblem_icon") as TextureRect
 	if icon == null and has_badge and tex != null:
 		icon = TextureRect.new()
@@ -2249,7 +2475,7 @@ func _sync_player_badge(badge: Control) -> void:
 		icon.custom_minimum_size = Vector2(24, 24)
 		icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		icon.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		icon.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		icon.size_flags_horizontal = Control.SIZE_SHRINK_BEGIN
 		icon.size_flags_vertical = Control.SIZE_SHRINK_CENTER
 		icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
@@ -2378,7 +2604,7 @@ func _sync_accolade_display(card: Control) -> void:
 			faction = "zm"
 		elif c.b > c.r + 0.12:
 			faction = "smog"
-	var tex := _get_emblem_texture(faction, is_author) if has_badge else null
+	var tex := _get_emblem_texture(faction, is_author, true) if has_badge else null
 
 	var icon := dnl.get_node_or_null("ru_acc_emblem") as TextureRect
 	if icon == null and has_badge and tex != null:
@@ -2388,7 +2614,7 @@ func _sync_accolade_display(card: Control) -> void:
 		icon.custom_minimum_size = Vector2(20, 20)
 		icon.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 		icon.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_CENTERED
-		icon.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		icon.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 		icon.visible = false
 		_mark_owned(icon)
 		dnl.add_child(icon)

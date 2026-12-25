@@ -70,6 +70,9 @@ msgstr "«Их капитан дружит с нашим боссом. Оба п
 msgid "\"These bandits are crazy. Doing business with them would reflect poorly on us.\""
 msgstr "«Эти бандиты совсем отбитые. Договариваться с ними — себе дороже»."
 
+msgid "%s (%s) - CLICK TO UNBAN"
+msgstr "%s (%s) — НАЖМИТЕ ДЛЯ РАЗБАНА"
+
 msgid "%s - CLICK TO UNBAN"
 msgstr "%s - НАЖМИТЕ ДЛЯ РАЗБАНА"
 
@@ -100,11 +103,17 @@ msgstr "%s присоединился."
 msgid "%s left."
 msgstr "%s вышел."
 
+msgid "%s lost connection"
+msgstr "%s потерял(а) связь"
+
 msgid "%s ran away."
 msgstr "%s сбежал."
 
 msgid "%s to enter aiming mode. \t\tThis will enable the crosshair and slightly improve accuracy. \t\t%s to return to normal, and %s again while moving forward to start running."
 msgstr "%s — режим прицеливания. \t\tОн включает перекрестие и немного повышает точность. \t\tНажмите %s для возврата к обычному шагу и ещё раз %s при движении вперёд, чтобы побежать."
+
+msgid "%s was banned"
+msgstr "%s забанен(а)"
 
 msgid "%s was banned."
 msgstr "%s был заблокирован."
@@ -112,11 +121,23 @@ msgstr "%s был заблокирован."
 msgid "%s was changed."
 msgstr "%s изменил статус."
 
+msgid "%s was denied entry"
+msgstr "%s отказано во входе"
+
+msgid "%s was kicked"
+msgstr "%s кикнут(а)"
+
 msgid "%s was kicked."
 msgstr "%s был исключён."
 
 msgid "'You will die' - Ozarovsky to competitors"
 msgstr "«Вы сдохнете» — Озаровский конкурентам"
+
+msgid "(%s lost connection...)"
+msgstr "(%s потерял(а) связь...)"
+
+msgid "(%s was auto-banned for suspicious behaviour...)"
+msgstr "(%s получил(а) автобан за подозрительные действия...)"
 
 msgid "(%s was banned...)"
 msgstr "(%s был заблокирован...)"
@@ -537,6 +558,9 @@ msgstr "Боец, сильный в ближнем бою. Всегда носи
 
 msgid "A fighter that specializes in a variety of utility items that allows them to control the flow of combat."
 msgstr "Боец со спецсредствами, позволяющими контролировать ход боя."
+
+msgid "A fighter that specializes in situational firepower, equipped with a high-capacity machine gun."
+msgstr "Боец огневой поддержки, вооружённый пулемётом с магазином повышенной ёмкости."
 
 msgid "A fighter that specializes in situational firepower, whether that be defending their team's push with grenade launcher, or spraying down doorways with a non-stop torrent of bullets."
 msgstr "Боец ситуативной огневой поддержки: может прикрыть атаку команды из гранатомёта или залить дверной проём непрерывным градом пуль."
@@ -1540,6 +1564,9 @@ msgstr "Сделано 2 звонка."
 msgid "Called all numbers!"
 msgstr "Сделаны все звонки!"
 
+msgid "Camera"
+msgstr "Камера"
+
 msgid "Can you all add me after this game? I loved playing with you guys!"
 msgstr "Добавите меня в друзья после матча? Мне так понравилось с вами играть!"
 
@@ -1660,6 +1687,9 @@ msgstr "Внутри %sР"
 msgid "Contract killings - how to protect yourself"
 msgstr "Заказные убийства — как уберечь себя"
 
+msgid "Control avatar: %s"
+msgstr "Управление аватаром: %s"
+
 msgid "Copyright 2026 Hipton. All Rights Reserved."
 msgstr "Copyright 2026 Hipton. Все права защищены."
 
@@ -1675,6 +1705,9 @@ msgstr "Двор в спальном районе."
 msgid "Coveralls"
 msgstr "Спецовка"
 
+msgid "Credits"
+msgstr "Титры"
+
 msgid "Crouch walking is completely silent."
 msgstr "Ходьба в приседе абсолютно бесшумна."
 
@@ -1686,6 +1719,9 @@ msgstr "Карта / режим -"
 
 msgid "Current tool: none"
 msgstr "Инструмент: нет"
+
+msgid "Customize"
+msgstr "Внешность"
 
 msgid "Czachowski"
 msgstr "Чаховский"
@@ -1878,6 +1914,9 @@ msgstr "Демисезонные брюки"
 
 msgid "Demichev"
 msgstr "Демичев"
+
+msgid "Denied entry from lobby."
+msgstr "Вход в лобби отклонён."
 
 msgid "Denim Jacket (A)"
 msgstr "Джинсовка (А)"
@@ -2236,6 +2275,9 @@ msgstr "МОНТАЖНИК"
 msgid "FLANKER"
 msgstr "ФЛАНГОВЫЙ"
 
+msgid "FLASH"
+msgstr "СВЕТОШУМОВАЯ"
+
 msgid "FLASH GRENADE"
 msgstr "СВЕТОШУМОВАЯ"
 
@@ -2262,6 +2304,9 @@ msgstr "ФОУСЕК"
 
 msgid "FRAG GRENADE"
 msgstr "ОСКОЛОЧНАЯ ГРАНАТА"
+
+msgid "FRAGMENT"
+msgstr "ОСКОЛОЧНАЯ"
 
 msgid "FRANK"
 msgstr "ФРАНК"
@@ -2473,6 +2518,9 @@ msgstr "ГЕЙМПЛЕЙ"
 msgid "GARY"
 msgstr "ГАРИ"
 
+msgid "GAS"
+msgstr "ГАЗОВАЯ"
+
 msgid "GAS CAN"
 msgstr "КАНИСТРА"
 
@@ -2577,6 +2625,9 @@ msgstr "ГУСТАВ"
 
 msgid "Galanov"
 msgstr "Галанов"
+
+msgid "Gallery"
+msgstr "Галерея"
 
 msgid "Galowych"
 msgstr "Галовых"
@@ -2779,6 +2830,9 @@ msgstr "Кустарный револьвер калибра .38."
 msgid "He's eligible for medical insurance."
 msgstr "У него есть медстраховка."
 
+msgid "Headshots"
+msgstr "Портреты"
+
 msgid "Headshots usually kill..."
 msgstr "Выстрел в голову обычно убивает..."
 
@@ -2826,6 +2880,9 @@ msgstr "Горовиц"
 
 msgid "Horvat"
 msgstr "Хорват"
+
+msgid "Host"
+msgstr "Создать"
 
 msgid "Host is now Cinecam"
 msgstr "Хост перешёл в режим кинокамеры"
@@ -3040,6 +3097,12 @@ msgstr "Утеплённый бомбер, купленный на барахо�
 msgid "Interact"
 msgstr "Взаимодействие"
 
+msgid "Invert X"
+msgstr "Инвертировать ось X"
+
+msgid "Invert Y"
+msgstr "Инвертировать ось Y"
+
 msgid "Ionov"
 msgstr "Ионов"
 
@@ -3174,6 +3237,9 @@ msgstr "Джинсы (А)"
 
 msgid "Jeans (B)"
 msgstr "Джинсы (Б)"
+
+msgid "Join"
+msgstr "Войти"
 
 msgid "Join SMOG or Zelenomash and click “START ROUND”."
 msgstr "Выберите СМОГ или Зеленомаш и нажмите «НАЧАТЬ РАУНД»."
@@ -3673,6 +3739,9 @@ msgstr "Кожаная куртка (Г)"
 msgid "Leave blank for no password."
 msgstr "Оставьте пустым, если без пароля."
 
+msgid "Left Mouse Button"
+msgstr "ЛКМ"
+
 msgid "Leonid"
 msgstr "Леонид"
 
@@ -3756,6 +3825,9 @@ msgstr "Более свободные джинсы с кроссовками."
 
 msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla vulputate pharetra nisi vel consequat. Maecenas enim diam, tempor ut convallis eget, faucibus nec ipsum. Fusce accumsan orci sit amet purus molestie feugiat. Suspendisse potenti. Ut maximus nisi vitae augue iaculis placerat. Donec sed tristique eros. Curabitur a odio vel ex pretium placerat. Curabitur ex quam, cursus sed nunc sed, ultrices aliquet felis. Pellentesque justo dolor, suscipit ac erat in, tristique tristique sem. Curabitur aliquam est enim, eget dapibus tortor pellentesque nec. In non vulputate lectus. Maecenas tempus leo non turpis suscipit tristique. Suspendisse in velit vitae dui auctor molestie ut at erat. Vestibulum hendrerit sed mi in dignissim. In sapien dui, viverra non urna sit amet, elementum porta nulla. Nam auctor laoreet purus dignissim hendrerit. "
 msgstr "Описание выбранной фракции. "
+
+msgid "Lost connection to host."
+msgstr "Потеряно соединение с хостом."
 
 msgid "Lotz"
 msgstr "Лотц"
@@ -3949,6 +4021,9 @@ msgstr "Создано на Godot Engine 4.8"
 msgid "Magdziak"
 msgstr "Магдзяк"
 
+msgid "Main"
+msgstr "Главная"
+
 msgid "Majer"
 msgstr "Майер"
 
@@ -4042,6 +4117,9 @@ msgstr "Аптечки не останавливают кровотечение 
 msgid "Medkits won't stop bleeding, but will bring you back from the brink if you’ve taken heavy damage."
 msgstr "Аптечки не останавливают кровотечение, но вытащат вас с того света после тяжёлых ранений."
 
+msgid "Megaphone Feedback"
+msgstr "Свой голос в мегафоне"
+
 msgid "Melee Kits"
 msgstr "Наборы ближнего боя"
 
@@ -4056,6 +4134,9 @@ msgstr "Поезд метро застрял, пассажиры просиде�
 
 msgid "Microphone Required"
 msgstr "Нужен микрофон"
+
+msgid "Middle Mouse Button"
+msgstr "СКМ"
 
 msgid "Migunov"
 msgstr "Мигунов"
@@ -4107,6 +4188,18 @@ msgstr "Москва"
 
 msgid "Most lights can be shot out."
 msgstr "Большинство лампочек можно разбить выстрелом."
+
+msgid "Mouse Thumb Button 1"
+msgstr "Боковая КМ 1"
+
+msgid "Mouse Thumb Button 2"
+msgstr "Боковая КМ 2"
+
+msgid "Mouse Wheel Down"
+msgstr "Колесо ↓"
+
+msgid "Mouse Wheel Up"
+msgstr "Колесо ↑"
 
 msgid "Move Backwards"
 msgstr "Идти назад"
@@ -4273,6 +4366,9 @@ msgstr "Переговоры с Зеленомашем удались, зало�
 msgid "Nesvadba"
 msgstr "Несвадба"
 
+msgid "Newspaper"
+msgstr "Газета"
+
 msgid "Niemetz"
 msgstr "Нимец"
 
@@ -4302,6 +4398,9 @@ msgstr "Без потерь среди своих."
 
 msgid "No objectives. Explore."
 msgstr "Никаких целей. Просто осмотритесь."
+
+msgid "None"
+msgstr "Нет"
 
 msgid "Norkin"
 msgstr "Норкин"
@@ -4392,6 +4491,12 @@ msgstr "ОСИНСКИЙ"
 
 msgid "OSOKIN"
 msgstr "ОСОКИН"
+
+msgid "OTHER SETTINGS"
+msgstr "ДОП. НАСТРОЙКИ"
+
+msgid "OTHER SETTINGS "
+msgstr "ДОП. НАСТРОЙКИ "
 
 msgid "OTS-03A"
 msgstr "ОЦ-03А"
@@ -4693,6 +4798,9 @@ msgstr "Панюшкин"
 msgid "Parys"
 msgstr "Парыс"
 
+msgid "Path speed: %s"
+msgstr "Скорость камеры: %s"
+
 msgid "Paul"
 msgstr "Пауль"
 
@@ -4975,6 +5083,12 @@ msgstr "ПАТРОНЫ РПД"
 msgid "RPG-26"
 msgstr "РПГ-26"
 
+msgid "RPK-74"
+msgstr "РПК-74"
+
+msgid "RPK-74 AMMO"
+msgstr "ПАТРОНЫ РПК-74"
+
 msgid "RUDNEV"
 msgstr "РУДНЕВ"
 
@@ -4992,6 +5106,9 @@ msgstr "РЫХЛЫ"
 
 msgid "RYZHKIN"
 msgstr "РЫЖКИН"
+
+msgid "Radio Feedback"
+msgstr "Свой голос в рации"
 
 msgid "Radio Music, Trailer Music"
 msgstr "Музыка для радио и трейлера"
@@ -5037,6 +5154,9 @@ msgstr "Эвакуировано тело заложника."
 
 msgid "Rifle bayonet with a sharp blade."
 msgstr "Острый штык-нож для автомата."
+
+msgid "Right Mouse Button"
+msgstr "ПКМ"
 
 msgid "Right click on a weapon (grey) to spawn it's magazine instead."
 msgstr "ПКМ по оружию (серому) — создать магазин к нему."
@@ -5106,6 +5226,12 @@ msgstr "САБЛИН"
 
 msgid "SACK"
 msgstr "МЕШОК"
+
+msgid "SAIGA"
+msgstr "САЙГА"
+
+msgid "SAIGA AMMO"
+msgstr "ПАТРОНЫ САЙГИ"
 
 msgid "SAMEC"
 msgstr "САМЕЦ"
@@ -5335,6 +5461,9 @@ msgstr "СМОГ был создан 21 марта 1992 года при Упра
 msgid "SMOG will redeploy soon..."
 msgstr "СМОГ скоро высадится повторно..."
 
+msgid "SMOKE"
+msgstr "ДЫМОВАЯ"
+
 msgid "SMOKE GRENADE"
 msgstr "ДЫМОВАЯ ГРАНАТА"
 
@@ -5530,6 +5659,9 @@ msgstr "Саблин"
 msgid "Sack"
 msgstr "Мешок"
 
+msgid "Saiga"
+msgstr "Сайга"
+
 msgid "Samec"
 msgstr "Самец"
 
@@ -5610,6 +5742,9 @@ msgstr "Сергей"
 
 msgid "Serial killer remains at large"
 msgstr "Серийный убийца всё ещё на свободе"
+
+msgid "Settings"
+msgstr "Настройки"
 
 msgid "Shakhov"
 msgstr "Шахов"
@@ -5727,6 +5862,9 @@ msgstr "То, что носит сам босс."
 
 msgid "Something unexpected happened!"
 msgstr "Произошла непредвиденная ошибка!"
+
+msgid "Space"
+msgstr "Пробел"
 
 msgid "Sports bag that is used to hold money."
 msgstr "Спортивная сумка для перевозки денег."
@@ -5942,7 +6080,7 @@ msgid "TIMUR"
 msgstr "ТИМУР"
 
 msgid "TIP: It's my birthday!"
-msgstr "СОВЕТ: У меня день рождения!"
+msgstr "СОВЕТ: У меня сегодня день рождения!"
 
 msgid "TIP: there is nothing."
 msgstr "СОВЕТ: здесь ничего нет."
@@ -6117,6 +6255,9 @@ msgstr "Заложник, которого вы только что убили, 
 
 msgid "The hostage, like all humans, can be pickpocketed. \tGrab him with %s and/or %s and shake him down by repeatedly pressing %s. \tIn the actual game, you can steal wallets from other people like this for extra points. Wallets will also drop on death."
 msgstr "Заложника, как и любого человека, можно обчистить. \tСхватите его (%s и/или %s) и трясите, быстро нажимая %s. \tВ настоящем матче так можно воровать чужие кошельки ради лишних очков. Кошельки также выпадают после смерти."
+
+msgid "The hostage, like all humans, can be pickpocketed. Grab him with %s and/or %s and shake him down by repeatedly pressing %s. In the actual game, you can steal wallets and money from other people like this for extra points and extra cash. Wallets will also drop on death."
+msgstr "Заложника, как и любого человека, можно обыскать. Схватите его (%s и/или %s) и трясите, быстро нажимая %s. В обычной игре так же можно красть кошельки и деньги у других ради доп. очков и наличных. Кошельки также выпадают при смерти."
 
 msgid "The hostage’s documentation looks forged."
 msgstr "Документы заложника выглядят поддельными."
